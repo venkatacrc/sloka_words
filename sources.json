@@ -24,6 +24,14 @@
       {"id": "uttara", "label": "Uttara-bhāga (phala-śruti, nyāsa)", "headings": ["phala", "uttaranyasa"]}
     ]
   },
+  {"id": "mukundamala", "title": "Mukundamala", "short": "Mukundamala", "lang": "sanskrit", "enabled": true, "files": "Vishnu/mukundamala.html",
+   "group_by": "heading",
+   "groups": [
+     {"id": "dhyanam", "label": "Dhyāna śloka (salutation to Kulaśekhara)", "headings": ["dhyanam"]},
+     {"id": "stotram", "label": "Stotram (Verses 1–40)", "headings": ["stotram"]}
+   ]},
+  {"id": "narayaneeyam", "title": "Narayaneeyam", "short": "Narayaneeyam", "lang": "sanskrit", "enabled": true, "files": "Narayaneeyam/dashaka_*.html",
+   "group_by": "file", "group_label": "Daśaka {n}: {title}", "words_optional": true},
   {"id": "bhaja_govindam", "title": "Bhaja Govindam", "short": "Bhaja Govindam", "lang": "sanskrit", "enabled": true, "files": "Shankaracharya/bhaja_govindam.html", "iast_style": "itrans",
    "group_by": "heading",
    "groups": [

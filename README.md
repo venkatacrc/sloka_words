@@ -9,20 +9,24 @@ The deck covers:
 | Source | Groups | Words |
 | --- | --- | --- |
 | Bhagavad Gita | Chapters 0–18 (0 = Gītā Dhyānam) | 4,072 |
-| Vishnu Sahasranamam | Pūrva-bhāga, Stotram (the thousand names), Uttara-bhāga | 1,295 |
-| Bhaja Govindam | Refrain, Dvādaśa-mañjarikā, Caturdaśa-mañjarikā, concluding verses | 170 |
+| Vishnu Sahasranamam | Pūrva-bhāga, Stotram (the thousand names), Uttara-bhāga | 1,303 |
+| Mukundamala | Dhyāna śloka, Stotram (verses 1–40) | 569 |
+| Narayaneeyam | Daśakas 1–100 (word lists so far for daśakas 1–10) | 1,407 |
+| Bhaja Govindam | Refrain, Dvādaśa-mañjarikā, Caturdaśa-mañjarikā, concluding verses | 172 |
 
-That is 5,278 unique cards. Each word appears once, however many chapters or verses it
+That is 6,806 unique cards. Each word appears once, however many chapters or verses it
 occurs in, and its card lists all of those verses. Spelling variants such as `vedavid` and
 `veda-vit` are merged. Phrases that only add a particle (`drupadaḥ ca`) are merged into
 the word. A phrase whose words all have cards of their own (`mām eva`) is dropped.
 
-3,809 cards have a Telugu meaning so far, including every Bhaja Govindam word. The rest show the English meaning, and the words
+4,224 cards have a Telugu meaning so far, including every Bhaja Govindam and Mukundamala word. The rest show the English meaning, and the words
 still needing a Telugu meaning are listed in `missing_te.json`.
 
 The words come from the `Words:` lists in the
 [bhakti](https://github.com/venkatacrc) stotra pages (`BhagavadGita/*.html`,
-`Vishnu/vishnu_sahasranamam.html`, …).
+`Vishnu/vishnu_sahasranamam.html`, `Vishnu/mukundamala.html`, `Narayaneeyam/dashaka_*.html`, …).
+A source marked `"words_optional": true` in `sources.json` may have pages without `Words:` lists
+(the Narayaneeyam daśakas whose meanings aren't written yet); their verses still become verse cards.
 
 ## Build and run
 
@@ -41,8 +45,9 @@ For development you can also run `swift run --package-path app`.
   ☰ menu): choose తెలుగు, देवनागरी or English (IAST). That script is shown first on word and
   verse cards, in a bigger font, with the other two smaller below it.
 - **Words / Verses / Grammar** (top left of the toolbar): practice single words, whole verses,
-  or grammar lessons. There are 922 verse cards: 710 from the Gita, 181 from the Vishnu
-  Sahasranamam and 31 from Bhaja Govindam. Gita verses show who is speaking (*arjuna uvāca*,
+  or grammar lessons. There are 1,999 verse cards: 1,036 from the Narayaneeyam
+  (108 of them, daśakas 1–10, with meanings), 710 from the Gita, 181 from the Vishnu Sahasranamam,
+  41 from Mukundamala and 31 from Bhaja Govindam. Gita verses show who is speaking (*arjuna uvāca*,
   *śrī-bhagavān uvāca*, …) above the verse in each script, on the card; printouts show it only
   where the speaker changes.
   - There are 417 grammar cards from the *Sanskrit via Telugu* primer

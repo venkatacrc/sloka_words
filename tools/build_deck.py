@@ -432,7 +432,7 @@ def build(repo, sources):
                     ref = {'src': src['id'], 'group': gid, 'label': ref_label}
                     if ref not in w['refs']:
                         w['refs'].append(ref)
-            if not found and (not include or by != 'file'):
+            if not found and (not include or by != 'file') and not src.get('words_optional'):
                 warnings.append(f"{os.path.basename(path)}: no Words: entries found")
             for h2, vlabel, fields, block in verse_blocks(text):
                 gid, glabel = file_groups.get(h2) or file_groups.get('*') or (None, None)
