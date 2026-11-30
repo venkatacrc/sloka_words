@@ -1043,7 +1043,8 @@
     "you",
     "from you",
     "your",
-    "You"
+    "You",
+    "to You alone"
    ],
    "te_meaning": "నిన్ను",
    "refs": [
@@ -1171,6 +1172,21 @@
      "src": "narayaneeyam",
      "group": "14",
      "label": "Narayaneeyam 14.2"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
     },
     {
      "src": "mukundamala",
@@ -1897,6 +1913,21 @@
      "label": "Narayaneeyam 14.1"
     },
     {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    },
+    {
      "src": "gita",
      "group": "9",
      "label": "Gita 9.32"
@@ -2035,6 +2066,11 @@
      "src": "gita",
      "group": "18",
      "label": "Gita 18.46"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
     }
    ]
   },
@@ -2083,6 +2119,16 @@
      "src": "narayaneeyam",
      "group": "8",
      "label": "Narayaneeyam 8.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
     }
    ]
   },
@@ -2859,7 +2905,8 @@
     "that",
     "this",
     "which",
-    "she, nature"
+    "she, nature",
+    "she"
    ],
    "te_meaning": "ఆ, ఆమె",
    "refs": [
@@ -2937,6 +2984,16 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.5"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
     },
     {
      "src": "narayaneeyam",
@@ -3087,6 +3144,11 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.10"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
     }
    ]
   },
@@ -3795,6 +3857,16 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.3"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
     },
     {
      "src": "vs",
@@ -5084,6 +5156,16 @@
      "label": "Narayaneeyam 13.3"
     },
     {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    },
+    {
      "src": "bhaja_govindam",
      "group": "dvadasha",
      "label": "Bhaja Govindam · Verse 3"
@@ -5481,6 +5563,21 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.8"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
     }
    ]
   },
@@ -6974,6 +7071,11 @@
      "src": "narayaneeyam",
      "group": "10",
      "label": "Narayaneeyam 10.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
     },
     {
      "src": "gita",
@@ -8579,6 +8681,31 @@
      "label": "Narayaneeyam 15.9"
     },
     {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    },
+    {
      "src": "gita",
      "group": "6",
      "label": "Gita 6.42"
@@ -9831,7 +9958,8 @@
     "as",
     "these",
     "such",
-    "thus thinking"
+    "thus thinking",
+    "named"
    ],
    "te_meaning": "ఇట్లు",
    "refs": [
@@ -10329,6 +10457,16 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.9"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
     },
     {
      "src": "gita",
@@ -11293,6 +11431,11 @@
      "src": "gita",
      "group": "1",
      "label": "Gita 1.34"
+    },
+    {
+     "src": "gita",
+     "group": "1",
+     "label": "Gita 1.42"
     },
     {
      "src": "vs",
@@ -12260,23 +12403,6 @@
     "and for the family"
    ],
    "te_meaning": "కుటుంబానికి",
-   "refs": [
-    {
-     "src": "gita",
-     "group": "1",
-     "label": "Gita 1.42"
-    }
-   ]
-  },
-  {
-   "id": "patantipitaraḥhieṣām",
-   "iast": "patanti pitaraḥ hi eṣām",
-   "deva": "पतन्ति पितरः हि एषाम्",
-   "te": "పతంతి పితరః హి ఏషామ్",
-   "en": [
-    "for their ancestors fall"
-   ],
-   "te_meaning": "వీరి పితరులు పడిపోతారు",
    "refs": [
     {
      "src": "gita",
@@ -14710,6 +14836,11 @@
      "src": "narayaneeyam",
      "group": "4",
      "label": "Narayaneeyam 4.15"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "10",
+     "label": "Narayaneeyam 10.3"
     }
    ]
   },
@@ -14882,7 +15013,8 @@
     "from You",
     "You",
     "when You",
-    "against You"
+    "against You",
+    "towards You"
    ],
    "te_meaning": "నీలో, నీయందు",
    "refs": [
@@ -14960,6 +15092,11 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.10"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
     },
     {
      "src": "bhaja_govindam",
@@ -16721,6 +16858,36 @@
      "label": "Narayaneeyam 15.8"
     },
     {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    },
+    {
      "src": "gita",
      "group": "15",
      "label": "Gita 15.8"
@@ -17246,6 +17413,16 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    },
+    {
+     "src": "gita",
+     "group": "1",
+     "label": "Gita 1.42"
     }
    ]
   },
@@ -17999,6 +18176,16 @@
      "label": "Narayaneeyam 15.7"
     },
     {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    },
+    {
      "src": "gita",
      "group": "18",
      "label": "Gita 18.6"
@@ -18227,6 +18414,16 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
     },
     {
      "src": "gita",
@@ -19014,6 +19211,11 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
     },
     {
      "src": "gita",
@@ -20838,6 +21040,11 @@
      "label": "Narayaneeyam 15.5"
     },
     {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
+    },
+    {
      "src": "gita",
      "group": "18",
      "label": "Gita 18.78"
@@ -21021,7 +21228,8 @@
    "deva": "राज्यम्",
    "te": "రాజ్యమ్",
    "en": [
-    "kingdom"
+    "kingdom",
+    "the kingdom"
    ],
    "te_meaning": "రాజ్యాన్ని",
    "refs": [
@@ -21034,6 +21242,11 @@
      "src": "gita",
      "group": "11",
      "label": "Gita 11.33"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
     }
    ]
   },
@@ -21254,6 +21467,16 @@
      "label": "Narayaneeyam 8.8"
     },
     {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
+    },
+    {
      "src": "gita",
      "group": "1",
      "label": "Gita 1.24"
@@ -21405,7 +21628,8 @@
    "deva": "बभूव",
    "te": "బభూవ",
    "en": [
-    "became ha"
+    "became ha",
+    "was"
    ],
    "te_meaning": "అయ్యాడు",
    "refs": [
@@ -21413,6 +21637,11 @@
      "src": "gita",
      "group": "2",
      "label": "Gita 2.9"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
     }
    ]
   },
@@ -21681,7 +21910,8 @@
    "en": [
     "you",
     "You",
-    "You too"
+    "You too",
+    "You alone"
    ],
    "te_meaning": "నువ్వు",
    "refs": [
@@ -21992,8 +22222,43 @@
     },
     {
      "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
+    },
+    {
+     "src": "narayaneeyam",
      "group": "13",
      "label": "Narayaneeyam 13.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
     },
     {
      "src": "narayaneeyam",
@@ -23761,7 +24026,8 @@
     "such",
     "these",
     "their",
-    "that You"
+    "that You",
+    "he too"
    ],
    "te_meaning": "అతను",
    "refs": [
@@ -24199,6 +24465,31 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.8"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
     },
     {
      "src": "gita",
@@ -25683,6 +25974,11 @@
      "src": "narayaneeyam",
      "group": "7",
      "label": "Narayaneeyam 7.2"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
     }
    ]
   },
@@ -26047,6 +26343,11 @@
     },
     {
      "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
+    },
+    {
+     "src": "narayaneeyam",
      "group": "7",
      "label": "Narayaneeyam 7.2"
     },
@@ -26242,7 +26543,8 @@
    "te": "భూయః",
    "en": [
     "further",
-    "again"
+    "again",
+    "afterwards"
    ],
    "te_meaning": "మరల",
    "refs": [
@@ -26335,6 +26637,11 @@
      "src": "narayaneeyam",
      "group": "12",
      "label": "Narayaneeyam 12.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
     },
     {
      "src": "narayaneeyam",
@@ -26622,6 +26929,11 @@
      "src": "mukundamala",
      "group": "stotram",
      "label": "Mukundamala · Verse 20"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
     },
     {
      "src": "vs",
@@ -28039,7 +28351,8 @@
    "te": "ధ్రువః",
    "en": [
     "certain",
-    "Eternally fixed, immutable, and permanent, never shifting from His divine perfection"
+    "Eternally fixed, immutable, and permanent, never shifting from His divine perfection",
+    "Dhruva"
    ],
    "te_meaning": "స్థిరుడు",
    "refs": [
@@ -28052,6 +28365,11 @@
      "src": "vs",
      "group": "stotram",
      "label": "VS · Shloka 42"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
     }
    ]
   },
@@ -30037,6 +30355,11 @@
      "src": "narayaneeyam",
      "group": "13",
      "label": "Narayaneeyam 13.8"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
     }
    ]
   },
@@ -33590,7 +33913,8 @@
     "shelter",
     "take refuge",
     "The supreme refuge and protector who removes all distress and danger from those who seek shelter in Him",
-    "as refuge"
+    "as refuge",
+    "for refuge"
    ],
    "te_meaning": "ఆశ్రయం, రక్షకుడు",
    "refs": [
@@ -33628,6 +33952,16 @@
      "src": "narayaneeyam",
      "group": "12",
      "label": "Narayaneeyam 12.3"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
     },
     {
      "src": "gita",
@@ -33953,7 +34287,8 @@
     "place",
     "abode",
     "realm",
-    "the range"
+    "the range",
+    "the state"
    ],
    "te_meaning": "పదాన్ని",
    "refs": [
@@ -34001,6 +34336,11 @@
      "src": "narayaneeyam",
      "group": "9",
      "label": "Narayaneeyam 9.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
     },
     {
      "src": "narayaneeyam",
@@ -36287,7 +36627,8 @@
     "desire",
     "sexual activity",
     "lust",
-    "The supreme Object of desire, sought after by all seekers of eternal bliss"
+    "The supreme Object of desire, sought after by all seekers of eternal bliss",
+    "Kāma"
    ],
    "te_meaning": "అందరూ కోరుకునేవాడు",
    "refs": [
@@ -36315,6 +36656,11 @@
      "src": "vs",
      "group": "stotram",
      "label": "VS · Shloka 32"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
     }
    ]
   },
@@ -37778,6 +38124,11 @@
      "src": "gita",
      "group": "18",
      "label": "Gita 18.62"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
     }
    ]
   },
@@ -39312,7 +39663,8 @@
    "te": "ఆస్తే",
    "en": [
     "remain",
-    "remains"
+    "remains",
+    "dwells"
    ],
    "te_meaning": "నివసిస్తాడు",
    "refs": [
@@ -39325,6 +39677,11 @@
      "src": "gita",
      "group": "5",
      "label": "Gita 5.13"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
     },
     {
      "src": "narayaneeyam",
@@ -40185,6 +40542,11 @@
      "src": "mukundamala",
      "group": "stotram",
      "label": "Mukundamala · Verse 18"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
     }
    ]
   },
@@ -41389,7 +41751,8 @@
    "deva": "यज्ञे",
    "te": "యజ్ఞే",
    "en": [
-    "in sacrifice"
+    "in sacrifice",
+    "at the sacrifice"
    ],
    "te_meaning": "యజ్ఞంలో",
    "refs": [
@@ -41402,6 +41765,11 @@
      "src": "gita",
      "group": "17",
      "label": "Gita 17.27"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
     }
    ]
   },
@@ -46654,7 +47022,8 @@
    "te": "ఉత్తమమ్",
    "en": [
     "supreme",
-    "highest"
+    "highest",
+    "Uttama"
    ],
    "te_meaning": "ఉత్తమమైనది",
    "refs": [
@@ -46672,6 +47041,11 @@
      "src": "gita",
      "group": "18",
      "label": "Gita 18.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
     },
     {
      "src": "gita",
@@ -47443,6 +47817,7 @@
     "again",
     "then",
     "yet",
+    "later",
     "and again"
    ],
    "te_meaning": "మరలా",
@@ -47576,6 +47951,21 @@
      "src": "narayaneeyam",
      "group": "14",
      "label": "Narayaneeyam 14.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
     },
     {
      "src": "gita",
@@ -47731,7 +48121,8 @@
    "te": "తపసా",
    "en": [
     "by the fire of knowledge",
-    "by serious penances"
+    "by serious penances",
+    "with penance"
    ],
    "te_meaning": "తపస్సుచే",
    "refs": [
@@ -47744,6 +48135,11 @@
      "src": "gita",
      "group": "11",
      "label": "Gita 11.53"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
     }
    ]
   },
@@ -51181,7 +51577,8 @@
    "deva": "मोहम्",
    "te": "మోహమ్",
    "en": [
-    "delusion"
+    "delusion",
+    "bewilderment"
    ],
    "te_meaning": "మోహాన్ని",
    "refs": [
@@ -51194,6 +51591,11 @@
      "src": "gita",
      "group": "14",
      "label": "Gita 14.22"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
     }
    ]
   },
@@ -51830,7 +52232,8 @@
    "te": "లబ్ధ్వా",
    "en": [
     "having achieved",
-    "having gained"
+    "having gained",
+    "marrying"
    ],
    "te_meaning": "పొంది",
    "refs": [
@@ -51843,6 +52246,11 @@
      "src": "gita",
      "group": "6",
      "label": "Gita 6.22"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
     }
    ]
   },
@@ -60490,7 +60898,8 @@
    "deva": "उपेतः",
    "te": "ఉపేతః",
    "en": [
-    "possessed"
+    "possessed",
+    "reached"
    ],
    "te_meaning": "కలిగినవాడు",
    "refs": [
@@ -60498,6 +60907,11 @@
      "src": "gita",
      "group": "6",
      "label": "Gita 6.37"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
     }
    ]
   },
@@ -61574,7 +61988,8 @@
    "deva": "अधिकः",
    "te": "అధికః",
    "en": [
-    "superior"
+    "superior",
+    "greater"
    ],
    "te_meaning": "శ్రేష్ఠుడు",
    "refs": [
@@ -61582,6 +61997,11 @@
      "src": "gita",
      "group": "6",
      "label": "Gita 6.46"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
     }
    ]
   },
@@ -64483,6 +64903,11 @@
      "src": "narayaneeyam",
      "group": "3",
      "label": "Narayaneeyam 3.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
     }
    ]
   },
@@ -64852,7 +65277,8 @@
    "en": [
     "in that",
     "about this",
-    "her"
+    "her",
+    "that"
    ],
    "te_meaning": "ఆ",
    "refs": [
@@ -64870,6 +65296,11 @@
      "src": "narayaneeyam",
      "group": "5",
      "label": "Narayaneeyam 5.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
     }
    ]
   },
@@ -72391,7 +72822,8 @@
    "deva": "भजस्व",
    "te": "భజస్వ",
    "en": [
-    "engage in devotion"
+    "engage in devotion",
+    "attain"
    ],
    "te_meaning": "భజించుము",
    "refs": [
@@ -72399,6 +72831,11 @@
      "src": "gita",
      "group": "9",
      "label": "Gita 9.33"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
     }
    ]
   },
@@ -77709,7 +78146,8 @@
    "te": "త్వత్తః",
    "en": [
     "from you",
-    "from You"
+    "from You",
+    "than You"
    ],
    "te_meaning": "",
    "refs": [
@@ -77722,6 +78160,11 @@
      "src": "narayaneeyam",
      "group": "8",
      "label": "Narayaneeyam 8.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
     }
    ]
   },
@@ -79331,6 +79774,11 @@
      "src": "narayaneeyam",
      "group": "14",
      "label": "Narayaneeyam 14.9"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
     }
    ]
   },
@@ -81347,6 +81795,11 @@
     },
     {
      "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    },
+    {
+     "src": "narayaneeyam",
      "group": "5",
      "label": "Narayaneeyam 5.4"
     },
@@ -82078,6 +82531,11 @@
      "src": "narayaneeyam",
      "group": "13",
      "label": "Narayaneeyam 13.2"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
     }
    ]
   },
@@ -83156,6 +83614,11 @@
      "src": "narayaneeyam",
      "group": "12",
      "label": "Narayaneeyam 12.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
     }
    ]
   },
@@ -84532,6 +84995,11 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.9"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
     }
    ]
   },
@@ -86008,7 +86476,8 @@
    "en": [
     "skillful / able",
     "Supremely skilled, prompt, and energetic in accomplishing all cosmic tasks effortlessly",
-    "Supremely competent, agile, and expert in fulfilling all cosmic purposes effortlessly"
+    "Supremely competent, agile, and expert in fulfilling all cosmic purposes effortlessly",
+    "Dakṣa"
    ],
    "te_meaning": "సమర్థుడు, నేర్పరి",
    "refs": [
@@ -86026,6 +86495,16 @@
      "src": "vs",
      "group": "stotram",
      "label": "VS · Shloka 98"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
     }
    ]
   },
@@ -95069,6 +95548,11 @@
      "src": "gita",
      "group": "16",
      "label": "Gita 16.16"
+    },
+    {
+     "src": "gita",
+     "group": "1",
+     "label": "Gita 1.42"
     }
    ]
   },
@@ -118504,7 +118988,8 @@
    "deva": "सुरुचिः",
    "te": "సురుచిః",
    "en": [
-    "Possessing supremely delightful, auspicious, and captivating transcendental radiance"
+    "Possessing supremely delightful, auspicious, and captivating transcendental radiance",
+    "Suruci"
    ],
    "te_meaning": "మనోహర కాంతి గలవాడు",
    "refs": [
@@ -118512,6 +118997,11 @@
      "src": "vs",
      "group": "stotram",
      "label": "VS · Shloka 94"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
     }
    ]
   },
@@ -122136,6 +122626,11 @@
      "src": "narayaneeyam",
      "group": "13",
      "label": "Narayaneeyam 13.9"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
     }
    ]
   },
@@ -122804,7 +123299,8 @@
    "deva": "धर्मे",
    "te": "ధర్మే",
    "en": [
-    "in religious merit"
+    "in religious merit",
+    "to Dharma"
    ],
    "te_meaning": "ధర్మం మీద",
    "refs": [
@@ -122812,6 +123308,11 @@
      "src": "mukundamala",
      "group": "stotram",
      "label": "Mukundamala · Verse 5"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
     }
    ]
   },
@@ -123782,6 +124283,16 @@
      "src": "mukundamala",
      "group": "stotram",
      "label": "Mukundamala · Verse 11"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
     }
    ]
   },
@@ -123933,7 +124444,8 @@
    "deva": "नारायणम्",
    "te": "నారాయణమ్",
    "en": [
-    "Nārāyaṇa"
+    "Nārāyaṇa",
+    "as Nārāyaṇa"
    ],
    "te_meaning": "నారాయణుని",
    "refs": [
@@ -123941,6 +124453,11 @@
      "src": "mukundamala",
      "group": "stotram",
      "label": "Mukundamala · Verse 11"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
     }
    ]
   },
@@ -125601,6 +126118,11 @@
      "src": "narayaneeyam",
      "group": "13",
      "label": "Narayaneeyam 13.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
     }
    ]
   },
@@ -125696,6 +126218,11 @@
      "src": "narayaneeyam",
      "group": "4",
      "label": "Narayaneeyam 4.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
     }
    ]
   },
@@ -128779,6 +129306,26 @@
      "src": "narayaneeyam",
      "group": "13",
      "label": "Narayaneeyam 13.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
     }
    ]
   },
@@ -129808,6 +130355,16 @@
      "src": "narayaneeyam",
      "group": "13",
      "label": "Narayaneeyam 13.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
     }
    ]
   },
@@ -133055,6 +133612,11 @@
     },
     {
      "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
+    },
+    {
+     "src": "narayaneeyam",
      "group": "2",
      "label": "Narayaneeyam 2.10"
     }
@@ -134731,6 +135293,11 @@
      "src": "narayaneeyam",
      "group": "12",
      "label": "Narayaneeyam 12.2"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
     },
     {
      "src": "narayaneeyam",
@@ -138251,7 +138818,8 @@
    "te": "పాహి",
    "en": [
     "protect",
-    "save me"
+    "save me",
+    "protect me"
    ],
    "te_meaning": "",
    "refs": [
@@ -138269,6 +138837,11 @@
      "src": "narayaneeyam",
      "group": "12",
      "label": "Narayaneeyam 12.10"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
     }
    ]
   },
@@ -138529,6 +139102,11 @@
      "src": "narayaneeyam",
      "group": "5",
      "label": "Narayaneeyam 5.2"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "14",
+     "label": "Narayaneeyam 14.10"
     }
    ]
   },
@@ -139807,7 +140385,8 @@
    "te": "అజని",
    "en": [
     "arose",
-    "was born"
+    "was born",
+    "became"
    ],
    "te_meaning": "",
    "refs": [
@@ -139820,6 +140399,11 @@
      "src": "narayaneeyam",
      "group": "10",
      "label": "Narayaneeyam 10.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
     }
    ]
   },
@@ -142359,6 +142943,11 @@
      "src": "narayaneeyam",
      "group": "6",
      "label": "Narayaneeyam 6.10"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
     }
    ]
   },
@@ -142392,6 +142981,11 @@
      "src": "narayaneeyam",
      "group": "11",
      "label": "Narayaneeyam 11.10"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
     }
    ]
   },
@@ -143147,7 +143741,8 @@
    "deva": "दूरम्",
    "te": "దూరమ్",
    "en": [
-    "far"
+    "far",
+    "deeply"
    ],
    "te_meaning": "",
    "refs": [
@@ -143155,6 +143750,11 @@
      "src": "narayaneeyam",
      "group": "7",
      "label": "Narayaneeyam 7.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
     }
    ]
   },
@@ -144273,7 +144873,8 @@
    "te": "నితరామ్",
    "en": [
     "greatly",
-    "wonderfully"
+    "wonderfully",
+    "very much"
    ],
    "te_meaning": "",
    "refs": [
@@ -144286,6 +144887,11 @@
      "src": "narayaneeyam",
      "group": "8",
      "label": "Narayaneeyam 8.12"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
     }
    ]
   },
@@ -145808,6 +146414,11 @@
      "src": "narayaneeyam",
      "group": "8",
      "label": "Narayaneeyam 8.11"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
     }
    ]
   },
@@ -147572,6 +148183,11 @@
      "src": "narayaneeyam",
      "group": "12",
      "label": "Narayaneeyam 12.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
     }
    ]
   },
@@ -148268,23 +148884,6 @@
    "te": "త్వత్-పాద-భక్తి-రసికాః",
    "en": [
     "delighting in devotion to Your feet"
-   ],
-   "te_meaning": "",
-   "refs": [
-    {
-     "src": "narayaneeyam",
-     "group": "10",
-     "label": "Narayaneeyam 10.3"
-    }
-   ]
-  },
-  {
-   "id": "jagṛhuḥna",
-   "iast": "jagṛhuḥ na",
-   "deva": "जगृहुः न",
-   "te": "జగృహుః న",
-   "en": [
-    "did not accept"
    ],
    "te_meaning": "",
    "refs": [
@@ -150777,7 +151376,8 @@
    "deva": "निशम्य",
    "te": "నిశమ్య",
    "en": [
-    "hearing of"
+    "hearing of",
+    "hearing"
    ],
    "te_meaning": "",
    "refs": [
@@ -150785,6 +151385,11 @@
      "src": "narayaneeyam",
      "group": "11",
      "label": "Narayaneeyam 11.10"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
     }
    ]
   },
@@ -150964,7 +151569,9 @@
    "deva": "आप",
    "te": "ఆప",
    "en": [
-    "approached"
+    "approached",
+    "had",
+    "found"
    ],
    "te_meaning": "",
    "refs": [
@@ -150972,6 +151579,16 @@
      "src": "narayaneeyam",
      "group": "12",
      "label": "Narayaneeyam 12.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
     },
     {
      "src": "narayaneeyam",
@@ -151690,6 +152307,11 @@
      "src": "narayaneeyam",
      "group": "12",
      "label": "Narayaneeyam 12.6"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
     }
    ]
   },
@@ -152325,6 +152947,11 @@
      "src": "narayaneeyam",
      "group": "12",
      "label": "Narayaneeyam 12.9"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
     }
    ]
   },
@@ -155549,6 +156176,11 @@
      "src": "narayaneeyam",
      "group": "14",
      "label": "Narayaneeyam 14.8"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
     }
    ]
   },
@@ -155753,23 +156385,6 @@
      "src": "narayaneeyam",
      "group": "14",
      "label": "Narayaneeyam 14.9"
-    }
-   ]
-  },
-  {
-   "id": "vanameyuṣi",
-   "iast": "vanam eyuṣi",
-   "deva": "वनम् एयुषि",
-   "te": "వనమ్ ఏయుషి",
-   "en": [
-    "having gone to the forest"
-   ],
-   "te_meaning": "",
-   "refs": [
-    {
-     "src": "narayaneeyam",
-     "group": "14",
-     "label": "Narayaneeyam 14.10"
     }
    ]
   },
@@ -157359,6 +157974,3550 @@
      "src": "narayaneeyam",
      "group": "15",
      "label": "Narayaneeyam 15.10"
+    }
+   ]
+  },
+  {
+   "id": "viriñcatanayaḥ",
+   "iast": "viriñca-tanayaḥ",
+   "deva": "विरिञ्च-तनयः",
+   "te": "విరించ-తనయః",
+   "en": [
+    "son of Brahmā"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "manoḥ",
+   "iast": "manoḥ",
+   "deva": "मनोः",
+   "te": "మనోః",
+   "en": [
+    "of Manu"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "tanūjām",
+   "iast": "tanūjām",
+   "deva": "तनूजाम्",
+   "te": "తనూజామ్",
+   "en": [
+    "daughter"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "prasūtim",
+   "iast": "prasūtim",
+   "deva": "प्रसूतिम्",
+   "te": "ప్రసూతిమ్",
+   "en": [
+    "Prasūti"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "ṣoḍaśa",
+   "iast": "ṣoḍaśa",
+   "deva": "षोडश",
+   "te": "షోడశ",
+   "en": [
+    "sixteen"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "trayodaśa",
+   "iast": "trayodaśa",
+   "deva": "त्रयोदश",
+   "te": "త్రయోదశ",
+   "en": [
+    "thirteen"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "dadau",
+   "iast": "dadau",
+   "deva": "ददौ",
+   "te": "దదౌ",
+   "en": [
+    "gave"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "pitṛṣu",
+   "iast": "pitṛṣu",
+   "deva": "पितृषु",
+   "te": "పితృషు",
+   "en": [
+    "to the ancestors"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "svadhām",
+   "iast": "svadhām",
+   "deva": "स्वधाम्",
+   "te": "స్వధామ్",
+   "en": [
+    "Svadhā"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "svāhām",
+   "iast": "svāhām",
+   "deva": "स्वाहाम्",
+   "te": "స్వాహామ్",
+   "en": [
+    "Svāhā"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "havirbhuji",
+   "iast": "havirbhuji",
+   "deva": "हविर्भुजि",
+   "te": "హవిర్భుజి",
+   "en": [
+    "to Agni, the eater of offerings"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "satīm",
+   "iast": "satīm",
+   "deva": "सतीम्",
+   "te": "సతీమ్",
+   "en": [
+    "Satī"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "giriśe",
+   "iast": "giriśe",
+   "deva": "गिरिशे",
+   "te": "గిరిశే",
+   "en": [
+    "to Śiva"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "tvataṃśe",
+   "iast": "tvat-aṃśe",
+   "deva": "त्वत्-अंशे",
+   "te": "త్వత్-అంశే",
+   "en": [
+    "a part of You"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.1"
+    }
+   ]
+  },
+  {
+   "id": "mūrtiḥ",
+   "iast": "mūrtiḥ",
+   "deva": "मूर्तिः",
+   "te": "మూర్తిః",
+   "en": [
+    "Mūrti"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "dharmagṛhiṇī",
+   "iast": "dharma-gṛhiṇī",
+   "deva": "धर्म-गृहिणी",
+   "te": "ధర్మ-గృహిణీ",
+   "en": [
+    "wife of Dharma"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "suṣuve",
+   "iast": "suṣuve",
+   "deva": "सुषुवे",
+   "te": "సుషువే",
+   "en": [
+    "gave birth to"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "narasakham",
+   "iast": "nara-sakham",
+   "deva": "नर-सखम्",
+   "te": "నర-సఖమ్",
+   "en": [
+    "with Nara as companion"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "mahitaanubhāvam",
+   "iast": "mahita-anubhāvam",
+   "deva": "महित-अनुभावम्",
+   "te": "మహిత-అనుభావమ్",
+   "en": [
+    "of glorious power"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "yatjanmani",
+   "iast": "yat-janmani",
+   "deva": "यत्-जन्मनि",
+   "te": "యత్-జన్మని",
+   "en": [
+    "at whose birth"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "pramuditāḥ",
+   "iast": "pramuditāḥ",
+   "deva": "प्रमुदिताः",
+   "te": "ప్రముదితాః",
+   "en": [
+    "rejoicing"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "kṛtatūryaghoṣāḥ",
+   "iast": "kṛta-tūrya-ghoṣāḥ",
+   "deva": "कृत-तूर्य-घोषाः",
+   "te": "కృత-తూర్య-ఘోషాః",
+   "en": [
+    "sounding trumpets"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "puṣpautkarān",
+   "iast": "puṣpa-utkarān",
+   "deva": "पुष्प-उत्करान्",
+   "te": "పుష్ప-ఉత్కరాన్",
+   "en": [
+    "showers of flowers"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "pravavṛṣuḥ",
+   "iast": "pravavṛṣuḥ",
+   "deva": "प्रववृषुः",
+   "te": "ప్రవవృషుః",
+   "en": [
+    "rained"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "suraoghāḥ",
+   "iast": "sura-oghāḥ",
+   "deva": "सुर-ओघाः",
+   "te": "సుర-ఓఘాః",
+   "en": [
+    "the hosts of gods"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.2"
+    }
+   ]
+  },
+  {
+   "id": "daityam",
+   "iast": "daityam",
+   "deva": "दैत्यम्",
+   "te": "దైత్యమ్",
+   "en": [
+    "the demon"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
+    }
+   ]
+  },
+  {
+   "id": "sahasrakavacam",
+   "iast": "sahasra-kavacam",
+   "deva": "सहस्र-कवचम्",
+   "te": "సహస్ర-కవచమ్",
+   "en": [
+    "Sahasrakavaca, \"thousand-armoured\""
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
+    }
+   ]
+  },
+  {
+   "id": "kavacaiḥ",
+   "iast": "kavacaiḥ",
+   "deva": "कवचैः",
+   "te": "కవచైః",
+   "en": [
+    "with armours"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
+    }
+   ]
+  },
+  {
+   "id": "parītam",
+   "iast": "parītam",
+   "deva": "परीतम्",
+   "te": "పరీతమ్",
+   "en": [
+    "covered"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
+    }
+   ]
+  },
+  {
+   "id": "sāhasravatsaratapassamaraabhilavyaiḥ",
+   "iast": "sāhasra-vatsara-tapas-samara-abhilavyaiḥ",
+   "deva": "साहस्र-वत्सर-तपस्-समर-अभिलव्यैः",
+   "te": "సాహస్ర-వత్సర-తపస్-సమర-అభిలవ్యైః",
+   "en": [
+    "each to be cut only by a thousand years of penance and of battle"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
+    }
+   ]
+  },
+  {
+   "id": "paryāyanirmitatapassamarau",
+   "iast": "paryāya-nirmita-tapas-samarau",
+   "deva": "पर्याय-निर्मित-तपस्-समरौ",
+   "te": "పర్యాయ-నిర్మిత-తపస్-సమరౌ",
+   "en": [
+    "taking turns at penance and battle"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
+    }
+   ]
+  },
+  {
+   "id": "bhavantau",
+   "iast": "bhavantau",
+   "deva": "भवन्तौ",
+   "te": "భవంతౌ",
+   "en": [
+    "You two"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
+    }
+   ]
+  },
+  {
+   "id": "śiṣṭaekakaṅkaṭam",
+   "iast": "śiṣṭa-eka-kaṅkaṭam",
+   "deva": "शिष्ट-एक-कङ्कटम्",
+   "te": "శిష్ట-ఏక-కంకటమ్",
+   "en": [
+    "with one armour left"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
+    }
+   ]
+  },
+  {
+   "id": "nyahatām",
+   "iast": "nyahatām",
+   "deva": "न्यहताम्",
+   "te": "న్యహతామ్",
+   "en": [
+    "killed"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.3"
+    }
+   ]
+  },
+  {
+   "id": "anvācaran",
+   "iast": "anvācaran",
+   "deva": "अन्वाचरन्",
+   "te": "అన్వాచరన్",
+   "en": [
+    "practising"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    }
+   ]
+  },
+  {
+   "id": "upadiśan",
+   "iast": "upadiśan",
+   "deva": "उपदिशन्",
+   "te": "ఉపదిశన్",
+   "en": [
+    "teaching"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    }
+   ]
+  },
+  {
+   "id": "mokṣadharmam",
+   "iast": "mokṣa-dharmam",
+   "deva": "मोक्ष-धर्मम्",
+   "te": "మోక్ష-ధర్మమ్",
+   "en": [
+    "the path to liberation"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    }
+   ]
+  },
+  {
+   "id": "bhrātṛmān",
+   "iast": "bhrātṛmān",
+   "deva": "भ्रातृमान्",
+   "te": "భ్రాతృమాన్",
+   "en": [
+    "with Your brother"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    }
+   ]
+  },
+  {
+   "id": "badarikāāśramam",
+   "iast": "badarikā-āśramam",
+   "deva": "बदरिका-आश्रमम्",
+   "te": "బదరికా-ఆశ్రమమ్",
+   "en": [
+    "Badarikāśrama"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    }
+   ]
+  },
+  {
+   "id": "adhyavātsīḥ",
+   "iast": "adhyavātsīḥ",
+   "deva": "अध्यवात्सीः",
+   "te": "అధ్యవాత్సీః",
+   "en": [
+    "dwelt in"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    }
+   ]
+  },
+  {
+   "id": "śakraḥ",
+   "iast": "śakraḥ",
+   "deva": "शक्रः",
+   "te": "శక్రః",
+   "en": [
+    "Indra"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
+    }
+   ]
+  },
+  {
+   "id": "śamatapobalanissahaātmā",
+   "iast": "śama-tapo-bala-nissaha-ātmā",
+   "deva": "शम-तपो-बल-निस्सह-आत्मा",
+   "te": "శమ-తపో-బల-నిస్సహ-ఆత్మా",
+   "en": [
+    "unable to bear the power of Your calm and penance"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    }
+   ]
+  },
+  {
+   "id": "divyaaṅganāparivṛtam",
+   "iast": "divya-aṅganā-parivṛtam",
+   "deva": "दिव्य-अङ्गना-परिवृतम्",
+   "te": "దివ్య-అంగనా-పరివృతమ్",
+   "en": [
+    "surrounded by celestial women"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    }
+   ]
+  },
+  {
+   "id": "prajighāya",
+   "iast": "prajighāya",
+   "deva": "प्रजिघाय",
+   "te": "ప్రజిఘాయ",
+   "en": [
+    "sent"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    }
+   ]
+  },
+  {
+   "id": "māram",
+   "iast": "māram",
+   "deva": "मारम्",
+   "te": "మారమ్",
+   "en": [
+    "Kāma"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.4"
+    }
+   ]
+  },
+  {
+   "id": "vasantamalayaanilabandhuśālī",
+   "iast": "vasanta-malaya-anila-bandhu-śālī",
+   "deva": "वसन्त-मलय-अनिल-बन्धु-शाली",
+   "te": "వసంత-మలయ-అనిల-బంధు-శాలీ",
+   "en": [
+    "with his friends spring and the breeze from the Malaya hills"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    }
+   ]
+  },
+  {
+   "id": "kāntākaṭākṣaviśikhaiḥ",
+   "iast": "kāntā-kaṭākṣa-viśikhaiḥ",
+   "deva": "कान्ता-कटाक्ष-विशिखैः",
+   "te": "కాంతా-కటాక్ష-విశిఖైః",
+   "en": [
+    "with the arrows of women's glances"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    }
+   ]
+  },
+  {
+   "id": "vikasatvilāsaiḥ",
+   "iast": "vikasat-vilāsaiḥ",
+   "deva": "विकसत्-विलासैः",
+   "te": "వికసత్-విలాసైః",
+   "en": [
+    "full of charm"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    }
+   ]
+  },
+  {
+   "id": "vidhyan",
+   "iast": "vidhyan",
+   "deva": "विध्यन्",
+   "te": "విధ్యన్",
+   "en": [
+    "piercing"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    }
+   ]
+  },
+  {
+   "id": "akampam",
+   "iast": "akampam",
+   "deva": "अकम्पम्",
+   "te": "అకంపమ్",
+   "en": [
+    "unmoved"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    }
+   ]
+  },
+  {
+   "id": "bhīruḥ",
+   "iast": "bhīruḥ",
+   "deva": "भीरुः",
+   "te": "భీరుః",
+   "en": [
+    "frightened"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    }
+   ]
+  },
+  {
+   "id": "jagade",
+   "iast": "jagade",
+   "deva": "जगदे",
+   "te": "జగదే",
+   "en": [
+    "was addressed"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    }
+   ]
+  },
+  {
+   "id": "mṛduhāsabhājā",
+   "iast": "mṛdu-hāsa-bhājā",
+   "deva": "मृदु-हास-भाजा",
+   "te": "మృదు-హాస-భాజా",
+   "en": [
+    "with a gentle smile"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.5"
+    }
+   ]
+  },
+  {
+   "id": "bhītyāalam",
+   "iast": "bhītyā alam",
+   "deva": "भीत्या अलम्",
+   "te": "భీత్యా అలమ్",
+   "en": [
+    "enough of fear"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "aṅgaja",
+   "iast": "aṅgaja",
+   "deva": "अङ्गज",
+   "te": "అంగజ",
+   "en": [
+    "O Kāma"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "vasanta",
+   "iast": "vasanta",
+   "deva": "वसन्त",
+   "te": "వసంత",
+   "en": [
+    "O spring"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "suraaṅganāḥ",
+   "iast": "sura-aṅganāḥ",
+   "deva": "सुर-अङ्गनाः",
+   "te": "సుర-అంగనాః",
+   "en": [
+    "O celestial women"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "matmānasam",
+   "iast": "mat-mānasam",
+   "deva": "मत्-मानसम्",
+   "te": "మత్-మానసమ్",
+   "en": [
+    "my hermitage, Mānasa"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "juṣadhvam",
+   "iast": "juṣadhvam",
+   "deva": "जुषध्वम्",
+   "te": "జుషధ్వమ్",
+   "en": [
+    "enjoy"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "bruvāṇaḥ",
+   "iast": "bruvāṇaḥ",
+   "deva": "ब्रुवाणः",
+   "te": "బ్రువాణః",
+   "en": [
+    "saying"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "vismayena",
+   "iast": "vismayena",
+   "deva": "विस्मयेन",
+   "te": "విస్మయేన",
+   "en": [
+    "in wonder"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "stuvatām",
+   "iast": "stuvatām",
+   "deva": "स्तुवताम्",
+   "te": "స్తువతామ్",
+   "en": [
+    "who praised"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "eṣām",
+   "iast": "eṣām",
+   "deva": "एषाम्",
+   "te": "ఏషామ్",
+   "en": [
+    "to them"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    },
+    {
+     "src": "gita",
+     "group": "1",
+     "label": "Gita 1.42"
+    }
+   ]
+  },
+  {
+   "id": "prādarśayaḥ",
+   "iast": "prādarśayaḥ",
+   "deva": "प्रादर्शयः",
+   "te": "ప్రాదర్శయః",
+   "en": [
+    "showed"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "svaparicārakakātaraakṣīḥ",
+   "iast": "sva-paricāraka-kātara-akṣīḥ",
+   "deva": "स्व-परिचारक-कातर-अक्षीः",
+   "te": "స్వ-పరిచారక-కాతర-అక్షీః",
+   "en": [
+    "timid-eyed maidens who serve You"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.6"
+    }
+   ]
+  },
+  {
+   "id": "sammohanāya",
+   "iast": "sammohanāya",
+   "deva": "सम्मोहनाय",
+   "te": "సమ్మోహనాయ",
+   "en": [
+    "to bewilder"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    }
+   ]
+  },
+  {
+   "id": "militāḥ",
+   "iast": "militāḥ",
+   "deva": "मिलिताः",
+   "te": "మిలితాః",
+   "en": [
+    "gathered"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    }
+   ]
+  },
+  {
+   "id": "madanaādayaḥ",
+   "iast": "madana-ādayaḥ",
+   "deva": "मदन-आदयः",
+   "te": "మదన-ఆదయః",
+   "en": [
+    "Kāma and the others"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    }
+   ]
+  },
+  {
+   "id": "tvatdāsikāparimalaiḥ",
+   "iast": "tvat-dāsikā-parimalaiḥ",
+   "deva": "त्वत्-दासिका-परिमलैः",
+   "te": "త్వత్-దాసికా-పరిమలైః",
+   "en": [
+    "by the fragrance of Your maidservants"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    }
+   ]
+  },
+  {
+   "id": "āpuḥ",
+   "iast": "āpuḥ",
+   "deva": "आपुः",
+   "te": "ఆపుః",
+   "en": [
+    "fell into"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    }
+   ]
+  },
+  {
+   "id": "dattām",
+   "iast": "dattām",
+   "deva": "दत्ताम्",
+   "te": "దత్తామ్",
+   "en": [
+    "given"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    }
+   ]
+  },
+  {
+   "id": "jagṛhuḥ",
+   "iast": "jagṛhuḥ",
+   "deva": "जगृहुः",
+   "te": "జగృహుః",
+   "en": [
+    "they accepted"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "10",
+     "label": "Narayaneeyam 10.3"
+    }
+   ]
+  },
+  {
+   "id": "trapayā",
+   "iast": "trapayā",
+   "deva": "त्रपया",
+   "te": "త్రపయా",
+   "en": [
+    "in shame"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    }
+   ]
+  },
+  {
+   "id": "sarvasvarvāsigarvaśamanīm",
+   "iast": "sarva-svarvāsi-garva-śamanīm",
+   "deva": "सर्व-स्वर्वासि-गर्व-शमनीम्",
+   "te": "సర్వ-స్వర్వాసి-గర్వ-శమనీమ్",
+   "en": [
+    "who humbled the pride of all the heavenly ones"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    }
+   ]
+  },
+  {
+   "id": "urvaśīm",
+   "iast": "urvaśīm",
+   "deva": "उर्वशीम्",
+   "te": "ఉర్వశీమ్",
+   "en": [
+    "Urvaśī"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
+    }
+   ]
+  },
+  {
+   "id": "kathām",
+   "iast": "kathām",
+   "deva": "कथाम्",
+   "te": "కథామ్",
+   "en": [
+    "story"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
+    }
+   ]
+  },
+  {
+   "id": "paryākulaḥ",
+   "iast": "paryākulaḥ",
+   "deva": "पर्याकुलः",
+   "te": "పర్యాకులః",
+   "en": [
+    "deeply troubled"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
+    }
+   ]
+  },
+  {
+   "id": "bhavatmahimaavamarśāt",
+   "iast": "bhavat-mahima-avamarśāt",
+   "deva": "भवत्-महिम-अवमर्शात्",
+   "te": "భవత్-మహిమ-అవమర్శాత్",
+   "en": [
+    "realising Your greatness"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
+    }
+   ]
+  },
+  {
+   "id": "praśāntaramaṇīyataraavatārāt",
+   "iast": "praśānta-ramaṇīyatara-avatārāt",
+   "deva": "प्रशान्त-रमणीयतर-अवतारात्",
+   "te": "ప్రశాంత-రమణీయతర-అవతారాత్",
+   "en": [
+    "than this most peaceful and lovely incarnation"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
+    }
+   ]
+  },
+  {
+   "id": "kṛṣṇatanuḥ",
+   "iast": "kṛṣṇa-tanuḥ",
+   "deva": "कृष्ण-तनुः",
+   "te": "కృష్ణ-తనుః",
+   "en": [
+    "in the form of Kṛṣṇa"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.8"
+    }
+   ]
+  },
+  {
+   "id": "dhātuḥ",
+   "iast": "dhātuḥ",
+   "deva": "धातुः",
+   "te": "ధాతుః",
+   "en": [
+    "by Brahmā"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "atilālanayā",
+   "iast": "atilālanayā",
+   "deva": "अतिलालनया",
+   "te": "అతిలాలనయా",
+   "en": [
+    "through too much indulgence"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "rajaḥandhaḥ",
+   "iast": "rajaḥ-andhaḥ",
+   "deva": "रजः-अन्धः",
+   "te": "రజః-అంధః",
+   "en": [
+    "blinded by passion"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "naatyādṛtaḥ",
+   "iast": "na atyādṛtaḥ",
+   "deva": "न अत्यादृतः",
+   "te": "న అత్యాదృతః",
+   "en": [
+    "not respectful"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "aśāntiḥ",
+   "iast": "aśāntiḥ",
+   "deva": "अशान्तिः",
+   "te": "అశాంతిః",
+   "en": [
+    "restless"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "āsīt",
+   "iast": "āsīt",
+   "deva": "आसीत्",
+   "te": "ఆసీత్",
+   "en": [
+    "was"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "vyarundha",
+   "iast": "vyarundha",
+   "deva": "व्यरुन्ध",
+   "te": "వ్యరుంధ",
+   "en": [
+    "opposed"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "bhavattanum",
+   "iast": "bhavat-tanum",
+   "deva": "भवत्-तनुम्",
+   "te": "భవత్-తనుమ్",
+   "en": [
+    "Your own form"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "śarvam",
+   "iast": "śarvam",
+   "deva": "शर्वम्",
+   "te": "శర్వమ్",
+   "en": [
+    "Śiva"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "vairapiśune",
+   "iast": "vaira-piśune",
+   "deva": "वैर-पिशुने",
+   "te": "వైర-పిశునే",
+   "en": [
+    "spitefully hostile"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "svasutām",
+   "iast": "sva-sutām",
+   "deva": "स्व-सुताम्",
+   "te": "స్వ-సుతామ్",
+   "en": [
+    "his own daughter"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "vyamānīt",
+   "iast": "vyamānīt",
+   "deva": "व्यमानीत्",
+   "te": "వ్యమానీత్",
+   "en": [
+    "insulted"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.9"
+    }
+   ]
+  },
+  {
+   "id": "kruddhaīśamarditamakhaḥ",
+   "iast": "kruddha-īśa-mardita-makhaḥ",
+   "deva": "क्रुद्ध-ईश-मर्दित-मखः",
+   "te": "క్రుద్ధ-ఈశ-మర్దిత-మఖః",
+   "en": [
+    "his sacrifice destroyed by the angry Śiva"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    }
+   ]
+  },
+  {
+   "id": "kṛttaśīrṣaḥ",
+   "iast": "kṛtta-śīrṣaḥ",
+   "deva": "कृत्त-शीर्षः",
+   "te": "కృత్త-శీర్షః",
+   "en": [
+    "beheaded"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    }
+   ]
+  },
+  {
+   "id": "devaprasāditaharāt",
+   "iast": "deva-prasādita-harāt",
+   "deva": "देव-प्रसादित-हरात्",
+   "te": "దేవ-ప్రసాదిత-హరాత్",
+   "en": [
+    "from Śiva, appeased by the gods"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    }
+   ]
+  },
+  {
+   "id": "labdhajīvaḥ",
+   "iast": "labdha-jīvaḥ",
+   "deva": "लब्ध-जीवः",
+   "te": "లబ్ధ-జీవః",
+   "en": [
+    "regaining life"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    }
+   ]
+  },
+  {
+   "id": "tvatpūritakratuvaraḥ",
+   "iast": "tvat-pūrita-kratu-varaḥ",
+   "deva": "त्वत्-पूरित-क्रतु-वरः",
+   "te": "త్వత్-పూరిత-క్రతు-వరః",
+   "en": [
+    "his great sacrifice completed by You"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    }
+   ]
+  },
+  {
+   "id": "praśāntikara",
+   "iast": "praśānti-kara",
+   "deva": "प्रशान्ति-कर",
+   "te": "ప్రశాంతి-కర",
+   "en": [
+    "O giver of peace"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    }
+   ]
+  },
+  {
+   "id": "marutpuraīśa",
+   "iast": "marut-pura-īśa",
+   "deva": "मरुत्-पुर-ईश",
+   "te": "మరుత్-పుర-ఈశ",
+   "en": [
+    "O Lord of Guruvāyūr"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "16",
+     "label": "Narayaneeyam 16.10"
+    }
+   ]
+  },
+  {
+   "id": "uttānapādanṛpateḥ",
+   "iast": "uttānapāda-nṛpateḥ",
+   "deva": "उत्तानपाद-नृपतेः",
+   "te": "ఉత్తానపాద-నృపతేః",
+   "en": [
+    "of King Uttānapāda"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    }
+   ]
+  },
+  {
+   "id": "manunandanasya",
+   "iast": "manu-nandanasya",
+   "deva": "मनु-नन्दनस्य",
+   "te": "మను-నందనస్య",
+   "en": [
+    "son of Manu"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    }
+   ]
+  },
+  {
+   "id": "jāyā",
+   "iast": "jāyā",
+   "deva": "जाया",
+   "te": "జాయా",
+   "en": [
+    "wife"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    }
+   ]
+  },
+  {
+   "id": "abhīṣṭā",
+   "iast": "abhīṣṭā",
+   "deva": "अभीष्टा",
+   "te": "అభీష్టా",
+   "en": [
+    "beloved"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    }
+   ]
+  },
+  {
+   "id": "anyā",
+   "iast": "anyā",
+   "deva": "अन्या",
+   "te": "అన్యా",
+   "en": [
+    "the other"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    }
+   ]
+  },
+  {
+   "id": "sunītiḥ",
+   "iast": "sunītiḥ",
+   "deva": "सुनीतिः",
+   "te": "సునీతిః",
+   "en": [
+    "Sunīti"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    }
+   ]
+  },
+  {
+   "id": "bhartuḥ",
+   "iast": "bhartuḥ",
+   "deva": "भर्तुः",
+   "te": "భర్తుః",
+   "en": [
+    "by her husband"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    }
+   ]
+  },
+  {
+   "id": "anādṛtā",
+   "iast": "anādṛtā",
+   "deva": "अनादृता",
+   "te": "అనాదృతా",
+   "en": [
+    "neglected"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    }
+   ]
+  },
+  {
+   "id": "agatiḥ",
+   "iast": "agatiḥ",
+   "deva": "अगतिः",
+   "te": "అగతిః",
+   "en": [
+    "having no other refuge"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    }
+   ]
+  },
+  {
+   "id": "gatāabhūt",
+   "iast": "gatā abhūt",
+   "deva": "गता अभूत्",
+   "te": "గతా అభూత్",
+   "en": [
+    "went"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.1"
+    }
+   ]
+  },
+  {
+   "id": "aṅke",
+   "iast": "aṅke",
+   "deva": "अङ्के",
+   "te": "అంకే",
+   "en": [
+    "on the lap"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "pituḥ",
+   "iast": "pituḥ",
+   "deva": "पितुः",
+   "te": "పితుః",
+   "en": [
+    "of his father"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "suruciputrakam",
+   "iast": "suruci-putrakam",
+   "deva": "सुरुचि-पुत्रकम्",
+   "te": "సురుచి-పుత్రకమ్",
+   "en": [
+    "Suruci's son"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "sunītisutaḥ",
+   "iast": "sunīti-sutaḥ",
+   "deva": "सुनीति-सुतः",
+   "te": "సునీతి-సుతః",
+   "en": [
+    "Sunīti's son"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "adhirokṣyan",
+   "iast": "adhirokṣyan",
+   "deva": "अधिरोक्ष्यन्",
+   "te": "అధిరోక్ష్యన్",
+   "en": [
+    "wishing to climb up too"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "ācikṣipe",
+   "iast": "ācikṣipe",
+   "deva": "आचिक्षिपे",
+   "te": "ఆచిక్షిపే",
+   "en": [
+    "was rebuked"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "śiśuḥ",
+   "iast": "śiśuḥ",
+   "deva": "शिशुः",
+   "te": "శిశుః",
+   "en": [
+    "the child"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "sutarām",
+   "iast": "sutarām",
+   "deva": "सुतराम्",
+   "te": "సుతరామ్",
+   "en": [
+    "harshly"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "surucyā",
+   "iast": "surucyā",
+   "deva": "सुरुच्या",
+   "te": "సురుచ్యా",
+   "en": [
+    "by Suruci"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "dussantyajā",
+   "iast": "dussantyajā",
+   "deva": "दुस्सन्त्यजा",
+   "te": "దుస్సంత్యజా",
+   "en": [
+    "hard to give up"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "bhavatvimukhaiḥ",
+   "iast": "bhavat-vimukhaiḥ",
+   "deva": "भवत्-विमुखैः",
+   "te": "భవత్-విముఖైః",
+   "en": [
+    "by those turned away from You"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "asūyā",
+   "iast": "asūyā",
+   "deva": "असूया",
+   "te": "అసూయా",
+   "en": [
+    "jealousy"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.2"
+    }
+   ]
+  },
+  {
+   "id": "tvatmohite",
+   "iast": "tvat-mohite",
+   "deva": "त्वत्-मोहिते",
+   "te": "త్వత్-మోహితే",
+   "en": [
+    "deluded by You"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    }
+   ]
+  },
+  {
+   "id": "pitaripaśyati",
+   "iast": "pitari paśyati",
+   "deva": "पितरि पश्यति",
+   "te": "పితరి పశ్యతి",
+   "en": [
+    "as his father looked on"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    }
+   ]
+  },
+  {
+   "id": "dāravaśye",
+   "iast": "dāra-vaśye",
+   "deva": "दार-वश्ये",
+   "te": "దార-వశ్యే",
+   "en": [
+    "under his wife's sway"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    }
+   ]
+  },
+  {
+   "id": "duruktinihataḥ",
+   "iast": "durukti-nihataḥ",
+   "deva": "दुरुक्ति-निहतः",
+   "te": "దురుక్తి-నిహతః",
+   "en": [
+    "wounded by harsh words"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    }
+   ]
+  },
+  {
+   "id": "nijaambām",
+   "iast": "nija-ambām",
+   "deva": "निज-अम्बाम्",
+   "te": "నిజ-అంబామ్",
+   "en": [
+    "to his mother"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    }
+   ]
+  },
+  {
+   "id": "svakarmagatisantaraṇāya",
+   "iast": "sva-karma-gati-santaraṇāya",
+   "deva": "स्व-कर्म-गति-सन्तरणाय",
+   "te": "స్వ-కర్మ-గతి-సంతరణాయ",
+   "en": [
+    "to cross the course of one's own karma"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    }
+   ]
+  },
+  {
+   "id": "puṃsām",
+   "iast": "puṃsām",
+   "deva": "पुंसाम्",
+   "te": "పుంసామ్",
+   "en": [
+    "for people"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    }
+   ]
+  },
+  {
+   "id": "tvatpādam",
+   "iast": "tvat-pādam",
+   "deva": "त्वत्-पादम्",
+   "te": "త్వత్-పాదమ్",
+   "en": [
+    "Your feet alone"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    }
+   ]
+  },
+  {
+   "id": "śiśave",
+   "iast": "śiśave",
+   "deva": "शिशवे",
+   "te": "శిశవే",
+   "en": [
+    "to the child"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    }
+   ]
+  },
+  {
+   "id": "śaśaṃsa",
+   "iast": "śaśaṃsa",
+   "deva": "शशंस",
+   "te": "శశంస",
+   "en": [
+    "told of"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.3"
+    }
+   ]
+  },
+  {
+   "id": "ākarṇya",
+   "iast": "ākarṇya",
+   "deva": "आकर्ण्य",
+   "te": "ఆకర్ణ్య",
+   "en": [
+    "hearing this"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    }
+   ]
+  },
+  {
+   "id": "bhavatarcananiścitaātmā",
+   "iast": "bhavat-arcana-niścita-ātmā",
+   "deva": "भवत्-अर्चन-निश्चित-आत्मा",
+   "te": "భవత్-అర్చన-నిశ్చిత-ఆత్మా",
+   "en": [
+    "resolved to worship You"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    }
+   ]
+  },
+  {
+   "id": "mānī",
+   "iast": "mānī",
+   "deva": "मानी",
+   "te": "మానీ",
+   "en": [
+    "proud"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    }
+   ]
+  },
+  {
+   "id": "niretya",
+   "iast": "niretya",
+   "deva": "निरेत्य",
+   "te": "నిరేత్య",
+   "en": [
+    "leaving"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    }
+   ]
+  },
+  {
+   "id": "nagarāt",
+   "iast": "nagarāt",
+   "deva": "नगरात्",
+   "te": "నగరాత్",
+   "en": [
+    "the city"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    }
+   ]
+  },
+  {
+   "id": "pañcavarṣaḥ",
+   "iast": "pañca-varṣaḥ",
+   "deva": "पञ्च-वर्षः",
+   "te": "పంచ-వర్షః",
+   "en": [
+    "five years old"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    }
+   ]
+  },
+  {
+   "id": "sandṛṣṭanāradaniveditamantramārgaḥ",
+   "iast": "sandṛṣṭa-nārada-nivedita-mantra-mārgaḥ",
+   "deva": "सन्दृष्ट-नारद-निवेदित-मन्त्र-मार्गः",
+   "te": "సందృష్ట-నారద-నివేదిత-మంత్ర-మార్గః",
+   "en": [
+    "taught the mantra and its method by Nārada, whom he met"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    }
+   ]
+  },
+  {
+   "id": "ārarādha",
+   "iast": "ārarādha",
+   "deva": "आरराध",
+   "te": "ఆరరాధ",
+   "en": [
+    "worshipped"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    }
+   ]
+  },
+  {
+   "id": "madhukānanaante",
+   "iast": "madhu-kānana-ante",
+   "deva": "मधु-कानन-अन्ते",
+   "te": "మధు-కానన-అంతే",
+   "en": [
+    "in the Madhu forest"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.4"
+    }
+   ]
+  },
+  {
+   "id": "tāte",
+   "iast": "tāte",
+   "deva": "ताते",
+   "te": "తాతే",
+   "en": [
+    "his father"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    }
+   ]
+  },
+  {
+   "id": "viṣaṇṇahṛdaye",
+   "iast": "viṣaṇṇa-hṛdaye",
+   "deva": "विषण्ण-हृदये",
+   "te": "విషణ్ణ-హృదయే",
+   "en": [
+    "grieving at heart"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    }
+   ]
+  },
+  {
+   "id": "nagarīm",
+   "iast": "nagarīm",
+   "deva": "नगरीम्",
+   "te": "నగరీమ్",
+   "en": [
+    "to the city",
+    "the city"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    }
+   ]
+  },
+  {
+   "id": "gatena",
+   "iast": "gatena",
+   "deva": "गतेन",
+   "te": "గతేన",
+   "en": [
+    "who had gone"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    }
+   ]
+  },
+  {
+   "id": "śrīnāradena",
+   "iast": "śrī-nāradena",
+   "deva": "श्री-नारदेन",
+   "te": "శ్రీ-నారదేన",
+   "en": [
+    "by Nārada"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    }
+   ]
+  },
+  {
+   "id": "parisāntvitacittavṛttau",
+   "iast": "parisāntvita-citta-vṛttau",
+   "deva": "परिसान्त्वित-चित्त-वृत्तौ",
+   "te": "పరిసాంత్విత-చిత్త-వృత్తౌ",
+   "en": [
+    "consoled"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    }
+   ]
+  },
+  {
+   "id": "bālaḥ",
+   "iast": "bālaḥ",
+   "deva": "बालः",
+   "te": "బాలః",
+   "en": [
+    "the boy"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    }
+   ]
+  },
+  {
+   "id": "tvatarpitamanāḥ",
+   "iast": "tvat-arpita-manāḥ",
+   "deva": "त्वत्-अर्पित-मनाः",
+   "te": "త్వత్-అర్పిత-మనాః",
+   "en": [
+    "his mind given to You"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    }
+   ]
+  },
+  {
+   "id": "kramavardhitena",
+   "iast": "krama-vardhitena",
+   "deva": "क्रम-वर्धितेन",
+   "te": "క్రమ-వర్ధితేన",
+   "en": [
+    "gradually increased"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    }
+   ]
+  },
+  {
+   "id": "ninye",
+   "iast": "ninye",
+   "deva": "निन्ये",
+   "te": "నిన్యే",
+   "en": [
+    "spent"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    }
+   ]
+  },
+  {
+   "id": "kaṭhoratapasā",
+   "iast": "kaṭhora-tapasā",
+   "deva": "कठोर-तपसा",
+   "te": "కఠోర-తపసా",
+   "en": [
+    "in severe penance"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    }
+   ]
+  },
+  {
+   "id": "pañcamāsān",
+   "iast": "pañca-māsān",
+   "deva": "पञ्च-मासान्",
+   "te": "పంచ-మాసాన్",
+   "en": [
+    "five months"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.5"
+    }
+   ]
+  },
+  {
+   "id": "tapobalanirucchvasite",
+   "iast": "tapo-bala-nirucchvasite",
+   "deva": "तपो-बल-निरुच्छ्वसिते",
+   "te": "తపో-బల-నిరుచ్ఛ్వసితే",
+   "en": [
+    "breathless from the power of his penance"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
+    }
+   ]
+  },
+  {
+   "id": "dikante",
+   "iast": "dik-ante",
+   "deva": "दिक्-अन्ते",
+   "te": "దిక్-అంతే",
+   "en": [
+    "as the world became"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
+    }
+   ]
+  },
+  {
+   "id": "devaarthitaḥ",
+   "iast": "deva-arthitaḥ",
+   "deva": "देव-अर्थितः",
+   "te": "దేవ-అర్థితః",
+   "en": [
+    "entreated by the gods"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
+    }
+   ]
+  },
+  {
+   "id": "udayatkaruṇāārdracetāḥ",
+   "iast": "udayat-karuṇā-ārdra-cetāḥ",
+   "deva": "उदयत्-करुणा-आर्द्र-चेताः",
+   "te": "ఉదయత్-కరుణా-ఆర్ద్ర-చేతాః",
+   "en": [
+    "Your heart softened by rising compassion"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
+    }
+   ]
+  },
+  {
+   "id": "tvatrūpacitrasanilīnamateḥ",
+   "iast": "tvat-rūpa-cit-rasa-nilīna-mateḥ",
+   "deva": "त्वत्-रूप-चित्-रस-निलीन-मतेः",
+   "te": "త్వత్-రూప-చిత్-రస-నిలీన-మతేః",
+   "en": [
+    "of him whose mind was absorbed in the blissful awareness of Your form"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
+    }
+   ]
+  },
+  {
+   "id": "āvirbabhūvitha",
+   "iast": "āvirbabhūvitha",
+   "deva": "आविर्बभूविथ",
+   "te": "ఆవిర్బభూవిథ",
+   "en": [
+    "appeared"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
+    }
+   ]
+  },
+  {
+   "id": "garuḍaadhirūḍhaḥ",
+   "iast": "garuḍa-adhirūḍhaḥ",
+   "deva": "गरुड-अधिरूढः",
+   "te": "గరుడ-అధిరూఢః",
+   "en": [
+    "mounted on Garuḍa"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.6"
+    }
+   ]
+  },
+  {
+   "id": "tvatdarśanapramadabhārataraṅgitam",
+   "iast": "tvat-darśana-pramada-bhāra-taraṅgitam",
+   "deva": "त्वत्-दर्शन-प्रमद-भार-तरङ्गितम्",
+   "te": "త్వత్-దర్శన-ప్రమద-భార-తరంగితమ్",
+   "en": [
+    "surging with the joy of seeing You"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    }
+   ]
+  },
+  {
+   "id": "dṛgbhyām",
+   "iast": "dṛgbhyām",
+   "deva": "दृग्भ्याम्",
+   "te": "దృగ్భ్యామ్",
+   "en": [
+    "with his eyes"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    }
+   ]
+  },
+  {
+   "id": "nimagnamiva",
+   "iast": "nimagnam iva",
+   "deva": "निमग्नम् इव",
+   "te": "నిమగ్నమ్ ఇవ",
+   "en": [
+    "as if immersed"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    }
+   ]
+  },
+  {
+   "id": "rūparasāyane",
+   "iast": "rūpa-rasāyane",
+   "deva": "रूप-रसायने",
+   "te": "రూప-రసాయనే",
+   "en": [
+    "in the nectar of the form"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    }
+   ]
+  },
+  {
+   "id": "tuṣṭūṣamāṇam",
+   "iast": "tuṣṭūṣamāṇam",
+   "deva": "तुष्टूषमाणम्",
+   "te": "తుష్టూషమాణమ్",
+   "en": [
+    "wishing to praise"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    }
+   ]
+  },
+  {
+   "id": "avagamya",
+   "iast": "avagamya",
+   "deva": "अवगम्य",
+   "te": "అవగమ్య",
+   "en": [
+    "knowing"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    }
+   ]
+  },
+  {
+   "id": "kapoladeśe",
+   "iast": "kapola-deśe",
+   "deva": "कपोल-देशे",
+   "te": "కపోల-దేశే",
+   "en": [
+    "on the cheek"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    }
+   ]
+  },
+  {
+   "id": "saṃspṛṣṭavānasi",
+   "iast": "saṃspṛṣṭavān asi",
+   "deva": "संस्पृष्टवान् असि",
+   "te": "సంస్పృష్టవాన్ అసి",
+   "en": [
+    "You touched"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    }
+   ]
+  },
+  {
+   "id": "dareṇa",
+   "iast": "dareṇa",
+   "deva": "दरेण",
+   "te": "దరేణ",
+   "en": [
+    "with the conch"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    }
+   ]
+  },
+  {
+   "id": "ādareṇa",
+   "iast": "ādareṇa",
+   "deva": "आदरेण",
+   "te": "ఆదరేణ",
+   "en": [
+    "with affection"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.7"
+    }
+   ]
+  },
+  {
+   "id": "vibodhavimalam",
+   "iast": "vibodha-vimalam",
+   "deva": "विबोध-विमलम्",
+   "te": "విబోధ-విమలమ్",
+   "en": [
+    "pure with awakened knowledge"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    }
+   ]
+  },
+  {
+   "id": "praṇuvantam",
+   "iast": "praṇuvantam",
+   "deva": "प्रणुवन्तम्",
+   "te": "ప్రణువంతమ్",
+   "en": [
+    "praising"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    }
+   ]
+  },
+  {
+   "id": "ābhāṣathāḥ",
+   "iast": "ābhāṣathāḥ",
+   "deva": "आभाषथाः",
+   "te": "ఆభాషథాః",
+   "en": [
+    "addressed"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    }
+   ]
+  },
+  {
+   "id": "tadīyabhāvam",
+   "iast": "tadīya-bhāvam",
+   "deva": "तदीय-भावम्",
+   "te": "తదీయ-భావమ్",
+   "en": [
+    "his inner feeling"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    }
+   ]
+  },
+  {
+   "id": "samanubhūya",
+   "iast": "samanubhūya",
+   "deva": "समनुभूय",
+   "te": "సమనుభూయ",
+   "en": [
+    "enjoying"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    }
+   ]
+  },
+  {
+   "id": "sarvauttaram",
+   "iast": "sarva-uttaram",
+   "deva": "सर्व-उत्तरम्",
+   "te": "సర్వ-ఉత్తరమ్",
+   "en": [
+    "highest of all"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    }
+   ]
+  },
+  {
+   "id": "dhruva",
+   "iast": "dhruva",
+   "deva": "ध्रुव",
+   "te": "ధ్రువ",
+   "en": [
+    "O Dhruva"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    }
+   ]
+  },
+  {
+   "id": "vinivṛttihīnam",
+   "iast": "vinivṛtti-hīnam",
+   "deva": "विनिवृत्ति-हीनम्",
+   "te": "వినివృత్తి-హీనమ్",
+   "en": [
+    "from which there is no return"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.8"
+    }
+   ]
+  },
+  {
+   "id": "itiūciṣitvayi",
+   "iast": "iti ūciṣi tvayi",
+   "deva": "इति ऊचिषि त्वयि",
+   "te": "ఇతి ఊచిషి త్వయి",
+   "en": [
+    "when You had said this"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    }
+   ]
+  },
+  {
+   "id": "gate",
+   "iast": "gate",
+   "deva": "गते",
+   "te": "గతే",
+   "en": [
+    "and gone",
+    "having gone"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    }
+   ]
+  },
+  {
+   "id": "nṛpanandanaḥ",
+   "iast": "nṛpa-nandanaḥ",
+   "deva": "नृप-नन्दनः",
+   "te": "నృప-నందనః",
+   "en": [
+    "the prince"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    }
+   ]
+  },
+  {
+   "id": "ānanditaakhilajanaḥ",
+   "iast": "ānandita-akhila-janaḥ",
+   "deva": "आनन्दित-अखिल-जनः",
+   "te": "ఆనందిత-అఖిల-జనః",
+   "en": [
+    "delighting all the people"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    }
+   ]
+  },
+  {
+   "id": "reme",
+   "iast": "reme",
+   "deva": "रेमे",
+   "te": "రేమే",
+   "en": [
+    "rejoiced"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    }
+   ]
+  },
+  {
+   "id": "bhavatanugrahapūrṇakāmaḥ",
+   "iast": "bhavat-anugraha-pūrṇa-kāmaḥ",
+   "deva": "भवत्-अनुग्रह-पूर्ण-कामः",
+   "te": "భవత్-అనుగ్రహ-పూర్ణ-కామః",
+   "en": [
+    "his wishes fulfilled by Your grace"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    }
+   ]
+  },
+  {
+   "id": "vanam",
+   "iast": "vanam",
+   "deva": "वनम्",
+   "te": "వనమ్",
+   "en": [
+    "to the forest"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    },
+    {
+     "src": "narayaneeyam",
+     "group": "14",
+     "label": "Narayaneeyam 14.10"
+    }
+   ]
+  },
+  {
+   "id": "ādṛtarājyabhāraḥ",
+   "iast": "ādṛta-rājya-bhāraḥ",
+   "deva": "आदृत-राज्य-भारः",
+   "te": "ఆదృత-రాజ్య-భారః",
+   "en": [
+    "taking up the burden of the kingdom"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.9"
+    }
+   ]
+  },
+  {
+   "id": "yakṣeṇa",
+   "iast": "yakṣeṇa",
+   "deva": "यक्षेण",
+   "te": "యక్షేణ",
+   "en": [
+    "by a Yakṣa"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "nihate",
+   "iast": "nihate",
+   "deva": "निहते",
+   "te": "నిహతే",
+   "en": [
+    "killed"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "uttameasmin",
+   "iast": "uttame asmin",
+   "deva": "उत्तमे अस्मिन्",
+   "te": "ఉత్తమే అస్మిన్",
+   "en": [
+    "when Uttama"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "yakṣaiḥ",
+   "iast": "yakṣaiḥ",
+   "deva": "यक्षैः",
+   "te": "యక్షైః",
+   "en": [
+    "with the Yakṣas"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "yuddhanirataḥ",
+   "iast": "yuddha-nirataḥ",
+   "deva": "युद्ध-निरतः",
+   "te": "యుద్ధ-నిరతః",
+   "en": [
+    "engaged in war"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "virataḥ",
+   "iast": "virataḥ",
+   "deva": "विरतः",
+   "te": "విరతః",
+   "en": [
+    "stopped"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "manuuktyā",
+   "iast": "manu-uktyā",
+   "deva": "मनु-उक्त्या",
+   "te": "మను-ఉక్త్యా",
+   "en": [
+    "at Manu's word"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "śāntyā",
+   "iast": "śāntyā",
+   "deva": "शान्त्या",
+   "te": "శాంత్యా",
+   "en": [
+    "by his calm"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "prasannahṛdayāt",
+   "iast": "prasanna-hṛdayāt",
+   "deva": "प्रसन्न-हृदयात्",
+   "te": "ప్రసన్న-హృదయాత్",
+   "en": [
+    "pleased at heart"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "dhanadāt",
+   "iast": "dhanadāt",
+   "deva": "धनदात्",
+   "te": "ధనదాత్",
+   "en": [
+    "from Kubera"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "upetāt",
+   "iast": "upetāt",
+   "deva": "उपेतात्",
+   "te": "ఉపేతాత్",
+   "en": [
+    "who came"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "tvatbhaktim",
+   "iast": "tvat-bhaktim",
+   "deva": "त्वत्-भक्तिम्",
+   "te": "త్వత్-భక్తిమ్",
+   "en": [
+    "devotion to You alone"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "sudṛḍhām",
+   "iast": "sudṛḍhām",
+   "deva": "सुदृढाम्",
+   "te": "సుదృఢామ్",
+   "en": [
+    "very firm"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "avṛṇot",
+   "iast": "avṛṇot",
+   "deva": "अवृणोत्",
+   "te": "అవృణోత్",
+   "en": [
+    "chose"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "mahātmā",
+   "iast": "mahātmā",
+   "deva": "महात्मा",
+   "te": "మహాత్మా",
+   "en": [
+    "the great soul"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.10"
+    }
+   ]
+  },
+  {
+   "id": "bhavatpuruṣanītavimānayātaḥ",
+   "iast": "bhavat-puruṣa-nīta-vimāna-yātaḥ",
+   "deva": "भवत्-पुरुष-नीत-विमान-यातः",
+   "te": "భవత్-పురుష-నీత-విమాన-యాతః",
+   "en": [
+    "travelling in an aerial car brought by Your attendants"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
+    }
+   ]
+  },
+  {
+   "id": "mātrāsamam",
+   "iast": "mātrā samam",
+   "deva": "मात्रा समम्",
+   "te": "మాత్రా సమమ్",
+   "en": [
+    "with his mother"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
+    }
+   ]
+  },
+  {
+   "id": "dhruvapade",
+   "iast": "dhruva-pade",
+   "deva": "ध्रुव-पदे",
+   "te": "ధ్రువ-పదే",
+   "en": [
+    "in the Pole Star"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
+    }
+   ]
+  },
+  {
+   "id": "muditaḥ",
+   "iast": "muditaḥ",
+   "deva": "मुदितः",
+   "te": "ముదితః",
+   "en": [
+    "joyfully"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
+    }
+   ]
+  },
+  {
+   "id": "svabhṛtyajanapālanaloladhīḥ",
+   "iast": "sva-bhṛtya-jana-pālana-lola-dhīḥ",
+   "deva": "स्व-भृत्य-जन-पालन-लोल-धीः",
+   "te": "స్వ-భృత్య-జన-పాలన-లోల-ధీః",
+   "en": [
+    "eager to protect Your servants"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
+    }
+   ]
+  },
+  {
+   "id": "āmayaoghān",
+   "iast": "āmaya-oghān",
+   "deva": "आमय-ओघान्",
+   "te": "ఆమయ-ఓఘాన్",
+   "en": [
+    "floods of illness"
+   ],
+   "te_meaning": "",
+   "refs": [
+    {
+     "src": "narayaneeyam",
+     "group": "17",
+     "label": "Narayaneeyam 17.11"
     }
    ]
   },
@@ -208485,35 +212644,35 @@
     "స్వాహాం హవిర్భుజి సతీం గిరిశే త్వదంశే ॥ 1 ॥"
    ],
    "iast": [
-    "dakṣo viriñcatanayo’tha manostanūjāṃ",
-    "labdhvā prasūtimiha ṣoḍaśa cāpa kanyāḥ |",
+    "dakṣo viriñca-tanayo ’tha manos tanūjāṃ",
+    "labdhvā prasūtim iha ṣoḍaśa cāpa kanyāḥ |",
     "dharme trayodaśa dadau pitṛṣu svadhāṃ ca",
-    "svāhāṃ havirbhuji satīṃ giriśe tvadaṃśe || 1 ||"
+    "svāhāṃ havirbhuji satīṃ giriśe tvad-aṃśe || 1 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "తర్వాత బ్రహ్మ కుమారుడైన దక్షుడు మనువు కుమార్తె ప్రసూతిని వివాహమాడి పదహారు మంది కుమార్తెలను పొందాడు. పదముగ్గురిని ధర్మునికి, స్వధను పితృదేవతలకు, స్వాహాను అగ్నికి, సతిని నీ అంశమైన శివునికి ఇచ్చాడు.",
+   "en_meaning": "Then Dakṣa, son of Brahmā, married Manu's daughter Prasūti and had sixteen daughters. He gave thirteen to Dharma, Svadhā to the ancestors, Svāhā to Agni, and Satī to Śiva, who is a part of You.",
+   "words": "dakṣaḥ (Dakṣa), viriñca-tanayaḥ (son of Brahmā), atha (then), manoḥ (of Manu), tanūjām (daughter), labdhvā (marrying), prasūtim (Prasūti), iha (here), ṣoḍaśa (sixteen), ca (and), āpa (had), kanyāḥ (daughters), dharme (to Dharma), trayodaśa (thirteen), dadau (gave), pitṛṣu (to the ancestors), svadhām (Svadhā), ca (and), svāhām (Svāhā), havirbhuji (to Agni, the eater of offerings), satīm (Satī), giriśe (to Śiva), tvat-aṃśe (a part of You).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_016.html",
    "block": 0,
    "split": {
     "deva": [
-     "दक्षो विरिञ्चतनयोऽथ मनोस्तनूजां",
-     "लब्ध्वा प्रसूतिमिह षोडश चाप कन्याः ।",
+     "दक्षो विरिञ्च तनयोऽथ मनोस् तनूजां",
+     "लब्ध्वा प्रसूतिम् इह षोडश चाप कन्याः ।",
      "धर्मे त्रयोदश ददौ पितृषु स्वधां च",
-     "स्वाहां हविर्भुजि सतीं गिरिशे त्वदंशे ॥ १ ॥"
+     "स्वाहां हविर्भुजि सतीं गिरिशे त्वद् अंशे ॥ १ ॥"
     ],
     "te": [
-     "దక్షో విరించతనయోఽథ మనోస్తనూజాం",
-     "లబ్ధ్వా ప్రసూతిమిహ షోడశ చాప కన్యాః ।",
+     "దక్షో విరించ తనయోఽథ మనోస్ తనూజాం",
+     "లబ్ధ్వా ప్రసూతిమ్ ఇహ షోడశ చాప కన్యాః ।",
      "ధర్మే త్రయోదశ దదౌ పితృషు స్వధాం చ",
-     "స్వాహాం హవిర్భుజి సతీం గిరిశే త్వదంశే ॥ 1 ॥"
+     "స్వాహాం హవిర్భుజి సతీం గిరిశే త్వద్ అంశే ॥ 1 ॥"
     ],
     "iast": [
-     "dakṣo viriñcatanayo’tha manostanūjāṃ",
-     "labdhvā prasūtimiha ṣoḍaśa cāpa kanyāḥ |",
+     "dakṣo viriñca tanayo ’tha manos tanūjāṃ",
+     "labdhvā prasūtim iha ṣoḍaśa cāpa kanyāḥ |",
      "dharme trayodaśa dadau pitṛṣu svadhāṃ ca",
-     "svāhāṃ havirbhuji satīṃ giriśe tvadaṃśe || 1 ||"
+     "svāhāṃ havirbhuji satīṃ giriśe tvad aṃśe || 1 ||"
     ]
    }
   },
@@ -208536,35 +212695,35 @@
     "పుష్పోత్కరాన్ ప్రవవృషుర్నునువుః సురౌఘాః ॥ 2 ॥"
    ],
    "iast": [
-    "mūrtirhi dharmagṛhiṇī suṣuve bhavantaṃ",
-    "nārāyaṇaṃ narasakhaṃ mahitānubhāvam |",
-    "yajjanmani pramuditāḥ kṛtatūryaghoṣāḥ",
-    "puṣpotkarān pravavṛṣurnunuvuḥ suraughāḥ || 2 ||"
+    "mūrtir hi dharma-gṛhiṇī suṣuve bhavantaṃ",
+    "nārāyaṇaṃ nara-sakhaṃ mahitānubhāvam |",
+    "yaj-janmani pramuditāḥ kṛta-tūrya-ghoṣāḥ",
+    "puṣpotkarān pravavṛṣur nunuvuḥ suraughāḥ || 2 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "ధర్ముని భార్య మూర్తి, నరుడు తోడుగా ఉన్న, గొప్ప మహిమ గల నారాయణుడిగా నిన్ను కన్నది. ఆ జననంలో దేవతలు ఆనందంతో వాద్యాలు మోగించి, పూలవాన కురిపించి, స్తుతించారు.",
+   "en_meaning": "Mūrti, wife of Dharma, gave birth to You as Nārāyaṇa of glorious power, with Nara as Your companion. At Your birth the hosts of gods rejoiced, sounded trumpets, rained showers of flowers and sang Your praise.",
+   "words": "mūrtiḥ (Mūrti), hi (indeed), dharma-gṛhiṇī (wife of Dharma), suṣuve (gave birth to), bhavantam (You), nārāyaṇam (as Nārāyaṇa), nara-sakham (with Nara as companion), mahita-anubhāvam (of glorious power), yat-janmani (at whose birth), pramuditāḥ (rejoicing), kṛta-tūrya-ghoṣāḥ (sounding trumpets), puṣpa-utkarān (showers of flowers), pravavṛṣuḥ (rained), nunuvuḥ (praised), sura-oghāḥ (the hosts of gods).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_016.html",
    "block": 1,
    "split": {
     "deva": [
-     "मूर्तिर्हि धर्मगृहिणी सुषुवे भवन्तं",
+     "मूर्तिर् हि धर्मगृहिणी सुषुवे भवन्तं",
      "नारायणं नरसखं महितानुभावम् ।",
-     "यज्जन्मनि प्रमुदिताः कृततूर्यघोषाः",
-     "पुष्पोत्करान् प्रववृषुर्नुनुवुः सुरौघाः ॥ २ ॥"
+     "यज् जन्मनि प्रमुदिताः कृत तूर्य घोषाः",
+     "पुष्पोत्करान् प्रववृषुर् नुनुवुः सुरौघाः ॥ २ ॥"
     ],
     "te": [
-     "మూర్తిర్హి ధర్మగృహిణీ సుషువే భవంతం",
+     "మూర్తిర్ హి ధర్మగృహిణీ సుషువే భవంతం",
      "నారాయణం నరసఖం మహితానుభావమ్ ।",
-     "యజ్జన్మని ప్రముదితాః కృతతూర్యఘోషాః",
-     "పుష్పోత్కరాన్ ప్రవవృషుర్నునువుః సురౌఘాః ॥ 2 ॥"
+     "యజ్ జన్మని ప్రముదితాః కృత తూర్య ఘోషాః",
+     "పుష్పోత్కరాన్ ప్రవవృషుర్ నునువుః సురౌఘాః ॥ 2 ॥"
     ],
     "iast": [
-     "mūrtirhi dharmagṛhiṇī suṣuve bhavantaṃ",
-     "nārāyaṇaṃ narasakhaṃ mahitānubhāvam |",
-     "yajjanmani pramuditāḥ kṛtatūryaghoṣāḥ",
-     "puṣpotkarān pravavṛṣurnunuvuḥ suraughāḥ || 2 ||"
+     "mūrtir hi dharma-gṛhiṇī suṣuve bhavantaṃ",
+     "nārāyaṇaṃ nara-sakhaṃ mahitānubhāvam |",
+     "yaj janmani pramuditāḥ kṛta tūrya ghoṣāḥ",
+     "puṣpotkarān pravavṛṣur nunuvuḥ suraughāḥ || 2 ||"
     ]
    }
   },
@@ -208587,35 +212746,35 @@
     "శిష్టైకకంకటమముం న్యహతాం సలీలమ్ ॥ 3 ॥"
    ],
    "iast": [
-    "daityaṃ sahasrakavacaṃ kavacaiḥ parītaṃ",
-    "sāhasravatsaratapassamarābhilavyaiḥ |",
-    "paryāyanirmitatapassamarau bhavantau",
-    "śiṣṭaikakaṅkaṭamamuṃ nyahatāṃ salīlam || 3 ||"
+    "daityaṃ sahasra-kavacaṃ kavacaiḥ parītaṃ",
+    "sāhasra-vatsara-tapas-samarābhilavyaiḥ |",
+    "paryāya-nirmita-tapas-samarau bhavantau",
+    "śiṣṭaika-kaṅkaṭam amuṃ nyahatāṃ salīlam || 3 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "ఒక్కొక్కటి వెయ్యేళ్ళ తపస్సు, యుద్ధం తర్వాతనే ఛేదించగల కవచాలతో కప్పబడిన సహస్రకవచుడనే రాక్షసుని, మీరిద్దరూ వంతులవారీగా తపస్సు, యుద్ధం చేస్తూ, ఒక్క కవచం మిగిలిన వానిని అవలీలగా సంహరించారు.",
+   "en_meaning": "The demon Sahasrakavaca was covered with armours, each of which could be cut only after a thousand years of penance and battle. You two, taking turns at penance and battle, playfully killed him when only one armour was left.",
+   "words": "daityam (the demon), sahasra-kavacam (Sahasrakavaca, \"thousand-armoured\"), kavacaiḥ (with armours), parītam (covered), sāhasra-vatsara-tapas-samara-abhilavyaiḥ (each to be cut only by a thousand years of penance and of battle), paryāya-nirmita-tapas-samarau (taking turns at penance and battle), bhavantau (You two), śiṣṭa-eka-kaṅkaṭam (with one armour left), amum (him), nyahatām (killed), salīlam (playfully).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_016.html",
    "block": 2,
    "split": {
     "deva": [
-     "दैत्यं सहस्रकवचं कवचैः परीतं",
-     "साहस्रवत्सरतपस्समराभिलव्यैः ।",
-     "पर्यायनिर्मिततपस्समरौ भवन्तौ",
-     "शिष्टैककङ्कटममुं न्यहतां सलीलम् ॥ ३ ॥"
+     "दैत्यं सहस्र कवचं कवचैः परीतं",
+     "साहस्र वत्सर तपस् समराभिलव्यैः ।",
+     "पर्याय निर्मित तपस् समरौ भवन्तौ",
+     "शिष्टैक कङ्कटम् अमुं न्यहतां सलीलम् ॥ ३ ॥"
     ],
     "te": [
-     "దైత్యం సహస్రకవచం కవచైః పరీతం",
-     "సాహస్రవత్సరతపస్సమరాభిలవ్యైః ।",
-     "పర్యాయనిర్మితతపస్సమరౌ భవంతౌ",
-     "శిష్టైకకంకటమముం న్యహతాం సలీలమ్ ॥ 3 ॥"
+     "దైత్యం సహస్ర కవచం కవచైః పరీతం",
+     "సాహస్ర వత్సర తపస్ సమరాభిలవ్యైః ।",
+     "పర్యాయ నిర్మిత తపస్ సమరౌ భవంతౌ",
+     "శిష్టైక కంకటమ్ అముం న్యహతాం సలీలమ్ ॥ 3 ॥"
     ],
     "iast": [
-     "daityaṃ sahasrakavacaṃ kavacaiḥ parītaṃ",
-     "sāhasravatsaratapassamarābhilavyaiḥ |",
-     "paryāyanirmitatapassamarau bhavantau",
-     "śiṣṭaikakaṅkaṭamamuṃ nyahatāṃ salīlam || 3 ||"
+     "daityaṃ sahasra kavacaṃ kavacaiḥ parītaṃ",
+     "sāhasra vatsara tapas samarābhilavyaiḥ |",
+     "paryāya nirmita tapas samarau bhavantau",
+     "śiṣṭaika kaṅkaṭam amuṃ nyahatāṃ salīlam || 3 ||"
     ]
    }
   },
@@ -208638,35 +212797,35 @@
     "దివ్యాంగనాపరివృతం ప్రజిఘాయ మారమ్ ॥ 4 ॥"
    ],
    "iast": [
-    "anvācarannupadiśannapi mokṣadharmaṃ",
-    "tvaṃ bhrātṛmān badarikāśramamadhyavātsīḥ |",
-    "śakro’tha te śamatapobalanissahātmā",
-    "divyāṅganāparivṛtaṃ prajighāya māram || 4 ||"
+    "anvācarann upadiśann api mokṣa-dharmaṃ",
+    "tvaṃ bhrātṛmān badarikāśramam adhyavātsīḥ |",
+    "śakro ’tha te śama-tapo-bala-nissahātmā",
+    "divyāṅganā-parivṛtaṃ prajighāya māram || 4 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "మోక్షధర్మాన్ని ఆచరిస్తూ, ఉపదేశిస్తూ నువ్వు సోదరునితో బదరికాశ్రమంలో నివసించావు. అప్పుడు నీ శాంతి, తపోబలాన్ని సహించలేని ఇంద్రుడు దివ్యాంగనలతో కూడిన మన్మథుని పంపాడు.",
+   "en_meaning": "Practising and teaching the path to liberation, You lived with Your brother at Badarikāśrama. Then Indra, unable to bear the power of Your calm and penance, sent Kāma, surrounded by celestial women.",
+   "words": "anvācaran (practising), upadiśan (teaching), api (and), mokṣa-dharmam (the path to liberation), tvam (You), bhrātṛmān (with Your brother), badarikā-āśramam (Badarikāśrama), adhyavātsīḥ (dwelt in), śakraḥ (Indra), atha (then), te (Your), śama-tapo-bala-nissaha-ātmā (unable to bear the power of Your calm and penance), divya-aṅganā-parivṛtam (surrounded by celestial women), prajighāya (sent), māram (Kāma).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_016.html",
    "block": 3,
    "split": {
     "deva": [
-     "अन्वाचरन्नुपदिशन्नपि मोक्षधर्मं",
-     "त्वं भ्रातृमान् बदरिकाश्रममध्यवात्सीः ।",
-     "शक्रोऽथ ते शमतपोबलनिस्सहात्मा",
-     "दिव्याङ्गनापरिवृतं प्रजिघाय मारम् ॥ ४ ॥"
+     "अन्वाचरन्न् उपदिशन्न् अपि मोक्षधर्मं",
+     "त्वं भ्रातृमान् बदरिकाश्रमम् अध्यवात्सीः ।",
+     "शक्रोऽथ ते शम तपो बल निस्सहात्मा",
+     "दिव्याङ्गना परिवृतं प्रजिघाय मारम् ॥ ४ ॥"
     ],
     "te": [
-     "అన్వాచరన్నుపదిశన్నపి మోక్షధర్మం",
-     "త్వం భ్రాతృమాన్ బదరికాశ్రమమధ్యవాత్సీః ।",
-     "శక్రోఽథ తే శమతపోబలనిస్సహాత్మా",
-     "దివ్యాంగనాపరివృతం ప్రజిఘాయ మారమ్ ॥ 4 ॥"
+     "అన్వాచరన్న్ ఉపదిశన్న్ అపి మోక్షధర్మం",
+     "త్వం భ్రాతృమాన్ బదరికాశ్రమమ్ అధ్యవాత్సీః ।",
+     "శక్రోఽథ తే శమ తపో బల నిస్సహాత్మా",
+     "దివ్యాంగనా పరివృతం ప్రజిఘాయ మారమ్ ॥ 4 ॥"
     ],
     "iast": [
-     "anvācarannupadiśannapi mokṣadharmaṃ",
-     "tvaṃ bhrātṛmān badarikāśramamadhyavātsīḥ |",
-     "śakro’tha te śamatapobalanissahātmā",
-     "divyāṅganāparivṛtaṃ prajighāya māram || 4 ||"
+     "anvācarann upadiśann api mokṣa-dharmaṃ",
+     "tvaṃ bhrātṛmān badarikāśramam adhyavātsīḥ |",
+     "śakro ’tha te śama tapo bala nissahātmā",
+     "divyāṅganā parivṛtaṃ prajighāya māram || 4 ||"
     ]
    }
   },
@@ -208689,35 +212848,35 @@
     "భీరుస్త్వయాఽథ జగదే మృదుహాసభాజా ॥ 5 ॥"
    ],
    "iast": [
-    "kāmo vasantamalayānilabandhuśālī",
-    "kāntākaṭākṣaviśikhairvikasadvilāsaiḥ |",
-    "vidhyanmuhurmuhurakampamudīkṣya ca tvāṃ",
-    "bhīrustvayā’tha jagade mṛduhāsabhājā || 5 ||"
+    "kāmo vasanta-malayānila-bandhu-śālī",
+    "kāntā-kaṭākṣa-viśikhair vikasad-vilāsaiḥ |",
+    "vidhyan muhur muhur akampam udīkṣya ca tvāṃ",
+    "bhīrus tvayā ’tha jagade mṛdu-hāsa-bhājā || 5 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "వసంతం, మలయమారుతం అనే మిత్రులతో కూడిన మన్మథుడు, విలాసాలతో నిండిన కాంతల కటాక్షబాణాలతో మళ్ళీ మళ్ళీ కొట్టి, నువ్వు చలించకపోవడం చూసి భయపడ్డాడు. అప్పుడు నువ్వు మృదువైన నవ్వుతో అతనితో ఇలా అన్నావు.",
+   "en_meaning": "Kāma, with his friends spring and the Malaya breeze, pierced You again and again with the charming arrows of women's glances; seeing You unmoved, he grew frightened. Then You spoke to him with a gentle smile.",
+   "words": "kāmaḥ (Kāma), vasanta-malaya-anila-bandhu-śālī (with his friends spring and the breeze from the Malaya hills), kāntā-kaṭākṣa-viśikhaiḥ (with the arrows of women's glances), vikasat-vilāsaiḥ (full of charm), vidhyan (piercing), muhuḥ muhuḥ (again and again), akampam (unmoved), udīkṣya (seeing), ca (and), tvām (You), bhīruḥ (frightened), tvayā (by You), atha (then), jagade (was addressed), mṛdu-hāsa-bhājā (with a gentle smile).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_016.html",
    "block": 4,
    "split": {
     "deva": [
-     "कामो वसन्तमलयानिलबन्धुशाली",
-     "कान्ताकटाक्षविशिखैर्विकसद्विलासैः ।",
-     "विध्यन्मुहुर्मुहुरकम्पमुदीक्ष्य च त्वां",
-     "भीरुस्त्वयाऽथ जगदे मृदुहासभाजा ॥ ५ ॥"
+     "कामो वसन्त मलयानिल बन्धु शाली",
+     "कान्ता कटाक्ष विशिखैर् विकसद् विलासैः ।",
+     "विध्यन् मुहुर् मुहुर् अकम्पम् उदीक्ष्य च त्वां",
+     "भीरुस् त्वयाऽथ जगदे मृदु हास भाजा ॥ ५ ॥"
     ],
     "te": [
-     "కామో వసంతమలయానిలబంధుశాలీ",
-     "కాంతాకటాక్షవిశిఖైర్వికసద్విలాసైః ।",
-     "విధ్యన్ముహుర్ముహురకంపముదీక్ష్య చ త్వాం",
-     "భీరుస్త్వయాఽథ జగదే మృదుహాసభాజా ॥ 5 ॥"
+     "కామో వసంత మలయానిల బంధు శాలీ",
+     "కాంతా కటాక్ష విశిఖైర్ వికసద్ విలాసైః ।",
+     "విధ్యన్ ముహుర్ ముహుర్ అకంపమ్ ఉదీక్ష్య చ త్వాం",
+     "భీరుస్ త్వయాఽథ జగదే మృదు హాస భాజా ॥ 5 ॥"
     ],
     "iast": [
-     "kāmo vasantamalayānilabandhuśālī",
-     "kāntākaṭākṣaviśikhairvikasadvilāsaiḥ |",
-     "vidhyanmuhurmuhurakampamudīkṣya ca tvāṃ",
-     "bhīrustvayā’tha jagade mṛduhāsabhājā || 5 ||"
+     "kāmo vasanta malayānila bandhu śālī",
+     "kāntā kaṭākṣa viśikhair vikasad vilāsaiḥ |",
+     "vidhyan muhur muhur akampam udīkṣya ca tvāṃ",
+     "bhīrus tvayā ’tha jagade mṛdu hāsa bhājā || 5 ||"
     ]
    }
   },
@@ -208740,35 +212899,35 @@
     "ప్రాదర్శయః స్వపరిచారకకాతరాక్షీః ॥ 6 ॥"
    ],
    "iast": [
-    "bhītyā’lamaṅgaja vasanta surāṅganā vo",
-    "manmānasaṃ tviha juṣadhvamiti bruvāṇaḥ |",
-    "tvaṃ vismayena paritaḥ stuvatāmathaiṣāṃ",
-    "prādarśayaḥ svaparicārakakātarākṣīḥ || 6 ||"
+    "bhītyā ’lam aṅgaja vasanta surāṅganā vo",
+    "man-mānasaṃ tv iha juṣadhvam iti bruvāṇaḥ |",
+    "tvaṃ vismayena paritaḥ stuvatām athaiṣāṃ",
+    "prādarśayaḥ sva-paricāraka-kātarākṣīḥ || 6 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "\"ఓ మన్మథా, వసంతా, దేవకాంతలారా! భయం వద్దు; ఇక్కడ నా ఆశ్రమంలో ఆనందించండి\" అని పలికి, ఆశ్చర్యంతో చుట్టూ నిలిచి స్తుతిస్తున్న వారికి నీకు సేవచేసే బెదురుకన్నుల కన్యలను చూపించావు.",
+   "en_meaning": "\"Enough of fear, Kāma, spring and celestial women — enjoy yourselves here at My hermitage,\" You said, and then showed those who stood around praising You in wonder the timid-eyed maidens who serve You.",
+   "words": "bhītyā alam (enough of fear), aṅgaja (O Kāma), vasanta (O spring), sura-aṅganāḥ (O celestial women), vaḥ (you), mat-mānasam (my hermitage, Mānasa), tu (but), iha (here), juṣadhvam (enjoy), iti (thus), bruvāṇaḥ (saying), tvam (You), vismayena (in wonder), paritaḥ (all around), stuvatām (who praised), atha (then), eṣām (to them), prādarśayaḥ (showed), sva-paricāraka-kātara-akṣīḥ (timid-eyed maidens who serve You).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_016.html",
    "block": 5,
    "split": {
     "deva": [
-     "भीत्याऽलमङ्गज वसन्त सुराङ्गना वो",
-     "मन्मानसं त्विह जुषध्वमिति ब्रुवाणः ।",
-     "त्वं विस्मयेन परितः स्तुवतामथैषां",
-     "प्रादर्शयः स्वपरिचारककातराक्षीः ॥ ६ ॥"
+     "भीत्याऽलम् अङ्गज वसन्त सुराङ्गना वो",
+     "मन् मानसं त्व् इह जुषध्वम् इति ब्रुवाणः ।",
+     "त्वं विस्मयेन परितः स्तुवताम् अथैषां",
+     "प्रादर्शयः स्व परिचारक कातराक्षीः ॥ ६ ॥"
     ],
     "te": [
-     "భీత్యాఽలమంగజ వసంత సురాంగనా వో",
-     "మన్మానసం త్విహ జుషధ్వమితి బ్రువాణః ।",
-     "త్వం విస్మయేన పరితః స్తువతామథైషాం",
-     "ప్రాదర్శయః స్వపరిచారకకాతరాక్షీః ॥ 6 ॥"
+     "భీత్యాఽలమ్ అంగజ వసంత సురాంగనా వో",
+     "మన్ మానసం త్వ్ ఇహ జుషధ్వమ్ ఇతి బ్రువాణః ।",
+     "త్వం విస్మయేన పరితః స్తువతామ్ అథైషాం",
+     "ప్రాదర్శయః స్వ పరిచారక కాతరాక్షీః ॥ 6 ॥"
     ],
     "iast": [
-     "bhītyā’lamaṅgaja vasanta surāṅganā vo",
-     "manmānasaṃ tviha juṣadhvamiti bruvāṇaḥ |",
-     "tvaṃ vismayena paritaḥ stuvatāmathaiṣāṃ",
-     "prādarśayaḥ svaparicārakakātarākṣīḥ || 6 ||"
+     "bhītyā ’lam aṅgaja vasanta surāṅganā vo",
+     "man mānasaṃ tv iha juṣadhvam iti bruvāṇaḥ |",
+     "tvaṃ vismayena paritaḥ stuvatām athaiṣāṃ",
+     "prādarśayaḥ sva paricāraka kātarākṣīḥ || 6 ||"
     ]
    }
   },
@@ -208791,35 +212950,35 @@
     "స్వర్వాసిగర్వశమనీం పునరుర్వశీం తామ్ ॥ 7 ॥"
    ],
    "iast": [
-    "sammohanāya militā madanādayaste",
-    "tvaddāsikāparimalaiḥ kila mohamāpuḥ |",
-    "dattāṃ tvayā ca jagṛhustrapayaiva sarva-",
-    "svarvāsigarvaśamanīṃ punarurvaśīṃ tām || 7 ||"
+    "sammohanāya militā madanādayas te",
+    "tvad-dāsikā-parimalaiḥ kila moham āpuḥ |",
+    "dattāṃ tvayā ca jagṛhus trapayaiva sarva-",
+    "svarvāsi-garva-śamanīṃ punar urvaśīṃ tām || 7 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "నిన్ను మోహింపజేయడానికి వచ్చిన మన్మథాదులు నీ దాసీల సుగంధానికే మోహంలో పడ్డారు. తర్వాత స్వర్గవాసులందరి గర్వాన్ని అణచిన ఊర్వశిని నువ్వు ఇవ్వగా సిగ్గుతో స్వీకరించారు.",
+   "en_meaning": "Kāma and the others, who had come together to bewilder You, were themselves bewildered by the fragrance of Your maidservants. Then, in shame, they accepted Urvaśī, whom You gave them, who humbled the pride of all the heavenly ones.",
+   "words": "sammohanāya (to bewilder), militāḥ (gathered), madana-ādayaḥ (Kāma and the others), te (they), tvat-dāsikā-parimalaiḥ (by the fragrance of Your maidservants), kila (indeed), moham (bewilderment), āpuḥ (fell into), dattām (given), tvayā (by You), ca (and), jagṛhuḥ (they accepted), trapayā eva (in shame), sarva-svarvāsi-garva-śamanīm (who humbled the pride of all the heavenly ones), punaḥ (then), urvaśīm (Urvaśī), tām (that).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_016.html",
    "block": 6,
    "split": {
     "deva": [
-     "सम्मोहनाय मिलिता मदनादयस्ते",
-     "त्वद्दासिकापरिमलैः किल मोहमापुः ।",
-     "दत्तां त्वया च जगृहुस्त्रपयैव सर्व-",
-     "स्वर्वासिगर्वशमनीं पुनरुर्वशीं ताम् ॥ ७ ॥"
+     "सम्मोहनाय मिलिता मदनादयस् ते",
+     "त्वद् दासिका परिमलैः किल मोहम् आपुः ।",
+     "दत्तां त्वया च जगृहुस् त्रपयैव सर्व-",
+     "स्वर्वासि गर्व शमनीं पुनर् उर्वशीं ताम् ॥ ७ ॥"
     ],
     "te": [
-     "సమ్మోహనాయ మిలితా మదనాదయస్తే",
-     "త్వద్దాసికాపరిమలైః కిల మోహమాపుః ।",
-     "దత్తాం త్వయా చ జగృహుస్త్రపయైవ సర్వ-",
-     "స్వర్వాసిగర్వశమనీం పునరుర్వశీం తామ్ ॥ 7 ॥"
+     "సమ్మోహనాయ మిలితా మదనాదయస్ తే",
+     "త్వద్ దాసికా పరిమలైః కిల మోహమ్ ఆపుః ।",
+     "దత్తాం త్వయా చ జగృహుస్ త్రపయైవ సర్వ-",
+     "స్వర్వాసి గర్వ శమనీం పునర్ ఉర్వశీం తామ్ ॥ 7 ॥"
     ],
     "iast": [
-     "sammohanāya militā madanādayaste",
-     "tvaddāsikāparimalaiḥ kila mohamāpuḥ |",
-     "dattāṃ tvayā ca jagṛhustrapayaiva sarva-",
-     "svarvāsigarvaśamanīṃ punarurvaśīṃ tām || 7 ||"
+     "sammohanāya militā madanādayas te",
+     "tvad dāsikā parimalaiḥ kila moham āpuḥ |",
+     "dattāṃ tvayā ca jagṛhus trapayaiva sarva-",
+     "svarvāsi garva śamanīṃ punar urvaśīṃ tām || 7 ||"
     ]
    }
   },
@@ -208843,34 +213002,34 @@
    ],
    "iast": [
     "dṛṣṭvorvaśīṃ tava kathāṃ ca niśamya śakraḥ",
-    "paryākulo’jani bhavanmahimāvamarśāt |",
-    "evaṃ praśāntaramaṇīyatarāvatārā-",
-    "ttvatto’dhiko varada kṛṣṇatanustvameva || 8 ||"
+    "paryākulo ’jani bhavan-mahimāvamarśāt |",
+    "evaṃ praśānta-ramaṇīyatarāvatārā-",
+    "t tvatto ’dhiko varada kṛṣṇa-tanus tvam eva || 8 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "ఊర్వశిని చూసి, నీ కథ విని, నీ మహిమను గ్రహించిన ఇంద్రుడు కలవరపడ్డాడు. ఓ వరదా! ఇంత ప్రశాంతమైన, మనోహరమైన ఈ అవతారం కంటే గొప్పది కృష్ణరూపంలో ఉన్న నువ్వే.",
+   "en_meaning": "Seeing Urvaśī and hearing of You, Indra was deeply troubled as he realised Your greatness. O giver of boons, greater even than this most peaceful and lovely incarnation is You alone in the form of Kṛṣṇa.",
+   "words": "dṛṣṭvā (seeing), urvaśīm (Urvaśī), tava (Your), kathām (story), ca (and), niśamya (hearing), śakraḥ (Indra), paryākulaḥ (deeply troubled), ajani (became), bhavat-mahima-avamarśāt (realising Your greatness), evam (thus), praśānta-ramaṇīyatara-avatārāt (than this most peaceful and lovely incarnation), tvattaḥ (than You), adhikaḥ (greater), varada (O giver of boons), kṛṣṇa-tanuḥ (in the form of Kṛṣṇa), tvam eva (You alone).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_016.html",
    "block": 7,
    "split": {
     "deva": [
      "दृष्ट्वोर्वशीं तव कथां च निशम्य शक्रः",
-     "पर्याकुलोऽजनि भवन्महिमावमर्शात् ।",
-     "एवं प्रशान्तरमणीयतरावतारा-",
-     "त्त्वत्तोऽधिको वरद कृष्णतनुस्त्वमेव ॥ ८ ॥"
+     "पर्याकुलोऽजनि भवन् महिमावमर्शात् ।",
+     "एवं प्रशान्त रमणीयतरावतारा-",
+     "त् त्वत्तोऽधिको वरद कृष्णतनुस् त्वम् एव ॥ ८ ॥"
     ],
     "te": [
      "దృష్ట్వోర్వశీం తవ కథాం చ నిశమ్య శక్రః",
-     "పర్యాకులోఽజని భవన్మహిమావమర్శాత్ ।",
-     "ఏవం ప్రశాంతరమణీయతరావతారా-",
-     "త్త్వత్తోఽధికో వరద కృష్ణతనుస్త్వమేవ ॥ 8 ॥"
+     "పర్యాకులోఽజని భవన్ మహిమావమర్శాత్ ।",
+     "ఏవం ప్రశాంత రమణీయతరావతారా-",
+     "త్ త్వత్తోఽధికో వరద కృష్ణతనుస్ త్వమ్ ఏవ ॥ 8 ॥"
     ],
     "iast": [
      "dṛṣṭvorvaśīṃ tava kathāṃ ca niśamya śakraḥ",
-     "paryākulo’jani bhavanmahimāvamarśāt |",
-     "evaṃ praśāntaramaṇīyatarāvatārā-",
-     "ttvatto’dhiko varada kṛṣṇatanustvameva || 8 ||"
+     "paryākulo ’jani bhavan mahimāvamarśāt |",
+     "evaṃ praśānta ramaṇīyatarāvatārā-",
+     "t tvatto ’dhiko varada kṛṣṇa-tanus tvam eva || 8 ||"
     ]
    }
   },
@@ -208893,35 +213052,35 @@
     "యజ్ఞే చ వైరపిశునే స్వసుతాం వ్యమానీత్ ॥ 9 ॥"
    ],
    "iast": [
-    "dakṣastu dhāturatilālanayā rajo’ndho",
-    "nātyādṛtastvayi ca kaṣṭamaśāntirāsīt |",
-    "yena vyarundha sa bhavattanumeva śarvaṃ",
-    "yajñe ca vairapiśune svasutāṃ vyamānīt || 9 ||"
+    "dakṣas tu dhātur atilālanayā rajo ’ndho",
+    "nātyādṛtas tvayi ca kaṣṭam aśāntir āsīt |",
+    "yena vyarundha sa bhavat-tanum eva śarvaṃ",
+    "yajñe ca vaira-piśune sva-sutāṃ vyamānīt || 9 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "కానీ దక్షుడు బ్రహ్మ అతిగా గారాబం చేయడం వల్ల రజోగుణంతో గుడ్డివాడై, నీపై ఆదరం లేక, అయ్యో, అశాంతితో ఉన్నాడు. అందువల్ల నీ రూపమే అయిన శివుని ఎదిరించి, వైరంతో నిండిన యజ్ఞంలో తన కుమార్తెను అవమానించాడు.",
+   "en_meaning": "But Dakṣa, indulged too much by Brahmā, was blinded by passion and had little regard for You — alas, he was restless. So he opposed Śiva, who is Your own form, and at a sacrifice full of spite insulted his own daughter.",
+   "words": "dakṣaḥ (Dakṣa), tu (but), dhātuḥ (by Brahmā), atilālanayā (through too much indulgence), rajaḥ-andhaḥ (blinded by passion), na atyādṛtaḥ (not respectful), tvayi (towards You), ca (and), kaṣṭam (alas), aśāntiḥ (restless), āsīt (was), yena (by which), vyarundha (opposed), saḥ (he), bhavat-tanum (Your own form), eva (indeed), śarvam (Śiva), yajñe (at the sacrifice), ca (and), vaira-piśune (spitefully hostile), sva-sutām (his own daughter), vyamānīt (insulted).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_016.html",
    "block": 8,
    "split": {
     "deva": [
-     "दक्षस्तु धातुरतिलालनया रजोऽन्धो",
-     "नात्यादृतस्त्वयि च कष्टमशान्तिरासीत् ।",
-     "येन व्यरुन्ध स भवत्तनुमेव शर्वं",
+     "दक्षस् तु धातुर् अतिलालनया रजोऽन्धो",
+     "नात्यादृतस् त्वयि च कष्टम् अशान्तिर् आसीत् ।",
+     "येन व्यरुन्ध स भवत् तनुम् एव शर्वं",
      "यज्ञे च वैरपिशुने स्वसुतां व्यमानीत् ॥ ९ ॥"
     ],
     "te": [
-     "దక్షస్తు ధాతురతిలాలనయా రజోఽంధో",
-     "నాత్యాదృతస్త్వయి చ కష్టమశాంతిరాసీత్ ।",
-     "యేన వ్యరుంధ స భవత్తనుమేవ శర్వం",
+     "దక్షస్ తు ధాతుర్ అతిలాలనయా రజోఽంధో",
+     "నాత్యాదృతస్ త్వయి చ కష్టమ్ అశాంతిర్ ఆసీత్ ।",
+     "యేన వ్యరుంధ స భవత్ తనుమ్ ఏవ శర్వం",
      "యజ్ఞే చ వైరపిశునే స్వసుతాం వ్యమానీత్ ॥ 9 ॥"
     ],
     "iast": [
-     "dakṣastu dhāturatilālanayā rajo’ndho",
-     "nātyādṛtastvayi ca kaṣṭamaśāntirāsīt |",
-     "yena vyarundha sa bhavattanumeva śarvaṃ",
-     "yajñe ca vairapiśune svasutāṃ vyamānīt || 9 ||"
+     "dakṣas tu dhātur atilālanayā rajo ’ndho",
+     "nātyādṛtas tvayi ca kaṣṭam aśāntir āsīt |",
+     "yena vyarundha sa bhavat tanum eva śarvaṃ",
+     "yajñe ca vaira-piśune sva-sutāṃ vyamānīt || 9 ||"
     ]
    }
   },
@@ -208944,35 +213103,35 @@
     "స త్వం ప్రశాంతికర పాహి మరుత్పురేశ ॥ 10 ॥"
    ],
    "iast": [
-    "kruddheśamarditamakhaḥ sa tu kṛttaśīrṣo",
-    "devaprasāditaharādatha labdhajīvaḥ |",
-    "tvatpūritakratuvaraḥ punarāpa śāntiṃ",
-    "sa tvaṃ praśāntikara pāhi marutpureśa || 10 ||"
+    "kruddheśa-mardita-makhaḥ sa tu kṛtta-śīrṣo",
+    "deva-prasādita-harād atha labdha-jīvaḥ |",
+    "tvat-pūrita-kratu-varaḥ punar āpa śāntiṃ",
+    "sa tvaṃ praśānti-kara pāhi marut-pureśa || 10 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "కోపించిన శివుడు యజ్ఞాన్ని ధ్వంసం చేయగా దక్షుని తల నరకబడింది. దేవతలు ప్రసన్నం చేసిన శివుని వల్ల మళ్ళీ ప్రాణం పొంది, నువ్వు పూర్తిచేసిన యజ్ఞంతో అతను శాంతి పొందాడు. శాంతినిచ్చే ఓ గురువాయూరు ప్రభూ! నన్ను కాపాడు.",
+   "en_meaning": "His sacrifice destroyed by the angry Śiva, Dakṣa was beheaded; then, through Śiva appeased by the gods, he regained life, and with his great sacrifice completed by You he found peace again. O giver of peace, Lord of Guruvāyūr, protect me.",
+   "words": "kruddha-īśa-mardita-makhaḥ (his sacrifice destroyed by the angry Śiva), saḥ (he), tu (but), kṛtta-śīrṣaḥ (beheaded), deva-prasādita-harāt (from Śiva, appeased by the gods), atha (then), labdha-jīvaḥ (regaining life), tvat-pūrita-kratu-varaḥ (his great sacrifice completed by You), punaḥ (again), āpa (found), śāntim (peace), saḥ (that), tvam (You), praśānti-kara (O giver of peace), pāhi (protect me), marut-pura-īśa (O Lord of Guruvāyūr).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_016.html",
    "block": 9,
    "split": {
     "deva": [
-     "क्रुद्धेशमर्दितमखः स तु कृत्तशीर्षो",
-     "देवप्रसादितहरादथ लब्धजीवः ।",
-     "त्वत्पूरितक्रतुवरः पुनराप शान्तिं",
-     "स त्वं प्रशान्तिकर पाहि मरुत्पुरेश ॥ १० ॥"
+     "क्रुद्धेश मर्दित मखः स तु कृत्तशीर्षो",
+     "देव प्रसादित हराद् अथ लब्धजीवः ।",
+     "त्वत् पूरित क्रतु वरः पुनर् आप शान्तिं",
+     "स त्वं प्रशान्ति कर पाहि मरुत् पुरेश ॥ १० ॥"
     ],
     "te": [
-     "క్రుద్ధేశమర్దితమఖః స తు కృత్తశీర్షో",
-     "దేవప్రసాదితహరాదథ లబ్ధజీవః ।",
-     "త్వత్పూరితక్రతువరః పునరాప శాంతిం",
-     "స త్వం ప్రశాంతికర పాహి మరుత్పురేశ ॥ 10 ॥"
+     "క్రుద్ధేశ మర్దిత మఖః స తు కృత్తశీర్షో",
+     "దేవ ప్రసాదిత హరాద్ అథ లబ్ధజీవః ।",
+     "త్వత్ పూరిత క్రతు వరః పునర్ ఆప శాంతిం",
+     "స త్వం ప్రశాంతి కర పాహి మరుత్ పురేశ ॥ 10 ॥"
     ],
     "iast": [
-     "kruddheśamarditamakhaḥ sa tu kṛttaśīrṣo",
-     "devaprasāditaharādatha labdhajīvaḥ |",
-     "tvatpūritakratuvaraḥ punarāpa śāntiṃ",
-     "sa tvaṃ praśāntikara pāhi marutpureśa || 10 ||"
+     "kruddheśa mardita makhaḥ sa tu kṛtta-śīrṣo",
+     "deva prasādita harād atha labdha-jīvaḥ |",
+     "tvat pūrita kratu varaḥ punar āpa śāntiṃ",
+     "sa tvaṃ praśānti kara pāhi marut pureśa || 10 ||"
     ]
    }
   },
@@ -208995,35 +213154,35 @@
     "త్వామేవ నిత్యమగతిః శరణం గతాఽభూత్ ॥ 1 ॥"
    ],
    "iast": [
-    "uttānapādanṛpatermanunandanasya",
-    "jāyā babhūva surucirnitarāmabhīṣṭā |",
-    "anyā sunītiriti bharturanādṛtā sā",
-    "tvāmeva nityamagatiḥ śaraṇaṃ gatā’bhūt || 1 ||"
+    "uttānapāda-nṛpater manu-nandanasya",
+    "jāyā babhūva surucir nitarām abhīṣṭā |",
+    "anyā sunītir iti bhartur anādṛtā sā",
+    "tvām eva nityam agatiḥ śaraṇaṃ gatā ’bhūt || 1 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "మనువు కుమారుడైన ఉత్తానపాద మహారాజుకు సురుచి అనే భార్య ఎంతో ప్రియమైనది. సునీతి అనే మరొక భార్య భర్తకు నిరాదరణకు గురై, వేరే దిక్కు లేక ఎప్పుడూ నిన్నే శరణు పొందింది.",
+   "en_meaning": "Suruci was the much-loved wife of King Uttānapāda, son of Manu. The other, named Sunīti, was neglected by her husband and, having no other refuge, always took refuge in You alone.",
+   "words": "uttānapāda-nṛpateḥ (of King Uttānapāda), manu-nandanasya (son of Manu), jāyā (wife), babhūva (was), suruciḥ (Suruci), nitarām (very much), abhīṣṭā (beloved), anyā (the other), sunītiḥ (Sunīti), iti (named), bhartuḥ (by her husband), anādṛtā (neglected), sā (she), tvām eva (to You alone), nityam (always), agatiḥ (having no other refuge), śaraṇam (for refuge), gatā abhūt (went).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 0,
    "split": {
     "deva": [
-     "उत्तानपादनृपतेर्मनुनन्दनस्य",
-     "जाया बभूव सुरुचिर्नितरामभीष्टा ।",
-     "अन्या सुनीतिरिति भर्तुरनादृता सा",
-     "त्वामेव नित्यमगतिः शरणं गताऽभूत् ॥ १ ॥"
+     "उत्तानपाद नृपतेर् मनु नन्दनस्य",
+     "जाया बभूव सुरुचिर् नितराम् अभीष्टा ।",
+     "अन्या सुनीतिर् इति भर्तुर् अनादृता सा",
+     "त्वाम् एव नित्यम् अगतिः शरणं गताऽभूत् ॥ १ ॥"
     ],
     "te": [
-     "ఉత్తానపాదనృపతేర్మనునందనస్య",
-     "జాయా బభూవ సురుచిర్నితరామభీష్టా ।",
-     "అన్యా సునీతిరితి భర్తురనాదృతా సా",
-     "త్వామేవ నిత్యమగతిః శరణం గతాఽభూత్ ॥ 1 ॥"
+     "ఉత్తానపాద నృపతేర్ మను నందనస్య",
+     "జాయా బభూవ సురుచిర్ నితరామ్ అభీష్టా ।",
+     "అన్యా సునీతిర్ ఇతి భర్తుర్ అనాదృతా సా",
+     "త్వామ్ ఏవ నిత్యమ్ అగతిః శరణం గతాఽభూత్ ॥ 1 ॥"
     ],
     "iast": [
-     "uttānapādanṛpatermanunandanasya",
-     "jāyā babhūva surucirnitarāmabhīṣṭā |",
-     "anyā sunītiriti bharturanādṛtā sā",
-     "tvāmeva nityamagatiḥ śaraṇaṃ gatā’bhūt || 1 ||"
+     "uttānapāda nṛpater manu nandanasya",
+     "jāyā babhūva surucir nitarām abhīṣṭā |",
+     "anyā sunītir iti bhartur anādṛtā sā",
+     "tvām eva nityam agatiḥ śaraṇaṃ gatā ’bhūt || 1 ||"
     ]
    }
   },
@@ -209046,35 +213205,35 @@
     "దుస్సంత్యజా ఖలు భవద్విముఖైరసూయా ॥ 2 ॥"
    ],
    "iast": [
-    "aṅke pituḥ suruciputrakamuttamaṃ taṃ",
-    "dṛṣṭvā dhruvaḥ kila sunītisuto’dhirokṣyan |",
+    "aṅke pituḥ suruci-putrakam uttamaṃ taṃ",
+    "dṛṣṭvā dhruvaḥ kila sunīti-suto ’dhirokṣyan |",
     "ācikṣipe kila śiśuḥ sutarāṃ surucyā",
-    "dussantyajā khalu bhavadvimukhairasūyā || 2 ||"
+    "dussantyajā khalu bhavad-vimukhair asūyā || 2 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "తండ్రి ఒడిలో సురుచి కుమారుడు ఉత్తముని చూసి, సునీతి కుమారుడు ధ్రువుడు కూడా ఎక్కబోగా, సురుచి ఆ పసివాణ్ణి తీవ్రంగా దూషించింది. నీకు విముఖులైనవారు అసూయను వదలడం కష్టం కదా.",
+   "en_meaning": "Seeing Suruci's son Uttama on his father's lap, Sunīti's son Dhruva tried to climb up too, and the child was harshly rebuked by Suruci. Jealousy is hard to give up for those turned away from You.",
+   "words": "aṅke (on the lap), pituḥ (of his father), suruci-putrakam (Suruci's son), uttamam (Uttama), tam (that), dṛṣṭvā (seeing), dhruvaḥ (Dhruva), kila (indeed), sunīti-sutaḥ (Sunīti's son), adhirokṣyan (wishing to climb up too), ācikṣipe (was rebuked), kila (indeed), śiśuḥ (the child), sutarām (harshly), surucyā (by Suruci), dussantyajā (hard to give up), khalu (indeed), bhavat-vimukhaiḥ (by those turned away from You), asūyā (jealousy).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 1,
    "split": {
     "deva": [
-     "अङ्के पितुः सुरुचिपुत्रकमुत्तमं तं",
+     "अङ्के पितुः सुरुचि पुत्रकम् उत्तमं तं",
      "दृष्ट्वा ध्रुवः किल सुनीतिसुतोऽधिरोक्ष्यन् ।",
      "आचिक्षिपे किल शिशुः सुतरां सुरुच्या",
-     "दुस्सन्त्यजा खलु भवद्विमुखैरसूया ॥ २ ॥"
+     "दुस्सन्त्यजा खलु भवद् विमुखैर् असूया ॥ २ ॥"
     ],
     "te": [
-     "అంకే పితుః సురుచిపుత్రకముత్తమం తం",
+     "అంకే పితుః సురుచి పుత్రకమ్ ఉత్తమం తం",
      "దృష్ట్వా ధ్రువః కిల సునీతిసుతోఽధిరోక్ష్యన్ ।",
      "ఆచిక్షిపే కిల శిశుః సుతరాం సురుచ్యా",
-     "దుస్సంత్యజా ఖలు భవద్విముఖైరసూయా ॥ 2 ॥"
+     "దుస్సంత్యజా ఖలు భవద్ విముఖైర్ అసూయా ॥ 2 ॥"
     ],
     "iast": [
-     "aṅke pituḥ suruciputrakamuttamaṃ taṃ",
-     "dṛṣṭvā dhruvaḥ kila sunītisuto’dhirokṣyan |",
+     "aṅke pituḥ suruci putrakam uttamaṃ taṃ",
+     "dṛṣṭvā dhruvaḥ kila sunīti-suto ’dhirokṣyan |",
      "ācikṣipe kila śiśuḥ sutarāṃ surucyā",
-     "dussantyajā khalu bhavadvimukhairasūyā || 2 ||"
+     "dussantyajā khalu bhavad vimukhair asūyā || 2 ||"
     ]
    }
   },
@@ -209097,35 +213256,35 @@
     "త్వత్పాదమేవ శరణం శిశవే శశంస ॥ 3 ॥"
    ],
    "iast": [
-    "tvanmohite pitari paśyati dāravaśye",
-    "dūraṃ duruktinihataḥ sa gato nijāmbām |",
-    "sā’pi svakarmagatisantaraṇāya puṃsāṃ",
-    "tvatpādameva śaraṇaṃ śiśave śaśaṃsa || 3 ||"
+    "tvan-mohite pitari paśyati dāra-vaśye",
+    "dūraṃ durukti-nihataḥ sa gato nijāmbām |",
+    "sā ’pi sva-karma-gati-santaraṇāya puṃsāṃ",
+    "tvat-pādam eva śaraṇaṃ śiśave śaśaṃsa || 3 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "నీ మాయకు లోనై భార్యకు వశుడైన తండ్రి చూస్తుండగానే, కఠినమైన మాటలకు బాగా గాయపడిన అతను తన తల్లి దగ్గరకు వెళ్ళాడు. ఆమె కూడా తమ కర్మఫలాన్ని దాటడానికి మనుషులకు నీ పాదాలే శరణని ఆ బాలునికి చెప్పింది.",
+   "en_meaning": "While his father, deluded by You and under his wife's sway, looked on, the boy, deeply wounded by her harsh words, went to his mother. She told the child that, to cross the course of their karma, people have only Your feet as refuge.",
+   "words": "tvat-mohite (deluded by You), pitari paśyati (as his father looked on), dāra-vaśye (under his wife's sway), dūram (deeply), durukti-nihataḥ (wounded by harsh words), saḥ (he), gataḥ (went), nija-ambām (to his mother), sā (she), api (too), sva-karma-gati-santaraṇāya (to cross the course of one's own karma), puṃsām (for people), tvat-pādam eva (Your feet alone), śaraṇam (as refuge), śiśave (to the child), śaśaṃsa (told of).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 2,
    "split": {
     "deva": [
-     "त्वन्मोहिते पितरि पश्यति दारवश्ये",
-     "दूरं दुरुक्तिनिहतः स गतो निजाम्बाम् ।",
-     "साऽपि स्वकर्मगतिसन्तरणाय पुंसां",
-     "त्वत्पादमेव शरणं शिशवे शशंस ॥ ३ ॥"
+     "त्वन् मोहिते पितरि पश्यति दारवश्ये",
+     "दूरं दुरुक्ति निहतः स गतो निजाम्बाम् ।",
+     "साऽपि स्व कर्म गति सन्तरणाय पुंसां",
+     "त्वत् पादम् एव शरणं शिशवे शशंस ॥ ३ ॥"
     ],
     "te": [
-     "త్వన్మోహితే పితరి పశ్యతి దారవశ్యే",
-     "దూరం దురుక్తినిహతః స గతో నిజాంబామ్ ।",
-     "సాఽపి స్వకర్మగతిసంతరణాయ పుంసాం",
-     "త్వత్పాదమేవ శరణం శిశవే శశంస ॥ 3 ॥"
+     "త్వన్ మోహితే పితరి పశ్యతి దారవశ్యే",
+     "దూరం దురుక్తి నిహతః స గతో నిజాంబామ్ ।",
+     "సాఽపి స్వ కర్మ గతి సంతరణాయ పుంసాం",
+     "త్వత్ పాదమ్ ఏవ శరణం శిశవే శశంస ॥ 3 ॥"
     ],
     "iast": [
-     "tvanmohite pitari paśyati dāravaśye",
-     "dūraṃ duruktinihataḥ sa gato nijāmbām |",
-     "sā’pi svakarmagatisantaraṇāya puṃsāṃ",
-     "tvatpādameva śaraṇaṃ śiśave śaśaṃsa || 3 ||"
+     "tvan mohite pitari paśyati dāra-vaśye",
+     "dūraṃ durukti nihataḥ sa gato nijāmbām |",
+     "sā ’pi sva karma gati santaraṇāya puṃsāṃ",
+     "tvat pādam eva śaraṇaṃ śiśave śaśaṃsa || 3 ||"
     ]
    }
   },
@@ -209148,35 +213307,35 @@
     "స్త్వామారరాధ తపసా మధుకాననాంతే ॥ 4 ॥"
    ],
    "iast": [
-    "ākarṇya so’pi bhavadarcananiścitātmā",
-    "mānī niretya nagarāt kila pañcavarṣaḥ |",
-    "sandṛṣṭanāradaniveditamantramārga-",
-    "stvāmārarādha tapasā madhukānanānte || 4 ||"
+    "ākarṇya so ’pi bhavad-arcana-niścitātmā",
+    "mānī niretya nagarāt kila pañca-varṣaḥ |",
+    "sandṛṣṭa-nārada-nivedita-mantra-mārga-",
+    "s tvām ārarādha tapasā madhu-kānanānte || 4 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "అది విని, నిన్ను ఆరాధించాలని నిశ్చయించుకున్న అభిమాని అయిన ఆ ఐదేళ్ళ బాలుడు నగరం విడిచి వెళ్ళాడు. దారిలో కలిసిన నారదుడు చెప్పిన మంత్రమార్గంతో మధువనంలో తపస్సుతో నిన్ను ఆరాధించాడు.",
+   "en_meaning": "Hearing this, the proud five-year-old resolved to worship You and left the city. Taught a mantra and its method by Nārada, whom he met on the way, he worshipped You with penance in the Madhu forest.",
+   "words": "ākarṇya (hearing this), saḥ api (he too), bhavat-arcana-niścita-ātmā (resolved to worship You), mānī (proud), niretya (leaving), nagarāt (the city), kila (indeed), pañca-varṣaḥ (five years old), sandṛṣṭa-nārada-nivedita-mantra-mārgaḥ (taught the mantra and its method by Nārada, whom he met), tvām (You), ārarādha (worshipped), tapasā (with penance), madhu-kānana-ante (in the Madhu forest).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 3,
    "split": {
     "deva": [
-     "आकर्ण्य सोऽपि भवदर्चननिश्चितात्मा",
+     "आकर्ण्य सोऽपि भवद् अर्चन निश्चितात्मा",
      "मानी निरेत्य नगरात् किल पञ्चवर्षः ।",
-     "सन्दृष्टनारदनिवेदितमन्त्रमार्ग-",
-     "स्त्वामारराध तपसा मधुकाननान्ते ॥ ४ ॥"
+     "सन्दृष्ट नारद निवेदित मन्त्र मार्ग-",
+     "स् त्वाम् आरराध तपसा मधु काननान्ते ॥ ४ ॥"
     ],
     "te": [
-     "ఆకర్ణ్య సోఽపి భవదర్చననిశ్చితాత్మా",
+     "ఆకర్ణ్య సోఽపి భవద్ అర్చన నిశ్చితాత్మా",
      "మానీ నిరేత్య నగరాత్ కిల పంచవర్షః ।",
-     "సందృష్టనారదనివేదితమంత్రమార్గ-",
-     "స్త్వామారరాధ తపసా మధుకాననాంతే ॥ 4 ॥"
+     "సందృష్ట నారద నివేదిత మంత్ర మార్గ-",
+     "స్ త్వామ్ ఆరరాధ తపసా మధు కాననాంతే ॥ 4 ॥"
     ],
     "iast": [
-     "ākarṇya so’pi bhavadarcananiścitātmā",
-     "mānī niretya nagarāt kila pañcavarṣaḥ |",
-     "sandṛṣṭanāradaniveditamantramārga-",
-     "stvāmārarādha tapasā madhukānanānte || 4 ||"
+     "ākarṇya so ’pi bhavad arcana niścitātmā",
+     "mānī niretya nagarāt kila pañca-varṣaḥ |",
+     "sandṛṣṭa nārada nivedita mantra mārga-",
+     "s tvām ārarādha tapasā madhu kānanānte || 4 ||"
     ]
    }
   },
@@ -209199,35 +213358,35 @@
     "నిన్యే కఠోరతపసా కిల పంచమాసాన్ ॥ 5 ॥"
    ],
    "iast": [
-    "tāte viṣaṇṇahṛdaye nagarīṃ gatena",
-    "śrīnāradena parisāntvitacittavṛttau |",
-    "bālastvadarpitamanāḥ kramavardhitena",
-    "ninye kaṭhoratapasā kila pañcamāsān || 5 ||"
+    "tāte viṣaṇṇa-hṛdaye nagarīṃ gatena",
+    "śrī-nāradena parisāntvita-citta-vṛttau |",
+    "bālas tvad-arpita-manāḥ krama-vardhitena",
+    "ninye kaṭhora-tapasā kila pañca-māsān || 5 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "దుఃఖంలో ఉన్న తండ్రిని నగరానికి వెళ్ళిన నారదుడు ఓదార్చగా, మనసును నీకే అర్పించిన ఆ బాలుడు క్రమంగా పెంచిన కఠిన తపస్సుతో ఐదు నెలలు గడిపాడు.",
+   "en_meaning": "While his grieving father was consoled by Nārada, who had gone to the city, the boy, his mind given to You, spent five months in penance that he made gradually more severe.",
+   "words": "tāte (his father), viṣaṇṇa-hṛdaye (grieving at heart), nagarīm (to the city), gatena (who had gone), śrī-nāradena (by Nārada), parisāntvita-citta-vṛttau (consoled), bālaḥ (the boy), tvat-arpita-manāḥ (his mind given to You), krama-vardhitena (gradually increased), ninye (spent), kaṭhora-tapasā (in severe penance), kila (indeed), pañca-māsān (five months).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 4,
    "split": {
     "deva": [
-     "ताते विषण्णहृदये नगरीं गतेन",
-     "श्रीनारदेन परिसान्त्वितचित्तवृत्तौ ।",
-     "बालस्त्वदर्पितमनाः क्रमवर्धितेन",
-     "निन्ये कठोरतपसा किल पञ्चमासान् ॥ ५ ॥"
+     "ताते विषण्ण हृदये नगरीं गतेन",
+     "श्रीनारदेन परिसान्त्वित चित्त वृत्तौ ।",
+     "बालस् त्वद् अर्पितमनाः क्रम वर्धितेन",
+     "निन्ये कठोर तपसा किल पञ्चमासान् ॥ ५ ॥"
     ],
     "te": [
-     "తాతే విషణ్ణహృదయే నగరీం గతేన",
-     "శ్రీనారదేన పరిసాంత్వితచిత్తవృత్తౌ ।",
-     "బాలస్త్వదర్పితమనాః క్రమవర్ధితేన",
-     "నిన్యే కఠోరతపసా కిల పంచమాసాన్ ॥ 5 ॥"
+     "తాతే విషణ్ణ హృదయే నగరీం గతేన",
+     "శ్రీనారదేన పరిసాంత్విత చిత్త వృత్తౌ ।",
+     "బాలస్ త్వద్ అర్పితమనాః క్రమ వర్ధితేన",
+     "నిన్యే కఠోర తపసా కిల పంచమాసాన్ ॥ 5 ॥"
     ],
     "iast": [
-     "tāte viṣaṇṇahṛdaye nagarīṃ gatena",
-     "śrīnāradena parisāntvitacittavṛttau |",
-     "bālastvadarpitamanāḥ kramavardhitena",
-     "ninye kaṭhoratapasā kila pañcamāsān || 5 ||"
+     "tāte viṣaṇṇa hṛdaye nagarīṃ gatena",
+     "śrī-nāradena parisāntvita citta vṛttau |",
+     "bālas tvad arpita-manāḥ krama vardhitena",
+     "ninye kaṭhora tapasā kila pañca-māsān || 5 ||"
     ]
    }
   },
@@ -209250,35 +213409,35 @@
     "దావిర్బభూవిథ విభో గరుడాధిరూఢః ॥ 6 ॥"
    ],
    "iast": [
-    "tāvattapobalanirucchvasite digante",
-    "devārthitastvamudayatkaruṇārdracetāḥ |",
-    "tvadrūpacidrasanilīnamateḥ purastā-",
-    "dāvirbabhūvitha vibho garuḍādhirūḍhaḥ || 6 ||"
+    "tāvat tapo-bala-nirucchvasite digante",
+    "devārthitas tvam udayat-karuṇārdra-cetāḥ |",
+    "tvad-rūpa-cid-rasa-nilīna-mateḥ purastā-",
+    "d āvirbabhūvitha vibho garuḍādhirūḍhaḥ || 6 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "అప్పుడు అతని తపోబలానికి దిక్కులన్నీ ఊపిరాడక ఉండగా, దేవతలు ప్రార్థించగా, కరుణతో కరిగిన హృదయంతో, ఓ ప్రభూ! నీ రూపచిదానందంలో లీనమైన అతని ఎదుట గరుడారూఢుడవై ప్రత్యక్షమయ్యావు.",
+   "en_meaning": "Then, as the whole world was left breathless by the power of his penance, You, entreated by the gods and Your heart softened by rising compassion, appeared, O Lord, mounted on Garuḍa, before the boy whose mind was absorbed in the bliss of Your form.",
+   "words": "tāvat (then), tapo-bala-nirucchvasite (breathless from the power of his penance), dik-ante (as the world became), deva-arthitaḥ (entreated by the gods), tvam (You), udayat-karuṇā-ārdra-cetāḥ (Your heart softened by rising compassion), tvat-rūpa-cit-rasa-nilīna-mateḥ (of him whose mind was absorbed in the blissful awareness of Your form), purastāt (before), āvirbabhūvitha (appeared), vibho (O Lord), garuḍa-adhirūḍhaḥ (mounted on Garuḍa).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 5,
    "split": {
     "deva": [
-     "तावत्तपोबलनिरुच्छ्वसिते दिगन्ते",
-     "देवार्थितस्त्वमुदयत्करुणार्द्रचेताः ।",
-     "त्वद्रूपचिद्रसनिलीनमतेः पुरस्ता-",
-     "दाविर्बभूविथ विभो गरुडाधिरूढः ॥ ६ ॥"
+     "तावत् तपो बल निरुच्छ्वसिते दिगन्ते",
+     "देवार्थितस् त्वम् उदयत् करुणार्द्र चेताः ।",
+     "त्वद् रूपचिद् रस निलीन मतेः पुरस्ता-",
+     "द् आविर्बभूविथ विभो गरुडाधिरूढः ॥ ६ ॥"
     ],
     "te": [
-     "తావత్తపోబలనిరుచ్ఛ్వసితే దిగంతే",
-     "దేవార్థితస్త్వముదయత్కరుణార్ద్రచేతాః ।",
-     "త్వద్రూపచిద్రసనిలీనమతేః పురస్తా-",
-     "దావిర్బభూవిథ విభో గరుడాధిరూఢః ॥ 6 ॥"
+     "తావత్ తపో బల నిరుచ్ఛ్వసితే దిగంతే",
+     "దేవార్థితస్ త్వమ్ ఉదయత్ కరుణార్ద్ర చేతాః ।",
+     "త్వద్ రూపచిద్ రస నిలీన మతేః పురస్తా-",
+     "ద్ ఆవిర్బభూవిథ విభో గరుడాధిరూఢః ॥ 6 ॥"
     ],
     "iast": [
-     "tāvattapobalanirucchvasite digante",
-     "devārthitastvamudayatkaruṇārdracetāḥ |",
-     "tvadrūpacidrasanilīnamateḥ purastā-",
-     "dāvirbabhūvitha vibho garuḍādhirūḍhaḥ || 6 ||"
+     "tāvat tapo bala nirucchvasite digante",
+     "devārthitas tvam udayat karuṇārdra cetāḥ |",
+     "tvad rūpa-cid rasa nilīna mateḥ purastā-",
+     "d āvirbabhūvitha vibho garuḍādhirūḍhaḥ || 6 ||"
     ]
    }
   },
@@ -209301,35 +213460,35 @@
     "సంస్పృష్టవానసి దరేణ తథాఽఽదరేణ ॥ 7 ॥"
    ],
    "iast": [
-    "tvaddarśanapramadabhārataraṅgitaṃ taṃ",
-    "dṛgbhyāṃ nimagnamiva rūparasāyane te |",
-    "tuṣṭūṣamāṇamavagamya kapoladeśe",
-    "saṃspṛṣṭavānasi dareṇa tathā’’dareṇa || 7 ||"
+    "tvad-darśana-pramada-bhāra-taraṅgitaṃ taṃ",
+    "dṛgbhyāṃ nimagnam iva rūpa-rasāyane te |",
+    "tuṣṭūṣamāṇam avagamya kapola-deśe",
+    "saṃspṛṣṭavān asi dareṇa tathā ’’dareṇa || 7 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "నిన్ను చూసిన ఆనందంతో ఉప్పొంగుతూ, కన్నులతో నీ రూపామృతంలో మునిగినట్లున్న, నిన్ను స్తుతించాలని కోరుతున్న అతనిని గ్రహించి, నువ్వు శంఖంతో, ప్రేమతో అతని చెంపను తాకావు.",
+   "en_meaning": "Seeing him surging with the joy of seeing You, his eyes as if immersed in the nectar of Your form, and knowing that he wished to praise You, You touched his cheek with Your conch, and with affection.",
+   "words": "tvat-darśana-pramada-bhāra-taraṅgitam (surging with the joy of seeing You), tam (him), dṛgbhyām (with his eyes), nimagnam iva (as if immersed), rūpa-rasāyane (in the nectar of the form), te (Your), tuṣṭūṣamāṇam (wishing to praise), avagamya (knowing), kapola-deśe (on the cheek), saṃspṛṣṭavān asi (You touched), dareṇa (with the conch), tathā (and), ādareṇa (with affection).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 6,
    "split": {
     "deva": [
-     "त्वद्दर्शनप्रमदभारतरङ्गितं तं",
-     "दृग्भ्यां निमग्नमिव रूपरसायने ते ।",
-     "तुष्टूषमाणमवगम्य कपोलदेशे",
-     "संस्पृष्टवानसि दरेण तथाऽऽदरेण ॥ ७ ॥"
+     "त्वद् दर्शन प्रमद भार तरङ्गितं तं",
+     "दृग्भ्यां निमग्नम् इव रूप रसायने ते ।",
+     "तुष्टूषमाणम् अवगम्य कपोलदेशे",
+     "संस्पृष्टवान् असि दरेण तथाऽऽदरेण ॥ ७ ॥"
     ],
     "te": [
-     "త్వద్దర్శనప్రమదభారతరంగితం తం",
-     "దృగ్భ్యాం నిమగ్నమివ రూపరసాయనే తే ।",
-     "తుష్టూషమాణమవగమ్య కపోలదేశే",
-     "సంస్పృష్టవానసి దరేణ తథాఽఽదరేణ ॥ 7 ॥"
+     "త్వద్ దర్శన ప్రమద భార తరంగితం తం",
+     "దృగ్భ్యాం నిమగ్నమ్ ఇవ రూప రసాయనే తే ।",
+     "తుష్టూషమాణమ్ అవగమ్య కపోలదేశే",
+     "సంస్పృష్టవాన్ అసి దరేణ తథాఽఽదరేణ ॥ 7 ॥"
     ],
     "iast": [
-     "tvaddarśanapramadabhārataraṅgitaṃ taṃ",
-     "dṛgbhyāṃ nimagnamiva rūparasāyane te |",
-     "tuṣṭūṣamāṇamavagamya kapoladeśe",
-     "saṃspṛṣṭavānasi dareṇa tathā’’dareṇa || 7 ||"
+     "tvad darśana pramada bhāra taraṅgitaṃ taṃ",
+     "dṛgbhyāṃ nimagnam iva rūpa rasāyane te |",
+     "tuṣṭūṣamāṇam avagamya kapola-deśe",
+     "saṃspṛṣṭavān asi dareṇa tathā ’’dareṇa || 7 ||"
     ]
    }
   },
@@ -209352,35 +213511,35 @@
     "సర్వోత్తరం ధ్రువ పదం వినివృత్తిహీనమ్ ॥ 8 ॥"
    ],
    "iast": [
-    "tāvadvibodhavimalaṃ praṇuvantamena-",
-    "mābhāṣathāstvamavagamya tadīyabhāvam |",
+    "tāvad vibodha-vimalaṃ praṇuvantam ena-",
+    "m ābhāṣathās tvam avagamya tadīya-bhāvam |",
     "rājyaṃ ciraṃ samanubhūya bhajasva bhūyaḥ",
-    "sarvottaraṃ dhruva padaṃ vinivṛttihīnam || 8 ||"
+    "sarvottaraṃ dhruva padaṃ vinivṛtti-hīnam || 8 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "అప్పుడు జ్ఞానంతో నిర్మలుడై స్తుతిస్తున్న అతని మనోభావం గ్రహించి నువ్వు ఇలా అన్నావు: \"ఓ ధ్రువా! చాలాకాలం రాజ్యాన్ని అనుభవించి, తర్వాత అన్నిటికంటే ఉన్నతమైన, తిరిగిరాని పదాన్ని పొందు.\"",
+   "en_meaning": "Then, as he praised You, pure with awakened knowledge, You knew his heart and said, \"Enjoy the kingdom for a long time, Dhruva, and afterwards attain the highest state of all, from which there is no return.\"",
+   "words": "tāvat (then), vibodha-vimalam (pure with awakened knowledge), praṇuvantam (praising), enam (him), ābhāṣathāḥ (addressed), tvam (You), avagamya (knowing), tadīya-bhāvam (his inner feeling), rājyam (the kingdom), ciram (long), samanubhūya (enjoying), bhajasva (attain), bhūyaḥ (afterwards), sarva-uttaram (highest of all), dhruva (O Dhruva), padam (the state), vinivṛtti-hīnam (from which there is no return).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 7,
    "split": {
     "deva": [
-     "तावद्विबोधविमलं प्रणुवन्तमेन-",
-     "माभाषथास्त्वमवगम्य तदीयभावम् ।",
+     "तावद् विबोध विमलं प्रणुवन्तम् एन-",
+     "म् आभाषथास् त्वम् अवगम्य तदीयभावम् ।",
      "राज्यं चिरं समनुभूय भजस्व भूयः",
-     "सर्वोत्तरं ध्रुव पदं विनिवृत्तिहीनम् ॥ ८ ॥"
+     "सर्वोत्तरं ध्रुव पदं विनिवृत्ति हीनम् ॥ ८ ॥"
     ],
     "te": [
-     "తావద్విబోధవిమలం ప్రణువంతమేన-",
-     "మాభాషథాస్త్వమవగమ్య తదీయభావమ్ ।",
+     "తావద్ విబోధ విమలం ప్రణువంతమ్ ఏన-",
+     "మ్ ఆభాషథాస్ త్వమ్ అవగమ్య తదీయభావమ్ ।",
      "రాజ్యం చిరం సమనుభూయ భజస్వ భూయః",
-     "సర్వోత్తరం ధ్రువ పదం వినివృత్తిహీనమ్ ॥ 8 ॥"
+     "సర్వోత్తరం ధ్రువ పదం వినివృత్తి హీనమ్ ॥ 8 ॥"
     ],
     "iast": [
-     "tāvadvibodhavimalaṃ praṇuvantamena-",
-     "mābhāṣathāstvamavagamya tadīyabhāvam |",
+     "tāvad vibodha vimalaṃ praṇuvantam ena-",
+     "m ābhāṣathās tvam avagamya tadīya-bhāvam |",
      "rājyaṃ ciraṃ samanubhūya bhajasva bhūyaḥ",
-     "sarvottaraṃ dhruva padaṃ vinivṛttihīnam || 8 ||"
+     "sarvottaraṃ dhruva padaṃ vinivṛtti hīnam || 8 ||"
     ]
    }
   },
@@ -209403,35 +213562,35 @@
     "స్తాతే గతే చ వనమాదృతరాజ్యభారః ॥ 9 ॥"
    ],
    "iast": [
-    "ityūciṣi tvayi gate nṛpanandano’sā-",
-    "vānanditākhilajano nagarīmupetaḥ |",
-    "reme ciraṃ bhavadanugrahapūrṇakāma-",
-    "stāte gate ca vanamādṛtarājyabhāraḥ || 9 ||"
+    "ity ūciṣi tvayi gate nṛpa-nandano ’sā-",
+    "v ānanditākhila-jano nagarīm upetaḥ |",
+    "reme ciraṃ bhavad-anugraha-pūrṇa-kāma-",
+    "s tāte gate ca vanam ādṛta-rājya-bhāraḥ || 9 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "నువ్వు ఇలా చెప్పి వెళ్ళిపోయాక, ఆ రాజకుమారుడు ప్రజలందరినీ ఆనందింపజేస్తూ నగరానికి చేరాడు. తండ్రి వనానికి వెళ్ళగా రాజ్యభారాన్ని స్వీకరించి, నీ అనుగ్రహంతో కోరికలు తీరి చాలాకాలం సుఖించాడు.",
+   "en_meaning": "When You had said this and gone, the prince returned to the city, delighting all the people. When his father went to the forest he took up the burden of the kingdom and lived happily for a long time, his wishes fulfilled by Your grace.",
+   "words": "iti ūciṣi tvayi (when You had said this), gate (and gone), nṛpa-nandanaḥ (the prince), asau (he), ānandita-akhila-janaḥ (delighting all the people), nagarīm (the city), upetaḥ (reached), reme (rejoiced), ciram (long), bhavat-anugraha-pūrṇa-kāmaḥ (his wishes fulfilled by Your grace), tāte (his father), gate (having gone), ca (and), vanam (to the forest), ādṛta-rājya-bhāraḥ (taking up the burden of the kingdom).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 8,
    "split": {
     "deva": [
-     "इत्यूचिषि त्वयि गते नृपनन्दनोऽसा-",
-     "वानन्दिताखिलजनो नगरीमुपेतः ।",
-     "रेमे चिरं भवदनुग्रहपूर्णकाम-",
-     "स्ताते गते च वनमादृतराज्यभारः ॥ ९ ॥"
+     "इत्य् ऊचिषि त्वयि गते नृपनन्दनोऽसा-",
+     "व् आनन्दिताखिल जनो नगरीम् उपेतः ।",
+     "रेमे चिरं भवद् अनुग्रह पूर्ण काम-",
+     "स् ताते गते च वनम् आदृत राज्य भारः ॥ ९ ॥"
     ],
     "te": [
-     "ఇత్యూచిషి త్వయి గతే నృపనందనోఽసా-",
-     "వానందితాఖిలజనో నగరీముపేతః ।",
-     "రేమే చిరం భవదనుగ్రహపూర్ణకామ-",
-     "స్తాతే గతే చ వనమాదృతరాజ్యభారః ॥ 9 ॥"
+     "ఇత్య్ ఊచిషి త్వయి గతే నృపనందనోఽసా-",
+     "వ్ ఆనందితాఖిల జనో నగరీమ్ ఉపేతః ।",
+     "రేమే చిరం భవద్ అనుగ్రహ పూర్ణ కామ-",
+     "స్ తాతే గతే చ వనమ్ ఆదృత రాజ్య భారః ॥ 9 ॥"
     ],
     "iast": [
-     "ityūciṣi tvayi gate nṛpanandano’sā-",
-     "vānanditākhilajano nagarīmupetaḥ |",
-     "reme ciraṃ bhavadanugrahapūrṇakāma-",
-     "stāte gate ca vanamādṛtarājyabhāraḥ || 9 ||"
+     "ity ūciṣi tvayi gate nṛpa-nandano ’sā-",
+     "v ānanditākhila jano nagarīm upetaḥ |",
+     "reme ciraṃ bhavad anugraha pūrṇa kāma-",
+     "s tāte gate ca vanam ādṛta rājya bhāraḥ || 9 ||"
     ]
    }
   },
@@ -209454,35 +213613,35 @@
     "త్త్వద్భక్తిమేవ సుదృఢామవృణోన్మహాత్మా ॥ 10 ॥"
    ],
    "iast": [
-    "yakṣeṇa deva nihate punaruttame’smin",
-    "yakṣaiḥ sa yuddhanirato virato manūktyā |",
-    "śāntyā prasannahṛdayāddhanadādupetā-",
-    "ttvadbhaktimeva sudṛḍhāmavṛṇonmahātmā || 10 ||"
+    "yakṣeṇa deva nihate punar uttame ’smin",
+    "yakṣaiḥ sa yuddha-nirato virato manūktyā |",
+    "śāntyā prasanna-hṛdayād dhanadād upetā-",
+    "t tvad-bhaktim eva sudṛḍhām avṛṇon mahātmā || 10 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "ఓ దేవా! తర్వాత ఉత్తముడు ఒక యక్షుని చేత చంపబడగా, అతను యక్షులతో యుద్ధం చేసి, మనువు మాటతో విరమించాడు. అతని శాంతికి ప్రసన్నుడై వచ్చిన కుబేరుని నుండి ఆ మహాత్ముడు దృఢమైన నీ భక్తినే వరంగా కోరాడు.",
+   "en_meaning": "Later, O Lord, when Uttama was killed by a Yakṣa, Dhruva waged war on the Yakṣas and stopped at Manu's word. When Kubera, pleased at heart by his calm, came to him, the great soul chose only firm devotion to You.",
+   "words": "yakṣeṇa (by a Yakṣa), deva (O Lord), nihate (killed), punaḥ (later), uttame asmin (when Uttama), yakṣaiḥ (with the Yakṣas), saḥ (he), yuddha-nirataḥ (engaged in war), virataḥ (stopped), manu-uktyā (at Manu's word), śāntyā (by his calm), prasanna-hṛdayāt (pleased at heart), dhanadāt (from Kubera), upetāt (who came), tvat-bhaktim eva (devotion to You alone), sudṛḍhām (very firm), avṛṇot (chose), mahātmā (the great soul).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 9,
    "split": {
     "deva": [
-     "यक्षेण देव निहते पुनरुत्तमेऽस्मिन्",
+     "यक्षेण देव निहते पुनर् उत्तमेऽस्मिन्",
      "यक्षैः स युद्धनिरतो विरतो मनूक्त्या ।",
-     "शान्त्या प्रसन्नहृदयाद्धनदादुपेता-",
-     "त्त्वद्भक्तिमेव सुदृढामवृणोन्महात्मा ॥ १० ॥"
+     "शान्त्या प्रसन्न हृदयाद् धनदाद् उपेता-",
+     "त् त्वद् भक्तिम् एव सुदृढाम् अवृणोन् महात्मा ॥ १० ॥"
     ],
     "te": [
-     "యక్షేణ దేవ నిహతే పునరుత్తమేఽస్మిన్",
+     "యక్షేణ దేవ నిహతే పునర్ ఉత్తమేఽస్మిన్",
      "యక్షైః స యుద్ధనిరతో విరతో మనూక్త్యా ।",
-     "శాంత్యా ప్రసన్నహృదయాద్ధనదాదుపేతా-",
-     "త్త్వద్భక్తిమేవ సుదృఢామవృణోన్మహాత్మా ॥ 10 ॥"
+     "శాంత్యా ప్రసన్న హృదయాద్ ధనదాద్ ఉపేతా-",
+     "త్ త్వద్ భక్తిమ్ ఏవ సుదృఢామ్ అవృణోన్ మహాత్మా ॥ 10 ॥"
     ],
     "iast": [
-     "yakṣeṇa deva nihate punaruttame’smin",
-     "yakṣaiḥ sa yuddhanirato virato manūktyā |",
-     "śāntyā prasannahṛdayāddhanadādupetā-",
-     "ttvadbhaktimeva sudṛḍhāmavṛṇonmahātmā || 10 ||"
+     "yakṣeṇa deva nihate punar uttame ’smin",
+     "yakṣaiḥ sa yuddha-nirato virato manūktyā |",
+     "śāntyā prasanna hṛdayād dhanadād upetā-",
+     "t tvad bhaktim eva sudṛḍhām avṛṇon mahātmā || 10 ||"
     ]
    }
   },
@@ -209505,34 +213664,34 @@
     "వాతాలయాధిప నిరుంధి మమామయౌఘాన్ ॥ 11 ॥"
    ],
    "iast": [
-    "ante bhavatpuruṣanītavimānayāto",
-    "mātrā samaṃ dhruvapade mudito’yamāste |",
-    "evaṃ svabhṛtyajanapālanaloladhīstvaṃ",
+    "ante bhavat-puruṣa-nīta-vimāna-yāto",
+    "mātrā samaṃ dhruva-pade mudito ’yam āste |",
+    "evaṃ sva-bhṛtya-jana-pālana-lola-dhīs tvaṃ",
     "vātālayādhipa nirundhi mamāmayaughān || 11 ||"
    ],
-   "te_meaning": "",
-   "en_meaning": "",
-   "words": "",
+   "te_meaning": "చివరకు నీ పార్షదులు తెచ్చిన విమానంలో వెళ్ళి, తల్లితో కలిసి అతను ధ్రువపదంలో ఆనందంగా ఉన్నాడు. ఇలా నీ సేవకులను కాపాడాలనే ఆసక్తి గల ఓ గురువాయూరు ప్రభూ! నా రోగాల ప్రవాహాన్ని అరికట్టు.",
+   "en_meaning": "At the end he travelled in an aerial car brought by Your attendants and dwells joyfully with his mother in the Pole Star. O Lord of Guruvāyūr, eager as You are to protect Your servants, stop my floods of illness.",
+   "words": "ante (at the end), bhavat-puruṣa-nīta-vimāna-yātaḥ (travelling in an aerial car brought by Your attendants), mātrā samam (with his mother), dhruva-pade (in the Pole Star), muditaḥ (joyfully), ayam (he), āste (dwells), evam (thus), sva-bhṛtya-jana-pālana-lola-dhīḥ (eager to protect Your servants), tvam (You), vāta-ālaya-adhipa (O Lord of Guruvāyūr), nirundhi (stop), mama (my), āmaya-oghān (floods of illness).",
    "edited": false,
    "file": "Narayaneeyam/dashaka_017.html",
    "block": 10,
    "split": {
     "deva": [
-     "अन्ते भवत्पुरुषनीतविमानयातो",
-     "मात्रा समं ध्रुवपदे मुदितोऽयमास्ते ।",
-     "एवं स्वभृत्यजनपालनलोलधीस्त्वं",
+     "अन्ते भवत् पुरुष नीत विमान यातो",
+     "मात्रा समं ध्रुवपदे मुदितोऽयम् आस्ते ।",
+     "एवं स्व भृत्य जन पालन लोल धीस् त्वं",
      "वातालयाधिप निरुन्धि ममामयौघान् ॥ ११ ॥"
     ],
     "te": [
-     "అంతే భవత్పురుషనీతవిమానయాతో",
-     "మాత్రా సమం ధ్రువపదే ముదితోఽయమాస్తే ।",
-     "ఏవం స్వభృత్యజనపాలనలోలధీస్త్వం",
+     "అంతే భవత్ పురుష నీత విమాన యాతో",
+     "మాత్రా సమం ధ్రువపదే ముదితోఽయమ్ ఆస్తే ।",
+     "ఏవం స్వ భృత్య జన పాలన లోల ధీస్ త్వం",
      "వాతాలయాధిప నిరుంధి మమామయౌఘాన్ ॥ 11 ॥"
     ],
     "iast": [
-     "ante bhavatpuruṣanītavimānayāto",
-     "mātrā samaṃ dhruvapade mudito’yamāste |",
-     "evaṃ svabhṛtyajanapālanaloladhīstvaṃ",
+     "ante bhavat puruṣa nīta vimāna yāto",
+     "mātrā samaṃ dhruva-pade mudito ’yam āste |",
+     "evaṃ sva bhṛtya jana pālana lola dhīs tvaṃ",
      "vātālayādhipa nirundhi mamāmayaughān || 11 ||"
     ]
    }
