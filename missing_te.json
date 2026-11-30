@@ -611,10 +611,12 @@
  },
  "vadasi": {
   "en": [
-   "you tell"
+   "you tell",
+   "You declare"
   ],
   "refs": [
-   "Gita 10.14"
+   "Gita 10.14",
+   "Narayaneeyam 15.10"
   ]
  },
  "bhagavan": {
@@ -3596,7 +3598,8 @@
   "en": [
    "this",
    "that",
-   "he"
+   "he",
+   "she"
   ],
   "refs": [
    "Gita 11.26",
@@ -3608,6 +3611,8 @@
    "Narayaneeyam 8.4",
    "Narayaneeyam 10.9",
    "Narayaneeyam 12.5",
+   "Narayaneeyam 15.2",
+   "Narayaneeyam 15.9",
    "Narayaneeyam 5.4",
    "Narayaneeyam 13.2"
   ]
@@ -4968,10 +4973,12 @@
  },
  "gataḥ": {
   "en": [
-   "have become"
+   "have become",
+   "went"
   ],
   "refs": [
-   "Gita 11.51"
+   "Gita 11.51",
+   "Narayaneeyam 15.9"
   ]
  },
  "su-durdarśam": {
@@ -5924,11 +5931,13 @@
  "prakṛti": {
   "en": [
    "material energy",
-   "material nature"
+   "material nature",
+   "primal nature"
   ],
   "refs": [
    "Gita 13.20",
-   "Gita 14.5"
+   "Gita 14.5",
+   "Narayaneeyam 15.2"
   ]
  },
  "sambhavān": {
@@ -6236,10 +6245,12 @@
  },
  "parama": {
   "en": [
-   "the Supreme"
+   "the Supreme",
+   "O Supreme"
   ],
   "refs": [
-   "Gita 13.32"
+   "Gita 13.32",
+   "Narayaneeyam 15.10"
   ]
  },
  "śarīra-sthaḥ": {
@@ -7225,7 +7236,8 @@
    "through devotion"
   ],
   "refs": [
-   "Gita 14.26"
+   "Gita 14.26",
+   "Narayaneeyam 15.9"
   ]
  },
  "sevate": {
@@ -9968,10 +9980,12 @@
  },
  "pīḍayā": {
   "en": [
-   "torturing"
+   "torturing",
+   "with pain"
   ],
   "refs": [
-   "Gita 17.19"
+   "Gita 17.19",
+   "Narayaneeyam 15.7"
   ]
  },
  "parasya": {
@@ -12216,10 +12230,12 @@
  },
  "bhaktim": {
   "en": [
-   "greatest act of love"
+   "greatest act of love",
+   "devotion"
   ],
   "refs": [
-   "Gita 18.68"
+   "Gita 18.68",
+   "Narayaneeyam 15.10"
   ]
  },
  "eṣyati": {
@@ -15270,7 +15286,8 @@
    "shaking off"
   ],
   "refs": [
-   "Narayaneeyam 3.7"
+   "Narayaneeyam 3.7",
+   "Narayaneeyam 15.10"
   ]
  },
  "kleśān": {
@@ -22033,10 +22050,19 @@
  },
  "nyagādīḥ": {
   "en": [
-   "You said"
+   "You said",
+   "taught"
   ],
   "refs": [
-   "Narayaneeyam 11.6"
+   "Narayaneeyam 11.6",
+   "Narayaneeyam 15.1",
+   "Narayaneeyam 15.2",
+   "Narayaneeyam 15.3",
+   "Narayaneeyam 15.4",
+   "Narayaneeyam 15.5",
+   "Narayaneeyam 15.6",
+   "Narayaneeyam 15.7",
+   "Narayaneeyam 15.8"
   ]
  },
  "tvadīya-bhṛtyau": {
@@ -22613,10 +22639,12 @@
  },
  "kim u": {
   "en": [
-   "could it"
+   "could it",
+   "what use"
   ],
   "refs": [
-   "Narayaneeyam 12.5"
+   "Narayaneeyam 12.5",
+   "Narayaneeyam 15.10"
   ]
  },
  "ajitasya": {
@@ -24298,10 +24326,12 @@
  },
  "anugṛhya": {
   "en": [
-   "granting"
+   "granting",
+   "blessing"
   ],
   "refs": [
-   "Narayaneeyam 14.4"
+   "Narayaneeyam 14.4",
+   "Narayaneeyam 15.9"
   ]
  },
  "nirgataḥ abhūḥ": {
@@ -24383,7 +24413,8 @@
    "Devahūti"
   ],
   "refs": [
-   "Narayaneeyam 14.6"
+   "Narayaneeyam 14.6",
+   "Narayaneeyam 15.9"
   ]
  },
  "taruṇī-ratnam": {
@@ -24680,6 +24711,662 @@
   ],
   "refs": [
    "Narayaneeyam 14.10"
+  ]
+ },
+ "guṇa-saktā": {
+  "en": [
+   "attached to the guṇas"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1"
+  ]
+ },
+ "bandha-kṛt": {
+  "en": [
+   "causes bondage"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1"
+  ]
+ },
+ "asaktā": {
+  "en": [
+   "unattached"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1"
+  ]
+ },
+ "amṛta-kṛt": {
+  "en": [
+   "brings immortality"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1"
+  ]
+ },
+ "uparundhe": {
+  "en": [
+   "checks"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1"
+  ]
+ },
+ "bhakti-yogaḥ": {
+  "en": [
+   "the path of devotion"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1"
+  ]
+ },
+ "saktim": {
+  "en": [
+   "attachment"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1"
+  ]
+ },
+ "mahat-anugama-labhyā": {
+  "en": [
+   "gained by following the great"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1"
+  ]
+ },
+ "sādhyā": {
+  "en": [
+   "should be pursued"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1"
+  ]
+ },
+ "kapila-tanuḥ": {
+  "en": [
+   "in the form of Kapila"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1",
+   "Narayaneeyam 15.2",
+   "Narayaneeyam 15.3",
+   "Narayaneeyam 15.4",
+   "Narayaneeyam 15.5",
+   "Narayaneeyam 15.6",
+   "Narayaneeyam 15.7",
+   "Narayaneeyam 15.8"
+  ]
+ },
+ "devahūtyai": {
+  "en": [
+   "to Devahūti"
+  ],
+  "refs": [
+   "Narayaneeyam 15.1",
+   "Narayaneeyam 15.2",
+   "Narayaneeyam 15.3",
+   "Narayaneeyam 15.4",
+   "Narayaneeyam 15.5",
+   "Narayaneeyam 15.6",
+   "Narayaneeyam 15.7",
+   "Narayaneeyam 15.8"
+  ]
+ },
+ "ahaṅkārāḥ": {
+  "en": [
+   "ego"
+  ],
+  "refs": [
+   "Narayaneeyam 15.2"
+  ]
+ },
+ "mātrāḥ": {
+  "en": [
+   "the five subtle elements"
+  ],
+  "refs": [
+   "Narayaneeyam 15.2"
+  ]
+ },
+ "hṛt": {
+  "en": [
+   "the mind"
+  ],
+  "refs": [
+   "Narayaneeyam 15.2"
+  ]
+ },
+ "daśa-akṣī": {
+  "en": [
+   "the ten senses"
+  ],
+  "refs": [
+   "Narayaneeyam 15.2"
+  ]
+ },
+ "pañca-viṃśaḥ": {
+  "en": [
+   "the twenty-fifth"
+  ],
+  "refs": [
+   "Narayaneeyam 15.2"
+  ]
+ },
+ "vidita-vibhāgaḥ": {
+  "en": [
+   "one who knows this division"
+  ],
+  "refs": [
+   "Narayaneeyam 15.2"
+  ]
+ },
+ "mucyate": {
+  "en": [
+   "is freed"
+  ],
+  "refs": [
+   "Narayaneeyam 15.2"
+  ]
+ },
+ "prakṛti-gata-guṇa-oghaiḥ": {
+  "en": [
+   "by the mass of guṇas belonging to nature"
+  ],
+  "refs": [
+   "Narayaneeyam 15.3"
+  ]
+ },
+ "na ajyate": {
+  "en": [
+   "is not stained"
+  ],
+  "refs": [
+   "Narayaneeyam 15.3"
+  ]
+ },
+ "sajati": {
+  "en": [
+   "he clings"
+  ],
+  "refs": [
+   "Narayaneeyam 15.3"
+  ]
+ },
+ "bhajeran": {
+  "en": [
+   "would seize"
+  ],
+  "refs": [
+   "Narayaneeyam 15.3"
+  ]
+ },
+ "mat-anubhajana-tattva-ālocanaiḥ": {
+  "en": [
+   "by worshipping Me and reflecting on the truth"
+  ],
+  "refs": [
+   "Narayaneeyam 15.3"
+  ]
+ },
+ "apeyāt": {
+  "en": [
+   "would depart"
+  ],
+  "refs": [
+   "Narayaneeyam 15.3"
+  ]
+ },
+ "vimala-matiḥ": {
+  "en": [
+   "with a pure mind",
+   "pure-minded"
+  ],
+  "refs": [
+   "Narayaneeyam 15.4",
+   "Narayaneeyam 15.9"
+  ]
+ },
+ "upāttaiḥ": {
+  "en": [
+   "adopting"
+  ],
+  "refs": [
+   "Narayaneeyam 15.4"
+  ]
+ },
+ "āsana-ādyaiḥ": {
+  "en": [
+   "posture and the other disciplines"
+  ],
+  "refs": [
+   "Narayaneeyam 15.4"
+  ]
+ },
+ "mat-aṅgam": {
+  "en": [
+   "My form"
+  ],
+  "refs": [
+   "Narayaneeyam 15.4"
+  ]
+ },
+ "garuḍa-samadhirūḍham": {
+  "en": [
+   "seated on Garuḍa"
+  ],
+  "refs": [
+   "Narayaneeyam 15.4"
+  ]
+ },
+ "divya-bhūṣā-āyudha-aṅkam": {
+  "en": [
+   "marked with divine ornaments and weapons"
+  ],
+  "refs": [
+   "Narayaneeyam 15.4"
+  ]
+ },
+ "ruci-tulita-tamālam": {
+  "en": [
+   "rivalling the tamāla tree in its dark hue"
+  ],
+  "refs": [
+   "Narayaneeyam 15.4"
+  ]
+ },
+ "śīlayeta": {
+  "en": [
+   "one should meditate on"
+  ],
+  "refs": [
+   "Narayaneeyam 15.4"
+  ]
+ },
+ "anuvelam": {
+  "en": [
+   "constantly"
+  ],
+  "refs": [
+   "Narayaneeyam 15.4"
+  ]
+ },
+ "guṇa-gaṇa-līlā-ākarṇanaiḥ": {
+  "en": [
+   "by hearing of My virtues and deeds"
+  ],
+  "refs": [
+   "Narayaneeyam 15.5"
+  ]
+ },
+ "kīrtana-ādyaiḥ": {
+  "en": [
+   "by singing and the like"
+  ],
+  "refs": [
+   "Narayaneeyam 15.5"
+  ]
+ },
+ "sura-sarit-ogha-prakhya-citta-anuvṛttiḥ": {
+  "en": [
+   "a flow of the mind like the stream of the Gaṅgā"
+  ],
+  "refs": [
+   "Narayaneeyam 15.5"
+  ]
+ },
+ "parama-bhaktiḥ": {
+  "en": [
+   "supreme devotion"
+  ],
+  "refs": [
+   "Narayaneeyam 15.5"
+  ]
+ },
+ "mṛtyoḥ": {
+  "en": [
+   "of death"
+  ],
+  "refs": [
+   "Narayaneeyam 15.5"
+  ]
+ },
+ "vijetrī": {
+  "en": [
+   "the conqueror"
+  ],
+  "refs": [
+   "Narayaneeyam 15.5"
+  ]
+ },
+ "ahaha": {
+  "en": [
+   "alas"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "bahula-hiṃsā-sañcita-arthaiḥ": {
+  "en": [
+   "with wealth gathered through much harm"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "kuṭumbam": {
+  "en": [
+   "his family"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "pratidinam": {
+  "en": [
+   "every day"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "anupuṣṇan": {
+  "en": [
+   "supporting"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "strī-jitaḥ": {
+  "en": [
+   "ruled by his wife"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "bāla-lālī": {
+  "en": [
+   "doting on his children"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "viśati": {
+  "en": [
+   "enters"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "gṛha-saktaḥ": {
+  "en": [
+   "attached to home"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "yātanām": {
+  "en": [
+   "torment"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "mayi abhaktaḥ": {
+  "en": [
+   "without devotion to Me"
+  ],
+  "refs": [
+   "Narayaneeyam 15.6"
+  ]
+ },
+ "yuvati-jaṭhara-khinnaḥ": {
+  "en": [
+   "suffering in the mother's womb"
+  ],
+  "refs": [
+   "Narayaneeyam 15.7"
+  ]
+ },
+ "jāta-bodhaḥ": {
+  "en": [
+   "gaining awareness"
+  ],
+  "refs": [
+   "Narayaneeyam 15.7"
+  ]
+ },
+ "akāṇḍe": {
+  "en": [
+   "unexpectedly"
+  ],
+  "refs": [
+   "Narayaneeyam 15.7"
+  ]
+ },
+ "prasava-galita-bodhaḥ": {
+  "en": [
+   "losing that awareness at birth"
+  ],
+  "refs": [
+   "Narayaneeyam 15.7"
+  ]
+ },
+ "ullaṅghya": {
+  "en": [
+   "passing through"
+  ],
+  "refs": [
+   "Narayaneeyam 15.7"
+  ]
+ },
+ "bālyam": {
+  "en": [
+   "childhood"
+  ],
+  "refs": [
+   "Narayaneeyam 15.7"
+  ]
+ },
+ "tāruṇya-kāle": {
+  "en": [
+   "in youth"
+  ],
+  "refs": [
+   "Narayaneeyam 15.7"
+  ]
+ },
+ "pitṛ-sura-gaṇa-yājī": {
+  "en": [
+   "who worships the ancestors and the gods"
+  ],
+  "refs": [
+   "Narayaneeyam 15.8"
+  ]
+ },
+ "dhārmikaḥ": {
+  "en": [
+   "righteous"
+  ],
+  "refs": [
+   "Narayaneeyam 15.8"
+  ]
+ },
+ "gṛhasthaḥ": {
+  "en": [
+   "householder"
+  ],
+  "refs": [
+   "Narayaneeyam 15.8"
+  ]
+ },
+ "nipatati": {
+  "en": [
+   "falls back"
+  ],
+  "refs": [
+   "Narayaneeyam 15.8"
+  ]
+ },
+ "dakṣiṇa-adhva-upagāmī": {
+  "en": [
+   "going by the southern path"
+  ],
+  "refs": [
+   "Narayaneeyam 15.8"
+  ]
+ },
+ "nihitam": {
+  "en": [
+   "placed"
+  ],
+  "refs": [
+   "Narayaneeyam 15.8"
+  ]
+ },
+ "akāmam": {
+  "en": [
+   "desireless"
+  ],
+  "refs": [
+   "Narayaneeyam 15.8"
+  ]
+ },
+ "udak-patha-artham": {
+  "en": [
+   "leads to the northern path"
+  ],
+  "refs": [
+   "Narayaneeyam 15.8"
+  ]
+ },
+ "suvidita-vedyām": {
+  "en": [
+   "who had well understood what was to be known"
+  ],
+  "refs": [
+   "Narayaneeyam 15.9"
+  ]
+ },
+ "deva he": {
+  "en": [
+   "O Lord"
+  ],
+  "refs": [
+   "Narayaneeyam 15.9"
+  ]
+ },
+ "kṛta-nutim": {
+  "en": [
+   "who praised You"
+  ],
+  "refs": [
+   "Narayaneeyam 15.9"
+  ]
+ },
+ "yogi-saṅghaiḥ": {
+  "en": [
+   "with hosts of yogis"
+  ],
+  "refs": [
+   "Narayaneeyam 15.9"
+  ]
+ },
+ "muktā": {
+  "en": [
+   "was freed"
+  ],
+  "refs": [
+   "Narayaneeyam 15.9"
+  ]
+ },
+ "jana-hita-artham": {
+  "en": [
+   "for the good of people"
+  ],
+  "refs": [
+   "Narayaneeyam 15.9"
+  ]
+ },
+ "vartase": {
+  "en": [
+   "dwell"
+  ],
+  "refs": [
+   "Narayaneeyam 15.9"
+  ]
+ },
+ "prāk-udīcyām": {
+  "en": [
+   "in the north-east"
+  ],
+  "refs": [
+   "Narayaneeyam 15.9"
+  ]
+ },
+ "bahu-uktyā": {
+  "en": [
+   "of many words"
+  ],
+  "refs": [
+   "Narayaneeyam 15.10"
+  ]
+ },
+ "tvat-pada-ambhoja-bhaktim": {
+  "en": [
+   "devotion to Your lotus feet"
+  ],
+  "refs": [
+   "Narayaneeyam 15.10"
+  ]
+ },
+ "sakala-bhaya-vinetrīm": {
+  "en": [
+   "which removes all fear"
+  ],
+  "refs": [
+   "Narayaneeyam 15.10"
+  ]
+ },
+ "sarva-kāma-upanetrīm": {
+  "en": [
+   "which brings every wish"
+  ],
+  "refs": [
+   "Narayaneeyam 15.10"
+  ]
+ },
+ "āmayān": {
+  "en": [
+   "illnesses"
+  ],
+  "refs": [
+   "Narayaneeyam 15.10"
+  ]
+ },
+ "guru-pavana-pura-īśa": {
+  "en": [
+   "O Lord of Guruvāyūr"
+  ],
+  "refs": [
+   "Narayaneeyam 15.10"
+  ]
+ },
+ "upādhatsva": {
+  "en": [
+   "instil"
+  ],
+  "refs": [
+   "Narayaneeyam 15.10"
   ]
  }
 }
