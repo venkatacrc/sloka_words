@@ -57,11 +57,13 @@
  "devānām": {
   "en": [
    "of the celestial gods",
-   "of all the celestial gods"
+   "of all the celestial gods",
+   "of the gods"
   ],
   "refs": [
    "Gita 10.2",
-   "Gita 10.22"
+   "Gita 10.22",
+   "Narayaneeyam 37.2"
   ]
  },
  "mahā-ṛṣīṇām": {
@@ -140,7 +142,8 @@
    "truthfulness",
    "truthful",
    "truly",
-   "Satyaloka"
+   "Satyaloka",
+   "true"
   ],
   "refs": [
    "Gita 10.4",
@@ -148,7 +151,9 @@
    "Gita 16.7",
    "Gita 17.15",
    "Gita 18.65",
-   "Narayaneeyam 6.3"
+   "Narayaneeyam 6.3",
+   "Narayaneeyam 37.3",
+   "Narayaneeyam 36.2"
   ]
  },
  "damaḥ": {
@@ -642,7 +647,8 @@
    "Narayaneeyam 21.3",
    "Narayaneeyam 21.6",
    "Narayaneeyam 23.1",
-   "Narayaneeyam 31.9"
+   "Narayaneeyam 31.9",
+   "Narayaneeyam 38.1"
   ]
  },
  "dānavāḥ": {
@@ -758,7 +764,8 @@
   ],
   "refs": [
    "Gita 10.16",
-   "Gita 18.17"
+   "Gita 18.17",
+   "Narayaneeyam 37.2"
   ]
  },
  "vyāpya": {
@@ -869,11 +876,14 @@
  "hanta": {
   "en": [
    "yes",
-   "oh!"
+   "oh!",
+   "alas"
   ],
   "refs": [
    "Gita 10.19",
-   "Narayaneeyam 1.1"
+   "Narayaneeyam 1.1",
+   "Narayaneeyam 37.2",
+   "Narayaneeyam 37.7"
   ]
  },
  "kathayiṣyāmi": {
@@ -1487,7 +1497,8 @@
   ],
   "refs": [
    "Gita 10.31",
-   "Narayaneeyam 34.1"
+   "Narayaneeyam 34.1",
+   "Narayaneeyam 36.2"
   ]
  },
  "śastra-bhṛtām": {
@@ -2232,7 +2243,8 @@
   "en": [
    "Lord",
    "O Lord",
-   "O master"
+   "O master",
+   "O king"
   ],
   "refs": [
    "Gita 11.4",
@@ -2243,7 +2255,8 @@
    "Narayaneeyam 22.6",
    "Narayaneeyam 22.7",
    "Narayaneeyam 22.8",
-   "Narayaneeyam 22.9"
+   "Narayaneeyam 22.9",
+   "Narayaneeyam 37.9"
   ]
  },
  "yoga-īśvara": {
@@ -2646,21 +2659,27 @@
    "were",
    "would be",
    "could there be",
-   "be"
+   "be",
+   "may come",
+   "must be"
   ],
   "refs": [
    "Gita 11.12",
    "Narayaneeyam 3.5",
    "Narayaneeyam 5.2",
-   "Narayaneeyam 12.5"
+   "Narayaneeyam 12.5",
+   "Narayaneeyam 35.10",
+   "Narayaneeyam 39.4"
   ]
  },
  "yugapat": {
   "en": [
-   "simultaneously"
+   "simultaneously",
+   "at once"
   ],
   "refs": [
-   "Gita 11.12"
+   "Gita 11.12",
+   "Narayaneeyam 35.1"
   ]
  },
  "utthitā": {
@@ -2813,7 +2832,10 @@
    "Narayaneeyam 27.10",
    "Narayaneeyam 29.1",
    "Narayaneeyam 33.2",
-   "Narayaneeyam 34.2"
+   "Narayaneeyam 34.2",
+   "Narayaneeyam 35.9",
+   "Narayaneeyam 37.8",
+   "Narayaneeyam 38.6"
   ]
  },
  "bhūta viśeṣa-saṅghān": {
@@ -3546,10 +3568,12 @@
  },
  "jāne": {
   "en": [
-   "know"
+   "know",
+   "I know"
   ],
   "refs": [
    "Gita 11.25",
+   "Narayaneeyam 37.5",
    "Mukundamala · Verse 10",
    "Mukundamala · Verse 32"
   ]
@@ -3573,7 +3597,8 @@
    "Gita 11.25",
    "Gita 11.31",
    "Gita 11.45",
-   "Mukundamala · Verse 34"
+   "Mukundamala · Verse 34",
+   "Narayaneeyam 38.6"
   ]
  },
  "deva-īśa": {
@@ -3666,6 +3691,10 @@
    "Narayaneeyam 24.5",
    "Narayaneeyam 31.3",
    "Narayaneeyam 33.9",
+   "Narayaneeyam 35.9",
+   "Narayaneeyam 37.8",
+   "Narayaneeyam 37.9",
+   "Narayaneeyam 39.4",
    "Narayaneeyam 5.4",
    "Narayaneeyam 13.2",
    "Narayaneeyam 24.10"
@@ -4001,7 +4030,12 @@
    "Narayaneeyam 23.6",
    "Narayaneeyam 27.2",
    "Narayaneeyam 30.4",
-   "Narayaneeyam 33.7"
+   "Narayaneeyam 33.7",
+   "Narayaneeyam 37.2",
+   "Narayaneeyam 38.5",
+   "Narayaneeyam 39.1",
+   "Narayaneeyam 39.2",
+   "Narayaneeyam 39.9"
   ]
  },
  "prajānāmi": {
@@ -4671,10 +4705,12 @@
  },
  "kāyam": {
   "en": [
-   "the body"
+   "the body",
+   "the carcass"
   ],
   "refs": [
-   "Gita 11.44"
+   "Gita 11.44",
+   "Narayaneeyam 35.1"
   ]
  },
  "prasādaye": {
@@ -5054,7 +5090,8 @@
    "went",
    "went to",
    "taking up",
-   "became"
+   "became",
+   "going"
   ],
   "refs": [
    "Gita 11.51",
@@ -5066,6 +5103,7 @@
    "Narayaneeyam 24.4",
    "Narayaneeyam 26.10",
    "Narayaneeyam 29.8",
+   "Narayaneeyam 37.7",
    "Narayaneeyam 18.1"
   ]
  },
@@ -5128,6 +5166,7 @@
    "Narayaneeyam 9.3",
    "Narayaneeyam 20.1",
    "Narayaneeyam 22.1",
+   "Narayaneeyam 39.3",
    "Gita 11.52"
   ]
  },
@@ -5900,10 +5939,12 @@
  },
  "antike": {
   "en": [
-   "very near"
+   "very near",
+   "near"
   ],
   "refs": [
-   "Gita 13.16"
+   "Gita 13.16",
+   "Narayaneeyam 39.9"
   ]
  },
  "avibhaktam": {
@@ -6934,7 +6975,8 @@
    "Gita 14.15",
    "Gita 15.6",
    "Narayaneeyam 13.1",
-   "Narayaneeyam 34.6"
+   "Narayaneeyam 34.6",
+   "Narayaneeyam 37.3"
   ]
  },
  "karma-saṅgiṣu": {
@@ -7225,10 +7267,12 @@
  },
  "sva-sthaḥ": {
   "en": [
-   "established in the self"
+   "established in the self",
+   "at ease"
   ],
   "refs": [
-   "Gita 14.24"
+   "Gita 14.24",
+   "Narayaneeyam 36.1"
   ]
  },
  "loṣṭa": {
@@ -7933,10 +7977,12 @@
  },
  "gām": {
   "en": [
-   "earth"
+   "earth",
+   "the cow"
   ],
   "refs": [
-   "Gita 15.13"
+   "Gita 15.13",
+   "Narayaneeyam 36.5"
   ]
  },
  "āviśya": {
@@ -9067,7 +9113,8 @@
    "Narayaneeyam 3.3",
    "Narayaneeyam 7.5",
    "Narayaneeyam 22.8",
-   "Narayaneeyam 19.1"
+   "Narayaneeyam 19.1",
+   "Narayaneeyam 36.2"
   ]
  },
  "dambhena": {
@@ -11926,11 +11973,13 @@
  "prāptaḥ": {
   "en": [
    "attained",
-   "returned"
+   "returned",
+   "gaining"
   ],
   "refs": [
    "Gita 18.50",
    "Narayaneeyam 33.5",
+   "Narayaneeyam 36.4",
    "Narayaneeyam 29.2",
    "Narayaneeyam 30.4"
   ]
@@ -12165,10 +12214,12 @@
  },
  "svena": {
   "en": [
-   "by your own"
+   "by your own",
+   "by Yourself"
   ],
   "refs": [
    "Gita 18.60",
+   "Narayaneeyam 36.1",
    "Narayaneeyam 13.3"
   ]
  },
@@ -12252,7 +12303,8 @@
   "refs": [
    "Gita 18.64",
    "Mukundamala · Verse 18",
-   "Gita 17.15"
+   "Gita 17.15",
+   "Narayaneeyam 39.6"
   ]
  },
  "mat-yājī": {
@@ -12366,7 +12418,8 @@
   ],
   "refs": [
    "Gita 18.68",
-   "Narayaneeyam 15.10"
+   "Narayaneeyam 15.10",
+   "Narayaneeyam 37.10"
   ]
  },
  "eṣyati": {
@@ -12400,7 +12453,8 @@
   ],
   "refs": [
    "Gita 18.69",
-   "Mukundamala · Verse 6"
+   "Mukundamala · Verse 6",
+   "Narayaneeyam 39.6"
   ]
  },
  "adhyeṣyate": {
@@ -12814,7 +12868,10 @@
    "Narayaneeyam 26.5",
    "Narayaneeyam 30.6",
    "Narayaneeyam 31.8",
-   "Narayaneeyam 33.9"
+   "Narayaneeyam 33.9",
+   "Narayaneeyam 35.8",
+   "Narayaneeyam 37.4",
+   "Narayaneeyam 37.9"
   ]
  },
  "bhāti": {
@@ -12986,17 +13043,20 @@
    "Narayaneeyam 14.3",
    "Narayaneeyam 25.2",
    "Narayaneeyam 25.3",
-   "Narayaneeyam 25.4"
+   "Narayaneeyam 25.4",
+   "Narayaneeyam 38.5"
   ]
  },
  "bahuśaḥ": {
   "en": [
    "often",
-   "many"
+   "many",
+   "many times"
   ],
   "refs": [
    "Narayaneeyam 1.3",
-   "Narayaneeyam 8.2"
+   "Narayaneeyam 8.2",
+   "Narayaneeyam 36.9"
   ]
  },
  "śrūyate": {
@@ -13143,7 +13203,8 @@
   "refs": [
    "Narayaneeyam 1.4",
    "Narayaneeyam 1.7",
-   "Narayaneeyam 5.2"
+   "Narayaneeyam 5.2",
+   "Narayaneeyam 35.10"
   ]
  },
  "niṣkalaḥ": {
@@ -13767,7 +13828,9 @@
   ],
   "refs": [
    "Narayaneeyam 1.9",
-   "Narayaneeyam 3.4"
+   "Narayaneeyam 3.4",
+   "Narayaneeyam 39.7",
+   "Narayaneeyam 39.9"
   ]
  },
  "para-jane": {
@@ -13789,13 +13852,15 @@
  "uccaiḥ": {
   "en": [
    "greatly",
-   "loudly"
+   "loudly",
+   "high"
   ],
   "refs": [
    "Narayaneeyam 1.9",
    "Narayaneeyam 12.4",
    "Narayaneeyam 24.3",
    "Narayaneeyam 31.9",
+   "Narayaneeyam 35.1",
    "Narayaneeyam 31.6"
   ]
  },
@@ -13934,7 +13999,8 @@
   "refs": [
    "Narayaneeyam 1.10",
    "Narayaneeyam 13.2",
-   "Narayaneeyam 24.10"
+   "Narayaneeyam 24.10",
+   "Narayaneeyam 35.10"
   ]
  },
  "saṅga-vārtā": {
@@ -14269,6 +14335,8 @@
    "Narayaneeyam 25.10",
    "Narayaneeyam 30.10",
    "Narayaneeyam 32.3",
+   "Narayaneeyam 37.10",
+   "Narayaneeyam 39.6",
    "Narayaneeyam 2.10",
    "Narayaneeyam 24.7"
   ]
@@ -14325,10 +14393,13 @@
  },
  "asyāḥ": {
   "en": [
-   "of her"
+   "of her",
+   "her"
   ],
   "refs": [
-   "Narayaneeyam 2.4"
+   "Narayaneeyam 2.4",
+   "Narayaneeyam 37.3",
+   "Narayaneeyam 37.7"
   ]
  },
  "tvat-rūpa-mānojñaka-prema-sthairya-mayāt": {
@@ -14490,7 +14561,8 @@
    "Narayaneeyam 2.10",
    "Narayaneeyam 12.5",
    "Narayaneeyam 27.4",
-   "Narayaneeyam 29.1"
+   "Narayaneeyam 29.1",
+   "Narayaneeyam 36.7"
   ]
  },
  "prerayate": {
@@ -15015,11 +15087,13 @@
  },
  "amūn": {
   "en": [
-   "them"
+   "them",
+   "to them"
   ],
   "refs": [
    "Narayaneeyam 3.1",
-   "Narayaneeyam 29.3"
+   "Narayaneeyam 29.3",
+   "Narayaneeyam 37.3"
   ]
  },
  "dhanyān": {
@@ -15141,11 +15215,13 @@
  "jātā": {
   "en": [
    "has arisen",
-   "arose"
+   "arose",
+   "born"
   ],
   "refs": [
    "Narayaneeyam 3.3",
-   "Narayaneeyam 28.2"
+   "Narayaneeyam 28.2",
+   "Narayaneeyam 38.9"
   ]
  },
  "labhyam": {
@@ -15201,9 +15277,11 @@
    "Narayaneeyam 8.10",
    "Narayaneeyam 9.6",
    "Narayaneeyam 21.10",
+   "Narayaneeyam 38.1",
    "Narayaneeyam 2.10",
    "Narayaneeyam 24.7",
-   "Narayaneeyam 5.2"
+   "Narayaneeyam 5.2",
+   "Narayaneeyam 37.3"
   ]
  },
  "śoka-abhirahitāḥ": {
@@ -15306,15 +15384,19 @@
    "Narayaneeyam 18.10",
    "Narayaneeyam 19.10",
    "Narayaneeyam 23.2",
-   "Narayaneeyam 30.6"
+   "Narayaneeyam 30.6",
+   "Narayaneeyam 37.6",
+   "Narayaneeyam 38.10"
   ]
  },
  "svairam": {
   "en": [
-   "at will"
+   "at will",
+   "freely"
   ],
   "refs": [
-   "Narayaneeyam 3.4"
+   "Narayaneeyam 3.4",
+   "Narayaneeyam 38.10"
   ]
  },
  "satata-parinirbhāta-para-cit-sat-ānanda-advaita-prasara-parimagnāḥ": {
@@ -15468,7 +15550,8 @@
   ],
   "refs": [
    "Narayaneeyam 3.7",
-   "Narayaneeyam 15.10"
+   "Narayaneeyam 15.10",
+   "Narayaneeyam 37.10"
   ]
  },
  "kleśān": {
@@ -15707,13 +15790,16 @@
   "en": [
    "quickly",
    "at once",
-   "suddenly"
+   "suddenly",
+   "instantly"
   ],
   "refs": [
    "Narayaneeyam 3.9",
    "Narayaneeyam 12.9",
    "Narayaneeyam 13.5",
-   "Narayaneeyam 27.8"
+   "Narayaneeyam 27.8",
+   "Narayaneeyam 35.3",
+   "Narayaneeyam 39.5"
   ]
  },
  "kaṃsa-damana": {
@@ -16709,7 +16795,8 @@
    "Narayaneeyam 26.10",
    "Narayaneeyam 27.11",
    "Narayaneeyam 31.10",
-   "Narayaneeyam 34.10"
+   "Narayaneeyam 34.10",
+   "Narayaneeyam 39.10"
   ]
  },
  "vyakta-avyaktam": {
@@ -17121,11 +17208,13 @@
  },
  "cakre": {
   "en": [
-   "made"
+   "made",
+   "the discus"
   ],
   "refs": [
    "Narayaneeyam 5.5",
    "Narayaneeyam 8.1",
+   "Narayaneeyam 36.8",
    "Narayaneeyam 30.1",
    "Narayaneeyam 33.9"
   ]
@@ -17249,7 +17338,8 @@
    "made"
   ],
   "refs": [
-   "Narayaneeyam 5.6"
+   "Narayaneeyam 5.6",
+   "Narayaneeyam 38.9"
   ]
  },
  "diśā": {
@@ -17365,7 +17455,8 @@
   "refs": [
    "Narayaneeyam 5.7",
    "Narayaneeyam 7.1",
-   "Narayaneeyam 34.1"
+   "Narayaneeyam 34.1",
+   "Narayaneeyam 36.1"
   ]
  },
  "taijasataḥ": {
@@ -17571,7 +17662,8 @@
    "by the gods"
   ],
   "refs": [
-   "Narayaneeyam 5.9"
+   "Narayaneeyam 5.9",
+   "Narayaneeyam 37.1"
   ]
  },
  "amībhiḥ": {
@@ -17619,7 +17711,9 @@
    "entering"
   ],
   "refs": [
-   "Narayaneeyam 5.9"
+   "Narayaneeyam 5.9",
+   "Narayaneeyam 36.6",
+   "Narayaneeyam 39.2"
   ]
  },
  "ceṣṭā-śaktim": {
@@ -17633,11 +17727,13 @@
  "udīrya": {
   "en": [
    "awakening",
-   "speaking"
+   "speaking",
+   "telling"
   ],
   "refs": [
    "Narayaneeyam 5.9",
-   "Narayaneeyam 9.8"
+   "Narayaneeyam 9.8",
+   "Narayaneeyam 39.6"
   ]
  },
  "ghaṭayan": {
@@ -17713,10 +17809,12 @@
  },
  "akṛthāḥ": {
   "en": [
-   "You made"
+   "You made",
+   "made"
   ],
   "refs": [
-   "Narayaneeyam 5.10"
+   "Narayaneeyam 5.10",
+   "Narayaneeyam 36.9"
   ]
  },
  "caturdaśa-jagat-rūpam": {
@@ -18710,6 +18808,7 @@
    "Narayaneeyam 25.1",
    "Narayaneeyam 28.2",
    "Narayaneeyam 10.9",
+   "Narayaneeyam 17.1",
    "Narayaneeyam 18.1"
   ]
  },
@@ -18863,11 +18962,13 @@
  },
  "dikṣu": {
   "en": [
-   "in all directions"
+   "in all directions",
+   "to all directions"
   ],
   "refs": [
    "Narayaneeyam 7.3",
-   "Narayaneeyam 25.2"
+   "Narayaneeyam 25.2",
+   "Narayaneeyam 35.2"
   ]
  },
  "udvīkṣya": {
@@ -18947,7 +19048,8 @@
    "Vaikuṇṭha"
   ],
   "refs": [
-   "Narayaneeyam 7.3"
+   "Narayaneeyam 7.3",
+   "Narayaneeyam 35.9"
   ]
  },
  "eka-adbhutam": {
@@ -19171,10 +19273,12 @@
  },
  "dehi": {
   "en": [
-   "grant"
+   "grant",
+   "give"
   ],
   "refs": [
    "Narayaneeyam 7.6",
+   "Narayaneeyam 37.10",
    "Narayaneeyam 31.2"
   ]
  },
@@ -19398,7 +19502,8 @@
    "You know"
   ],
   "refs": [
-   "Narayaneeyam 7.9"
+   "Narayaneeyam 7.9",
+   "Narayaneeyam 37.9"
   ]
  },
  "manīṣitam": {
@@ -20087,10 +20192,12 @@
  },
  "vibudhya": {
   "en": [
-   "awakening"
+   "awakening",
+   "waking"
   ],
   "refs": [
-   "Narayaneeyam 8.9"
+   "Narayaneeyam 8.9",
+   "Narayaneeyam 39.8"
   ]
  },
  "jala-garbha-śāyin": {
@@ -20253,7 +20360,8 @@
   ],
   "refs": [
    "Narayaneeyam 8.11",
-   "Narayaneeyam 16.6"
+   "Narayaneeyam 16.6",
+   "Narayaneeyam 37.2"
   ]
  },
  "sphuradbhiḥ": {
@@ -20282,10 +20390,12 @@
  },
  "alam": {
   "en": [
-   "entirely"
+   "entirely",
+   "fully"
   ],
   "refs": [
-   "Narayaneeyam 8.11"
+   "Narayaneeyam 8.11",
+   "Narayaneeyam 39.9"
   ]
  },
  "nyakṛntat": {
@@ -20488,12 +20598,14 @@
  "agāt": {
   "en": [
    "attained",
-   "fell into"
+   "fell into",
+   "went"
   ],
   "refs": [
    "Narayaneeyam 9.1",
    "Narayaneeyam 9.2",
-   "Narayaneeyam 12.4"
+   "Narayaneeyam 12.4",
+   "Narayaneeyam 36.8"
   ]
  },
  "vikasat-aṣṭa-dṛṣṭi-ambujām": {
@@ -21059,7 +21171,8 @@
   "refs": [
    "Narayaneeyam 9.9",
    "Narayaneeyam 12.4",
-   "Narayaneeyam 16.5"
+   "Narayaneeyam 16.5",
+   "Narayaneeyam 38.5"
   ]
  },
  "kampitam": {
@@ -21528,7 +21641,8 @@
    "Narayaneeyam 10.5",
    "Narayaneeyam 23.7",
    "Narayaneeyam 29.6",
-   "Narayaneeyam 34.6"
+   "Narayaneeyam 34.6",
+   "Narayaneeyam 35.3"
   ]
  },
  "tāvanti": {
@@ -21888,10 +22002,12 @@
  },
  "tābhyām": {
   "en": [
-   "through them"
+   "through them",
+   "them"
   ],
   "refs": [
-   "Narayaneeyam 10.10"
+   "Narayaneeyam 10.10",
+   "Narayaneeyam 38.7"
   ]
  },
  "mānuṣa-kulāni": {
@@ -22208,7 +22324,8 @@
    "delighting"
   ],
   "refs": [
-   "Narayaneeyam 11.5"
+   "Narayaneeyam 11.5",
+   "Narayaneeyam 37.4"
   ]
  },
  "abhirāma-mūrtyā": {
@@ -22491,7 +22608,8 @@
    "the earth"
   ],
   "refs": [
-   "Narayaneeyam 11.9"
+   "Narayaneeyam 11.9",
+   "Narayaneeyam 36.10"
   ]
  },
  "salile": {
@@ -22559,7 +22677,8 @@
   ],
   "refs": [
    "Narayaneeyam 11.10",
-   "Narayaneeyam 16.8"
+   "Narayaneeyam 16.8",
+   "Narayaneeyam 37.4"
   ]
  },
  "babhrāma": {
@@ -22908,7 +23027,8 @@
   ],
   "refs": [
    "Narayaneeyam 12.5",
-   "Narayaneeyam 15.10"
+   "Narayaneeyam 15.10",
+   "Narayaneeyam 39.6"
   ]
  },
  "ajitasya": {
@@ -23136,7 +23256,9 @@
   ],
   "refs": [
    "Narayaneeyam 12.8",
-   "Narayaneeyam 34.7"
+   "Narayaneeyam 34.7",
+   "Narayaneeyam 35.1",
+   "Narayaneeyam 38.8"
   ]
  },
  "saṅkula-nakra-cakram": {
@@ -23430,7 +23552,8 @@
    "the sage Nārada"
   ],
   "refs": [
-   "Narayaneeyam 13.1"
+   "Narayaneeyam 13.1",
+   "Narayaneeyam 37.9"
   ]
  },
  "ūce": {
@@ -23438,7 +23561,8 @@
    "said"
   ],
   "refs": [
-   "Narayaneeyam 13.1"
+   "Narayaneeyam 13.1",
+   "Narayaneeyam 37.3"
   ]
  },
  "nandan": {
@@ -23467,10 +23591,12 @@
  },
  "māyāvī": {
   "en": [
-   "trickster"
+   "trickster",
+   "the trickster"
   ],
   "refs": [
-   "Narayaneeyam 13.2"
+   "Narayaneeyam 13.2",
+   "Narayaneeyam 37.9"
   ]
  },
  "bhavadīyām": {
@@ -23716,7 +23842,8 @@
   ],
   "refs": [
    "Narayaneeyam 13.4",
-   "Narayaneeyam 27.5"
+   "Narayaneeyam 27.5",
+   "Narayaneeyam 35.2"
   ]
  },
  "nirundhyāḥ": {
@@ -24386,10 +24513,12 @@
  },
  "nijam": {
   "en": [
-   "his own"
+   "his own",
+   "own"
   ],
   "refs": [
-   "Narayaneeyam 14.1"
+   "Narayaneeyam 14.1",
+   "Narayaneeyam 39.9"
   ]
  },
  "antarāya-hīnam": {
@@ -24978,7 +25107,8 @@
    "quickly"
   ],
   "refs": [
-   "Narayaneeyam 14.10"
+   "Narayaneeyam 14.10",
+   "Narayaneeyam 39.3"
   ]
  },
  "gada-oghāt": {
@@ -25701,7 +25831,8 @@
    "gave"
   ],
   "refs": [
-   "Narayaneeyam 16.1"
+   "Narayaneeyam 16.1",
+   "Narayaneeyam 35.3"
   ]
  },
  "pitṛṣu": {
@@ -26539,14 +26670,6 @@
    "Narayaneeyam 17.1"
   ]
  },
- "gatā abhūt": {
-  "en": [
-   "went"
-  ],
-  "refs": [
-   "Narayaneeyam 17.1"
-  ]
- },
  "aṅke": {
   "en": [
    "on the lap"
@@ -26558,11 +26681,13 @@
  "pituḥ": {
   "en": [
    "of his father",
-   "of their father"
+   "of their father",
+   "of Your father"
   ],
   "refs": [
    "Narayaneeyam 17.2",
-   "Narayaneeyam 19.2"
+   "Narayaneeyam 19.2",
+   "Narayaneeyam 36.3"
   ]
  },
  "suruci-putrakam": {
@@ -26729,10 +26854,12 @@
  },
  "ākarṇya": {
   "en": [
-   "hearing this"
+   "hearing this",
+   "hearing"
   ],
   "refs": [
-   "Narayaneeyam 17.4"
+   "Narayaneeyam 17.4",
+   "Narayaneeyam 37.9"
   ]
  },
  "bhavat-arcana-niścita-ātmā": {
@@ -26805,7 +26932,8 @@
   ],
   "refs": [
    "Narayaneeyam 17.5",
-   "Narayaneeyam 17.9"
+   "Narayaneeyam 17.9",
+   "Narayaneeyam 36.9"
   ]
  },
  "viṣaṇṇa-hṛdaye": {
@@ -27309,14 +27437,6 @@
    "Narayaneeyam 17.11"
   ]
  },
- "mātrā samam": {
-  "en": [
-   "with his mother"
-  ],
-  "refs": [
-   "Narayaneeyam 17.11"
-  ]
- },
  "dhruva-pade": {
   "en": [
    "in the Pole Star"
@@ -27673,7 +27793,8 @@
   "refs": [
    "Narayaneeyam 18.4",
    "Narayaneeyam 29.6",
-   "Narayaneeyam 30.3"
+   "Narayaneeyam 30.3",
+   "Narayaneeyam 38.2"
   ]
  },
  "vikhyātaḥ": {
@@ -28047,7 +28168,9 @@
    "Narayaneeyam 18.9",
    "Narayaneeyam 23.1",
    "Narayaneeyam 24.2",
-   "Narayaneeyam 25.9"
+   "Narayaneeyam 25.9",
+   "Narayaneeyam 36.2",
+   "Narayaneeyam 36.3"
   ]
  },
  "upalabhya": {
@@ -28151,11 +28274,15 @@
  "agamaḥ": {
   "en": [
    "reached",
-   "You went to"
+   "You went to",
+   "You reached",
+   "You returned"
   ],
   "refs": [
    "Narayaneeyam 18.10",
-   "Narayaneeyam 34.2"
+   "Narayaneeyam 34.2",
+   "Narayaneeyam 35.9",
+   "Narayaneeyam 36.4"
   ]
  },
  "vana-anta-sevī": {
@@ -28613,7 +28740,9 @@
    "boons"
   ],
   "refs": [
-   "Narayaneeyam 19.7"
+   "Narayaneeyam 19.7",
+   "Narayaneeyam 36.1",
+   "Narayaneeyam 36.3"
   ]
  },
  "adāḥ": {
@@ -28702,11 +28831,13 @@
  "tat-kṣaṇāt": {
   "en": [
    "at once after that",
-   "in a moment"
+   "in a moment",
+   "at once"
   ],
   "refs": [
    "Narayaneeyam 19.8",
-   "Narayaneeyam 34.8"
+   "Narayaneeyam 34.8",
+   "Narayaneeyam 39.1"
   ]
  },
  "prayāsyatha": {
@@ -29199,7 +29330,8 @@
   ],
   "refs": [
    "Narayaneeyam 20.6",
-   "Narayaneeyam 27.4"
+   "Narayaneeyam 27.4",
+   "Narayaneeyam 39.1"
   ]
  },
  "ātma-rata-āśayaḥ": {
@@ -29357,11 +29489,13 @@
  "adhāḥ": {
   "en": [
    "adopted",
-   "felt"
+   "felt",
+   "brought"
   ],
   "refs": [
    "Narayaneeyam 20.8",
-   "Narayaneeyam 34.9"
+   "Narayaneeyam 34.9",
+   "Narayaneeyam 36.2"
   ]
  },
  "jaḍa-unmatta-piśāca-caryām": {
@@ -29478,10 +29612,12 @@
  },
  "apākuru": {
   "en": [
-   "take away"
+   "take away",
+   "remove"
   ],
   "refs": [
-   "Narayaneeyam 20.10"
+   "Narayaneeyam 20.10",
+   "Narayaneeyam 38.6"
   ]
  },
  "vāta-nātha": {
@@ -29956,7 +30092,8 @@
    "by Hanumān"
   ],
   "refs": [
-   "Narayaneeyam 21.8"
+   "Narayaneeyam 21.8",
+   "Narayaneeyam 35.1"
   ]
  },
  "dṛḍha-bhakti-bhājā": {
@@ -30495,10 +30632,12 @@
  },
  "manāk": {
   "en": [
-   "a little"
+   "a little",
+   "slightly"
   ],
   "refs": [
-   "Narayaneeyam 22.3"
+   "Narayaneeyam 22.3",
+   "Narayaneeyam 36.3"
   ]
  },
  "tvat-smṛti-vāsanā-balāt": {
@@ -30663,10 +30802,12 @@
  },
  "bhavantu": {
   "en": [
-   "let there be"
+   "let there be",
+   "let be born"
   ],
   "refs": [
-   "Narayaneeyam 22.6"
+   "Narayaneeyam 22.6",
+   "Narayaneeyam 37.5"
   ]
  },
  "pāpāni": {
@@ -30694,6 +30835,7 @@
    "Narayaneeyam 22.6",
    "Narayaneeyam 22.8",
    "Narayaneeyam 34.6",
+   "Narayaneeyam 37.10",
    "Narayaneeyam 5.2",
    "Narayaneeyam 13.5"
   ]
@@ -31089,10 +31231,12 @@
  },
  "daditha": {
   "en": [
-   "gave"
+   "gave",
+   "You gave"
   ],
   "refs": [
-   "Narayaneeyam 23.1"
+   "Narayaneeyam 23.1",
+   "Narayaneeyam 36.1"
   ]
  },
  "vadhūm": {
@@ -31344,7 +31488,8 @@
   ],
   "refs": [
    "Narayaneeyam 23.4",
-   "Narayaneeyam 24.1"
+   "Narayaneeyam 24.1",
+   "Narayaneeyam 36.9"
   ]
  },
  "sapatnī-saṅghaiḥ": {
@@ -31457,10 +31602,12 @@
  },
  "nyayuṅkta": {
   "en": [
-   "engaged"
+   "engaged",
+   "sent"
   ],
   "refs": [
-   "Narayaneeyam 23.5"
+   "Narayaneeyam 23.5",
+   "Narayaneeyam 36.5"
   ]
  },
  "nāradataḥ": {
@@ -31972,10 +32119,12 @@
  },
  "pratijñām": {
   "en": [
-   "a vow"
+   "a vow",
+   "vow"
   ],
   "refs": [
-   "Narayaneeyam 24.1"
+   "Narayaneeyam 24.1",
+   "Narayaneeyam 36.9"
   ]
  },
  "ātene": {
@@ -32137,7 +32286,8 @@
    "in his heart"
   ],
   "refs": [
-   "Narayaneeyam 24.3"
+   "Narayaneeyam 24.3",
+   "Narayaneeyam 37.4"
   ]
  },
  "sūkṣma-vapuṣā": {
@@ -33243,10 +33393,12 @@
  },
  "javāt": {
   "en": [
-   "swiftly"
+   "swiftly",
+   "quickly"
   ],
   "refs": [
-   "Narayaneeyam 25.6"
+   "Narayaneeyam 25.6",
+   "Narayaneeyam 37.3"
   ]
  },
  "dvāre": {
@@ -33576,7 +33728,8 @@
    "with hymns"
   ],
   "refs": [
-   "Narayaneeyam 25.9"
+   "Narayaneeyam 25.9",
+   "Narayaneeyam 38.7"
   ]
  },
  "udgāyataḥ": {
@@ -33912,10 +34065,12 @@
  },
  "khedān": {
   "en": [
-   "troubles"
+   "troubles",
+   "sorrows"
   ],
   "refs": [
-   "Narayaneeyam 26.4"
+   "Narayaneeyam 26.4",
+   "Narayaneeyam 38.6"
   ]
  },
  "aprajānan": {
@@ -34320,10 +34475,12 @@
  },
  "prage": {
   "en": [
-   "at dawn"
+   "at dawn",
+   "in the morning"
   ],
   "refs": [
-   "Narayaneeyam 26.10"
+   "Narayaneeyam 26.10",
+   "Narayaneeyam 39.7"
   ]
  },
  "gāyet": {
@@ -35620,10 +35777,12 @@
  },
  "tarasā": {
   "en": [
-   "quickly"
+   "quickly",
+   "swiftly"
   ],
   "refs": [
-   "Narayaneeyam 28.8"
+   "Narayaneeyam 28.8",
+   "Narayaneeyam 39.5"
   ]
  },
  "mamānitha": {
@@ -35764,10 +35923,13 @@
  },
  "vahan": {
   "en": [
-   "carrying"
+   "carrying",
+   "taking"
   ],
   "refs": [
-   "Narayaneeyam 28.10"
+   "Narayaneeyam 28.10",
+   "Narayaneeyam 36.9",
+   "Narayaneeyam 39.2"
   ]
  },
  "karābhyām": {
@@ -36211,10 +36373,12 @@
  },
  "suraiḥ": {
   "en": [
-   "with the gods"
+   "with the gods",
+   "by the gods"
   ],
   "refs": [
-   "Narayaneeyam 29.6"
+   "Narayaneeyam 29.6",
+   "Narayaneeyam 37.10"
   ]
  },
  "vyagṛhṇan": {
@@ -36452,11 +36616,15 @@
  },
  "vīkṣya": {
   "en": [
-   "seeing"
+   "seeing",
+   "looking at"
   ],
   "refs": [
    "Narayaneeyam 29.9",
-   "Narayaneeyam 34.7"
+   "Narayaneeyam 34.7",
+   "Narayaneeyam 35.2",
+   "Narayaneeyam 35.3",
+   "Narayaneeyam 37.2"
   ]
  },
  "vigalat-vasanām": {
@@ -36931,7 +37099,8 @@
    "praised"
   ],
   "refs": [
-   "Narayaneeyam 30.5"
+   "Narayaneeyam 30.5",
+   "Narayaneeyam 38.6"
   ]
  },
  "pitṛbhyām": {
@@ -37072,10 +37241,12 @@
  },
  "dharaṇīm": {
   "en": [
-   "the earth"
+   "the earth",
+   "the land"
   ],
   "refs": [
-   "Narayaneeyam 30.7"
+   "Narayaneeyam 30.7",
+   "Narayaneeyam 36.11"
   ]
  },
  "calayan": {
@@ -38137,10 +38308,12 @@
  },
  "saṅgatāḥ": {
   "en": [
-   "clashing"
+   "clashing",
+   "together"
   ],
   "refs": [
-   "Narayaneeyam 31.8"
+   "Narayaneeyam 31.8",
+   "Narayaneeyam 37.4"
   ]
  },
  "bhaṅgam āpan": {
@@ -38601,10 +38774,12 @@
  },
  "nītaḥ": {
   "en": [
-   "taken"
+   "taken",
+   "brought"
   ],
   "refs": [
-   "Narayaneeyam 32.4"
+   "Narayaneeyam 32.4",
+   "Narayaneeyam 35.1"
   ]
  },
  "payodhim": {
@@ -38658,10 +38833,12 @@
  },
  "prāpte": {
   "en": [
-   "when came"
+   "when came",
+   "when became"
   ],
   "refs": [
    "Narayaneeyam 32.5",
+   "Narayaneeyam 37.10",
    "Narayaneeyam 26.6"
   ]
  },
@@ -38814,7 +38991,8 @@
    "seeing"
   ],
   "refs": [
-   "Narayaneeyam 32.7"
+   "Narayaneeyam 32.7",
+   "Narayaneeyam 36.9"
   ]
  },
  "tuṣṭāḥ": {
@@ -38894,7 +39072,8 @@
    "being praised"
   ],
   "refs": [
-   "Narayaneeyam 32.8"
+   "Narayaneeyam 32.8",
+   "Narayaneeyam 37.10"
   ]
  },
  "nṛ-vareṇa tena": {
@@ -39522,7 +39701,8 @@
    "Brahmā"
   ],
   "refs": [
-   "Narayaneeyam 33.7"
+   "Narayaneeyam 33.7",
+   "Narayaneeyam 37.1"
   ]
  },
  "kāla-cakram": {
@@ -39578,7 +39758,8 @@
    "said"
   ],
   "refs": [
-   "Narayaneeyam 33.8"
+   "Narayaneeyam 33.8",
+   "Narayaneeyam 37.9"
   ]
  },
  "ṛṣe": {
@@ -39666,7 +39847,8 @@
    "gave"
   ],
   "refs": [
-   "Narayaneeyam 33.9"
+   "Narayaneeyam 33.9",
+   "Narayaneeyam 36.3"
   ]
  },
  "akhila-āśiṣaḥ": {
@@ -39928,14 +40110,6 @@
  "lakṣmaṇena anuyātaḥ": {
   "en": [
    "followed by Lakṣmaṇa"
-  ],
-  "refs": [
-   "Narayaneeyam 34.2"
-  ]
- },
- "yātaḥ abhūḥ": {
-  "en": [
-   "You went"
   ],
   "refs": [
    "Narayaneeyam 34.2"
@@ -40205,14 +40379,6 @@
    "Narayaneeyam 34.4"
   ]
  },
- "yātaḥ asi": {
-  "en": [
-   "You went"
-  ],
-  "refs": [
-   "Narayaneeyam 34.4"
-  ]
- },
  "ayodhyām": {
   "en": [
    "to Ayodhyā"
@@ -40231,10 +40397,12 @@
  },
  "kāntayā": {
   "en": [
-   "with Your beloved"
+   "with Your beloved",
+   "with a woman"
   ],
   "refs": [
-   "Narayaneeyam 34.4"
+   "Narayaneeyam 34.4",
+   "Narayaneeyam 36.1"
   ]
  },
  "kānta-mūrte": {
@@ -40247,18 +40415,22 @@
  },
  "śatrughnena": {
   "en": [
-   "with Śatrughna"
+   "with Śatrughna",
+   "through Śatrughna"
   ],
   "refs": [
-   "Narayaneeyam 34.4"
+   "Narayaneeyam 34.4",
+   "Narayaneeyam 35.8"
   ]
  },
  "ekadā": {
   "en": [
-   "once"
+   "once",
+   "at times"
   ],
   "refs": [
-   "Narayaneeyam 34.4"
+   "Narayaneeyam 34.4",
+   "Narayaneeyam 37.8"
   ]
  },
  "gatavati bharate": {
@@ -40362,7 +40534,8 @@
    "on the way"
   ],
   "refs": [
-   "Narayaneeyam 34.5"
+   "Narayaneeyam 34.5",
+   "Narayaneeyam 35.2"
   ]
  },
  "guha-nilaya-gataḥ": {
@@ -40431,12 +40604,14 @@
  },
  "natvā": {
   "en": [
-   "bowing to"
+   "bowing to",
+   "bowing"
   ],
   "refs": [
    "Narayaneeyam 34.5",
    "Narayaneeyam 34.6",
-   "Narayaneeyam 34.7"
+   "Narayaneeyam 34.7",
+   "Narayaneeyam 37.3"
   ]
  },
  "tat-vākya-hetoḥ": {
@@ -40545,10 +40720,12 @@
  },
  "medinīm": {
   "en": [
-   "the earth, the kingdom"
+   "the earth, the kingdom",
+   "the earth"
   ],
   "refs": [
-   "Narayaneeyam 34.6"
+   "Narayaneeyam 34.6",
+   "Narayaneeyam 36.9"
   ]
  },
  "atrim": {
@@ -40956,7 +41133,8 @@
    "the slender one"
   ],
   "refs": [
-   "Narayaneeyam 34.10"
+   "Narayaneeyam 34.10",
+   "Narayaneeyam 37.7"
   ]
  },
  "vicinvan": {
@@ -41085,6 +41263,4733 @@
   ],
   "refs": [
    "Narayaneeyam 34.10"
+  ]
+ },
+ "sugrīva-maitrīm": {
+  "en": [
+   "to friendship with Sugrīva"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "dundubheḥ": {
+  "en": [
+   "of Dundubhi"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "kṣiptvā": {
+  "en": [
+   "flinging"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "aṅguṣṭhena": {
+  "en": [
+   "with Your toe"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "luluvitha": {
+  "en": [
+   "You cut down"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "patriṇā": {
+  "en": [
+   "with one arrow"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "sapta sālān": {
+  "en": [
+   "seven sāla trees"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "sugrīva-ghāta-udyatam": {
+  "en": [
+   "bent on killing Sugrīva"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "atula-balam": {
+  "en": [
+   "of matchless strength"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "bālinam": {
+  "en": [
+   "Vālin"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "vyāja-vṛttyā": {
+  "en": [
+   "by stratagem"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "varṣā-velām": {
+  "en": [
+   "the rainy season"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "anaiṣīḥ": {
+  "en": [
+   "You spent"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "viraha-taralitaḥ": {
+  "en": [
+   "restless with separation"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "mataṅga-āśrama-ante": {
+  "en": [
+   "near Mataṅga's hermitage"
+  ],
+  "refs": [
+   "Narayaneeyam 35.1"
+  ]
+ },
+ "sugrīveṇa": {
+  "en": [
+   "by Sugrīva"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "anuja-uktyā": {
+  "en": [
+   "at Your brother's word"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "sabhayam": {
+  "en": [
+   "fearfully"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "abhiyatā": {
+  "en": [
+   "who came"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "vyūhitām": {
+  "en": [
+   "marshalled"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "vāhinīm tām": {
+  "en": [
+   "that army"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "ṛkṣāṇām": {
+  "en": [
+   "of bears and monkeys"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "dayitā-mārgaṇāya": {
+  "en": [
+   "to search for Your beloved"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "avanamrām": {
+  "en": [
+   "bowing"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "sandeśam": {
+  "en": [
+   "a message"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "aṅgulīyam": {
+  "en": [
+   "Your ring",
+   "the ring"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2",
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "pavana-suta-kare": {
+  "en": [
+   "in Hanumān's hand"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "prādiśaḥ": {
+  "en": [
+   "gave"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "moda-śālī": {
+  "en": [
+   "joyfully"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "mamārge": {
+  "en": [
+   "was searched for"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "kapibhiḥ": {
+  "en": [
+   "by the monkeys"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "tvat-priyā": {
+  "en": [
+   "Your beloved"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "saprayāsaiḥ": {
+  "en": [
+   "with great effort"
+  ],
+  "refs": [
+   "Narayaneeyam 35.2"
+  ]
+ },
+ "tvat-vārtā-ākarṇana-udyat-garut-uru-java-sampāti-sampāti-vākya-prottīrṇa-arṇodhiḥ": {
+  "en": [
+   "having crossed the ocean on the word of Sampāti, whose wings and great speed grew back on hearing of You"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "antaḥ-nagari": {
+  "en": [
+   "in the city"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "janakajām": {
+  "en": [
+   "Sītā"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "prakṣudya": {
+  "en": [
+   "wrecking"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "udyānam": {
+  "en": [
+   "the garden"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "akṣa-kṣapaṇa-caṇa-raṇaḥ": {
+  "en": [
+   "skilled in the fight that killed Akṣa"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "soḍha-bandhaḥ": {
+  "en": [
+   "submitting to capture"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "daśāsyam": {
+  "en": [
+   "Rāvaṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "pluṣṭvā": {
+  "en": [
+   "burning"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "laṅkām": {
+  "en": [
+   "Laṅkā"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "saḥ hanumān": {
+  "en": [
+   "Hanumān"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "mauli-ratnam": {
+  "en": [
+   "her crest-jewel"
+  ],
+  "refs": [
+   "Narayaneeyam 35.3"
+  ]
+ },
+ "sugrīva-aṅgada-ādi-prabala-kapi-camū-cakra-vikrānta-bhūmī-cakraḥ": {
+  "en": [
+   "with the earth trodden by the mighty monkey army of Sugrīva, Aṅgada and the rest"
+  ],
+  "refs": [
+   "Narayaneeyam 35.4"
+  ]
+ },
+ "abhikramya": {
+  "en": [
+   "marching"
+  ],
+  "refs": [
+   "Narayaneeyam 35.4"
+  ]
+ },
+ "pāre-jaladhi": {
+  "en": [
+   "to the shore of the ocean"
+  ],
+  "refs": [
+   "Narayaneeyam 35.4"
+  ]
+ },
+ "niśicara-indra-anuja-āśrīyamāṇaḥ": {
+  "en": [
+   "sought as refuge by Rāvaṇa's brother Vibhīṣaṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 35.4"
+  ]
+ },
+ "tat-proktām": {
+  "en": [
+   "told by him"
+  ],
+  "refs": [
+   "Narayaneeyam 35.4"
+  ]
+ },
+ "śatru-vārtām": {
+  "en": [
+   "news of the enemy"
+  ],
+  "refs": [
+   "Narayaneeyam 35.4"
+  ]
+ },
+ "niśamayan": {
+  "en": [
+   "hearing"
+  ],
+  "refs": [
+   "Narayaneeyam 35.4"
+  ]
+ },
+ "prārthanā-apārthya-roṣa-prāsta-āgneya-astra-tejas-trasat-udadhi-girā": {
+  "en": [
+   "by the word of the ocean, frightened by the fire weapon You aimed in anger when Your prayer to him went unheeded"
+  ],
+  "refs": [
+   "Narayaneeyam 35.4"
+  ]
+ },
+ "labdhavān": {
+  "en": [
+   "obtained"
+  ],
+  "refs": [
+   "Narayaneeyam 35.4"
+  ]
+ },
+ "madhya-mārgam": {
+  "en": [
+   "a way across"
+  ],
+  "refs": [
+   "Narayaneeyam 35.4"
+  ]
+ },
+ "kīśaiḥ": {
+  "en": [
+   "by the monkeys"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "āśā-antara-upāhṛta-giri-nikaraiḥ": {
+  "en": [
+   "with heaps of mountains brought from all quarters"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "setum": {
+  "en": [
+   "a bridge"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "ādhāpya": {
+  "en": [
+   "having built"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "yātaḥ": {
+  "en": [
+   "crossing",
+   "went"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5",
+   "Narayaneeyam 37.8",
+   "Narayaneeyam 34.2",
+   "Narayaneeyam 34.4"
+  ]
+ },
+ "yātūni": {
+  "en": [
+   "the demons"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "āmardya": {
+  "en": [
+   "crushing"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "daṃṣṭrā-nakha-śikhari-śilā-sāla-śastraiḥ": {
+  "en": [
+   "armed with teeth, claws, peaks, rocks and trees"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "sva-sainyaiḥ": {
+  "en": [
+   "with Your army"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "vyākurvan": {
+  "en": [
+   "displaying"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "sa-anujaḥ": {
+  "en": [
+   "with Your brother"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "samara-bhuvi": {
+  "en": [
+   "on the battlefield"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "param vikramam": {
+  "en": [
+   "supreme valour"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "śakra-jetrā": {
+  "en": [
+   "by Indrajit, Indra's conqueror"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "vegāt": {
+  "en": [
+   "swiftly"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "nāga-astra-baddhaḥ": {
+  "en": [
+   "bound by the serpent weapon"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "pataga-pati-garut-mārutaiḥ": {
+  "en": [
+   "by the wind of Garuḍa's wings"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "mocitaḥ abhūḥ": {
+  "en": [
+   "You were freed"
+  ],
+  "refs": [
+   "Narayaneeyam 35.5"
+  ]
+ },
+ "saumitriḥ": {
+  "en": [
+   "Lakṣmaṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "śakti-prahṛti-galat-asuḥ": {
+  "en": [
+   "his life ebbing from the blow of a spear"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "vātaja-ānīta-śaila-ghrāṇāt": {
+  "en": [
+   "by smelling the mountain brought by Hanumān"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "vyakṛṇuta": {
+  "en": [
+   "cut down"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "kusṛti-ślāghinam": {
+  "en": [
+   "who boasted of tricks"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "meghanādam": {
+  "en": [
+   "Meghanāda"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "māyā-kṣobheṣu": {
+  "en": [
+   "in the confusions of magic"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "vaibhīṣaṇa-vacana-hṛta-stambhanaḥ": {
+  "en": [
+   "his bewilderment removed by Vibhīṣaṇa's words"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "kumbhakarṇam": {
+  "en": [
+   "Kumbhakarṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "samprāptam": {
+  "en": [
+   "who came"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "kampita-urvī-talam": {
+  "en": [
+   "making the earth shake"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "akhila-camū-bhakṣiṇam": {
+  "en": [
+   "devouring the whole army"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "vyakṣiṇoḥ": {
+  "en": [
+   "destroyed"
+  ],
+  "refs": [
+   "Narayaneeyam 35.6"
+  ]
+ },
+ "jambha-ari-sampreṣita-ratha-kavacau": {
+  "en": [
+   "the chariot and armour sent by Indra"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "rāvaṇena": {
+  "en": [
+   "with Rāvaṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "abhiyuddhyan": {
+  "en": [
+   "fighting"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "brahma-astreṇa": {
+  "en": [
+   "with the Brahmā weapon"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "bhindan": {
+  "en": [
+   "cutting"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "gala-tatim": {
+  "en": [
+   "row of necks"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "abalām": {
+  "en": [
+   "Sītā"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "agni-śuddhām": {
+  "en": [
+   "purified by fire"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "pragṛhṇan": {
+  "en": [
+   "receiving"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "deva-śreṇī-vara-ujjīvita-samara-mṛtaiḥ": {
+  "en": [
+   "brought back to life by the gods' boon after dying in battle"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "akṣataiḥ": {
+  "en": [
+   "unharmed"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "ṛkṣa-saṅghaiḥ": {
+  "en": [
+   "with the hosts of bears and monkeys"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "laṅkā-bhartrā": {
+  "en": [
+   "with the new king of Laṅkā, Vibhīṣaṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "sākam": {
+  "en": [
+   "together"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7",
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "nija-nagaram": {
+  "en": [
+   "to Your city"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "agāḥ": {
+  "en": [
+   "You went"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "sa-priyaḥ": {
+  "en": [
+   "with Your beloved"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "puṣpakeṇa": {
+  "en": [
+   "in the Puṣpaka chariot"
+  ],
+  "refs": [
+   "Narayaneeyam 35.7"
+  ]
+ },
+ "prītaḥ": {
+  "en": [
+   "gladdened",
+   "pleased"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8",
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "divya-abhiṣekaiḥ": {
+  "en": [
+   "by the divine coronation"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "ayuta-samadhikān vatsarān": {
+  "en": [
+   "for more than ten thousand years"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "paryaraṃsīḥ": {
+  "en": [
+   "You rejoiced"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "maithilyām": {
+  "en": [
+   "with Sītā"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "pāpa-vācā": {
+  "en": [
+   "because of wicked talk"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "śiva śiva": {
+  "en": [
+   "alas, alas"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "garbhiṇīm": {
+  "en": [
+   "pregnant"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "abhyahāsīḥ": {
+  "en": [
+   "You abandoned"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "ardayitvā": {
+  "en": [
+   "destroying"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "lavaṇa-niśicaram": {
+  "en": [
+   "the demon Lavaṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "prārdayaḥ": {
+  "en": [
+   "You struck down"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "śūdra-pāśam": {
+  "en": [
+   "the wayward śūdra ascetic"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "vālmīki-gehe": {
+  "en": [
+   "in Vālmīki's hermitage"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "kṛta-vasatiḥ": {
+  "en": [
+   "living"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "upāsūta": {
+  "en": [
+   "bore"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "sītā": {
+  "en": [
+   "Sītā"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "sutau": {
+  "en": [
+   "two sons"
+  ],
+  "refs": [
+   "Narayaneeyam 35.8"
+  ]
+ },
+ "vālmīkeḥ": {
+  "en": [
+   "of Vālmīki"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "tvat-suta-udgāpita-madhura-kṛteḥ": {
+  "en": [
+   "whose sweet poem was sung by Your sons"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "ājñayā": {
+  "en": [
+   "at the bidding",
+   "at the command"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9",
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "yajña-vāṭe": {
+  "en": [
+   "in the sacrificial hall"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "sītām": {
+  "en": [
+   "Sītā"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "tvayi āptu-kāme": {
+  "en": [
+   "when You wished to take back"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "kṣitim": {
+  "en": [
+   "into the earth"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "aviśat": {
+  "en": [
+   "entered"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "kāla-arthitaḥ abhūḥ": {
+  "en": [
+   "were summoned by Time"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "hetoḥ": {
+  "en": [
+   "for a cause"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "saumitri-ghātī": {
+  "en": [
+   "who sent away Lakṣmaṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "sarayū-magna-niśśeṣa-bhṛtyaiḥ sākam": {
+  "en": [
+   "with all Your people who entered the Sarayū"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "nākam": {
+  "en": [
+   "to heaven"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "prayātaḥ": {
+  "en": [
+   "going"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "nija-padam": {
+  "en": [
+   "Your own abode"
+  ],
+  "refs": [
+   "Narayaneeyam 35.9"
+  ]
+ },
+ "martya-avatāraḥ": {
+  "en": [
+   "human incarnation"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "martya-śikṣā-artham": {
+  "en": [
+   "to teach mortals"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "viśleṣa-ārtiḥ": {
+  "en": [
+   "the pain of separation"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "nirāgas-tyajanam": {
+  "en": [
+   "abandoning the innocent"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "kāma-dharma-atisaktyā": {
+  "en": [
+   "from too much attachment to desire and duty"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "sva-ātma-anubhūteḥ": {
+  "en": [
+   "of One who is the bliss of the Self"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "vikriyā": {
+  "en": [
+   "disturbance"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "sattva-eka-mūrte": {
+  "en": [
+   "O embodiment of pure goodness"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "pavana-pura-pate": {
+  "en": [
+   "O Lord of Guruvāyūr"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "vyādhunu": {
+  "en": [
+   "shake off"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "vyādhi-tāpān": {
+  "en": [
+   "the torments of illness"
+  ],
+  "refs": [
+   "Narayaneeyam 35.10"
+  ]
+ },
+ "atreḥ": {
+  "en": [
+   "of Atri"
+  ],
+  "refs": [
+   "Narayaneeyam 36.1"
+  ]
+ },
+ "putratayā": {
+  "en": [
+   "as son"
+  ],
+  "refs": [
+   "Narayaneeyam 36.1"
+  ]
+ },
+ "anasūyāyām": {
+  "en": [
+   "in Anasūyā"
+  ],
+  "refs": [
+   "Narayaneeyam 36.1"
+  ]
+ },
+ "datta-abhidhaḥ": {
+  "en": [
+   "named Datta"
+  ],
+  "refs": [
+   "Narayaneeyam 36.1"
+  ]
+ },
+ "śiṣya-nibandha-tandrita-manāḥ": {
+  "en": [
+   "weary of the press of disciples"
+  ],
+  "refs": [
+   "Narayaneeyam 36.1"
+  ]
+ },
+ "bhaktatamena": {
+  "en": [
+   "by the most devoted"
+  ],
+  "refs": [
+   "Narayaneeyam 36.1"
+  ]
+ },
+ "hehaya-mahīpālena": {
+  "en": [
+   "Haihaya king"
+  ],
+  "refs": [
+   "Narayaneeyam 36.1"
+  ]
+ },
+ "aṣṭa-aiśvarya-mukhān": {
+  "en": [
+   "the eight powers and others"
+  ],
+  "refs": [
+   "Narayaneeyam 36.1"
+  ]
+ },
+ "pradāya": {
+  "en": [
+   "granting"
+  ],
+  "refs": [
+   "Narayaneeyam 36.1"
+  ]
+ },
+ "vadham": {
+  "en": [
+   "death"
+  ],
+  "refs": [
+   "Narayaneeyam 36.1"
+  ]
+ },
+ "arjunasya": {
+  "en": [
+   "of Arjuna"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "tat-śakti-mātra-ānatam": {
+  "en": [
+   "bowing only to his power"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "brahma-dveṣi": {
+  "en": [
+   "hostile to brāhmaṇas"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "nṛpa-kulam": {
+  "en": [
+   "race of kings"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "bhūmeḥ bharam": {
+  "en": [
+   "the burden of the earth"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "sañjātaḥ": {
+  "en": [
+   "born"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "jamadagnitaḥ": {
+  "en": [
+   "of Jamadagni"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "bhṛgu-kule": {
+  "en": [
+   "in Bhṛgu's line"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "reṇukāyām": {
+  "en": [
+   "in Reṇukā"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "tat-ātmajeṣu": {
+  "en": [
+   "among their sons"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "avarajaḥ": {
+  "en": [
+   "the youngest"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "pitroḥ": {
+  "en": [
+   "to Your parents"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "sammadam": {
+  "en": [
+   "joy"
+  ],
+  "refs": [
+   "Narayaneeyam 36.2"
+  ]
+ },
+ "labdha-āmnāya-gaṇaḥ": {
+  "en": [
+   "having learnt the Vedas"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "caturdaśa-vayāḥ": {
+  "en": [
+   "at fourteen"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "gandharva-rāje": {
+  "en": [
+   "to a gandharva king"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "āsaktām": {
+  "en": [
+   "attracted"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "mātaram prati": {
+  "en": [
+   "concerning Your mother"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "krodha-ākulasya": {
+  "en": [
+   "enraged"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "tāta-ājñā-atiga-sodaraiḥ samam": {
+  "en": [
+   "along with Your brothers, who disobeyed their father"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "chitvā": {
+  "en": [
+   "beheading"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "śāntāt pituḥ": {
+  "en": [
+   "from Your father when calmed"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "jīvana-yogam": {
+  "en": [
+   "restoration to life"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "āpitha": {
+  "en": [
+   "obtained"
+  ],
+  "refs": [
+   "Narayaneeyam 36.3"
+  ]
+ },
+ "pitrā": {
+  "en": [
+   "by Your father"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "mātṛ-mude": {
+  "en": [
+   "to please Your mother"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "stava-āhṛta-viyat-dhenoḥ": {
+  "en": [
+   "where the celestial cow had been brought by hymns"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "nijāt āśramāt": {
+  "en": [
+   "from Your hermitage"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "prasthāya": {
+  "en": [
+   "setting out"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "bhṛgoḥ girā": {
+  "en": [
+   "at Bhṛgu's word"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "hima-girau": {
+  "en": [
+   "in the Himālaya"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "ārādhya": {
+  "en": [
+   "worshipping"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "gaurī-patim": {
+  "en": [
+   "Śiva"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "tat-paraśum": {
+  "en": [
+   "his axe"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "tat-ukta-danuja-chedī": {
+  "en": [
+   "killing the demons he named"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "mahā-astra-ādikam": {
+  "en": [
+   "great weapons and more"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "akṛtavraṇa-munim": {
+  "en": [
+   "the sage Akṛtavraṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "sva-āśramam": {
+  "en": [
+   "to Your hermitage"
+  ],
+  "refs": [
+   "Narayaneeyam 36.4"
+  ]
+ },
+ "ākheṭa-upagataḥ": {
+  "en": [
+   "who came hunting"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "sura-gavī-samprāpta-sampat-gaṇaiḥ": {
+  "en": [
+   "with riches obtained from the celestial cow"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "tvat-pitrā": {
+  "en": [
+   "by Your father"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "paripūjitaḥ": {
+  "en": [
+   "honoured"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "pura-gataḥ": {
+  "en": [
+   "back in his city"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "durmantri-vācā": {
+  "en": [
+   "at an evil minister's word"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "kretum": {
+  "en": [
+   "to take"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "sacivam": {
+  "en": [
+   "a minister"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "kudhiyā": {
+  "en": [
+   "foolishly"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "rundhat-muni-prāṇa-kṣepa-saroṣa-go-hata-camū-cakreṇa": {
+  "en": [
+   "when the sage who resisted was killed, and the angry cow struck down the army"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "hṛtaḥ": {
+  "en": [
+   "was carried off"
+  ],
+  "refs": [
+   "Narayaneeyam 36.5"
+  ]
+ },
+ "śukra-ujjīvita-tāta-vākya-calita-krodhaḥ": {
+  "en": [
+   "Your anger stirred by the words of Your father, revived by Śukra"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "sakhyā samam": {
+  "en": [
+   "with Your friend"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "bibhrat": {
+  "en": [
+   "carrying"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "dhyāta-mahodara-upanihitam": {
+  "en": [
+   "brought by Mahodara whom You called to mind"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "cāpam": {
+  "en": [
+   "bow"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "kuṭhāram": {
+  "en": [
+   "axe"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "śarān": {
+  "en": [
+   "arrows"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "ārūḍhaḥ": {
+  "en": [
+   "mounting"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "saha-vāha-yantṛka-ratham": {
+  "en": [
+   "a chariot with horses and driver"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "māhiṣmatīm": {
+  "en": [
+   "Māhiṣmatī"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "vāgbhiḥ": {
+  "en": [
+   "when asked by words"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "vatsam": {
+  "en": [
+   "the calf"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "adāśuṣi": {
+  "en": [
+   "did not give"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "kṣitipatau": {
+  "en": [
+   "the king"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "samprāstuthāḥ": {
+  "en": [
+   "You began"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "saṅgaram": {
+  "en": [
+   "battle"
+  ],
+  "refs": [
+   "Narayaneeyam 36.6"
+  ]
+ },
+ "putrāṇām ayutena": {
+  "en": [
+   "with ten thousand sons"
+  ],
+  "refs": [
+   "Narayaneeyam 36.7"
+  ]
+ },
+ "saptadaśabhiḥ akṣauhiṇībhiḥ": {
+  "en": [
+   "with seventeen armies"
+  ],
+  "refs": [
+   "Narayaneeyam 36.7"
+  ]
+ },
+ "mahā-senānībhiḥ": {
+  "en": [
+   "great generals"
+  ],
+  "refs": [
+   "Narayaneeyam 36.7"
+  ]
+ },
+ "aneka-mitra-nivahaiḥ": {
+  "en": [
+   "many allies"
+  ],
+  "refs": [
+   "Narayaneeyam 36.7"
+  ]
+ },
+ "vyājṛmbhita-āyodhanaḥ": {
+  "en": [
+   "who waged a mighty battle"
+  ],
+  "refs": [
+   "Narayaneeyam 36.7"
+  ]
+ },
+ "tvat-kakuṭhāra-bāṇa-vidalat-niśśeṣa-sainya-utkaraḥ": {
+  "en": [
+   "his whole army torn apart by Your axe and arrows"
+  ],
+  "refs": [
+   "Narayaneeyam 36.7"
+  ]
+ },
+ "bhīti-pradruta-naṣṭa-śiṣṭa-tanayaḥ": {
+  "en": [
+   "his sons fled in fear, killed, or left few"
+  ],
+  "refs": [
+   "Narayaneeyam 36.7"
+  ]
+ },
+ "āpatat": {
+  "en": [
+   "attacked"
+  ],
+  "refs": [
+   "Narayaneeyam 36.7"
+  ]
+ },
+ "hehayaḥ": {
+  "en": [
+   "the Haihaya"
+  ],
+  "refs": [
+   "Narayaneeyam 36.7"
+  ]
+ },
+ "līlā-vārita-narmadā-jala-valat-laṅkeśa-garva-apaha-śrīmat-bāhu-sahasra-mukta-bahu-śastra-astram": {
+  "en": [
+   "the many weapons loosed by his thousand glorious arms, which had playfully dammed the Narmadā and crushed the pride of Rāvaṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 36.8"
+  ]
+ },
+ "nirundhan": {
+  "en": [
+   "warding off"
+  ],
+  "refs": [
+   "Narayaneeyam 36.8"
+  ]
+ },
+ "vaiṣṇave": {
+  "en": [
+   "of Viṣṇu"
+  ],
+  "refs": [
+   "Narayaneeyam 36.8"
+  ]
+ },
+ "viphale": {
+  "en": [
+   "failing"
+  ],
+  "refs": [
+   "Narayaneeyam 36.8"
+  ]
+ },
+ "dhyāyantam": {
+  "en": [
+   "meditating"
+  ],
+  "refs": [
+   "Narayaneeyam 36.8"
+  ]
+ },
+ "chita-sarva-doṣam": {
+  "en": [
+   "all his faults cut away"
+  ],
+  "refs": [
+   "Narayaneeyam 36.8"
+  ]
+ },
+ "avadhīḥ": {
+  "en": [
+   "You killed"
+  ],
+  "refs": [
+   "Narayaneeyam 36.8"
+  ]
+ },
+ "amarṣita-hehaya-ātmaja-gaṇaiḥ": {
+  "en": [
+   "by the resentful sons of the Haihaya"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "reṇukām": {
+  "en": [
+   "Reṇukā"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "āghnānām": {
+  "en": [
+   "beating"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "hṛdayam": {
+  "en": [
+   "her breast"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9",
+   "VS · Pūrva Pīṭhikā 21"
+  ]
+ },
+ "ghorām": {
+  "en": [
+   "terrible"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "dhyāna-ānīta-ratha-āyudhaḥ": {
+  "en": [
+   "with chariot and weapons summoned by thought"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "vipra-druhaḥ": {
+  "en": [
+   "hostile to brāhmaṇas"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "kṣatriyān": {
+  "en": [
+   "the kṣatriyas"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "dik-cakreṣu": {
+  "en": [
+   "in every quarter"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "kuṭhārayan": {
+  "en": [
+   "striking with the axe"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "viśikhayan": {
+  "en": [
+   "shooting with arrows"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "niḥkṣatriyām": {
+  "en": [
+   "free of kṣatriyas"
+  ],
+  "refs": [
+   "Narayaneeyam 36.9"
+  ]
+ },
+ "tāta-ujjīvana-kṛt": {
+  "en": [
+   "bringing Your father back to life"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "nṛpālaka-kulam": {
+  "en": [
+   "the race of kings"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "triḥ-sapta-kṛtvaḥ": {
+  "en": [
+   "twenty-one times"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "jayan": {
+  "en": [
+   "conquering"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "santarpya": {
+  "en": [
+   "offering libations to"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "samanta-pañcaka-mahā-rakta-hṛda-oghe": {
+  "en": [
+   "in the great lakes of blood at Samantapañcaka"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "kāśyapa-ādiṣu": {
+  "en": [
+   "to Kaśyapa and others"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "diśan": {
+  "en": [
+   "giving"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "sālvena": {
+  "en": [
+   "with Śālva"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "yudhyan": {
+  "en": [
+   "fighting"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "nihaniṣyati": {
+  "en": [
+   "will kill"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "śamitaḥ": {
+  "en": [
+   "were stopped"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "kumāraiḥ": {
+  "en": [
+   "by the Kumāras"
+  ],
+  "refs": [
+   "Narayaneeyam 36.10"
+  ]
+ },
+ "nyasya": {
+  "en": [
+   "laying down"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "astrāṇi": {
+  "en": [
+   "Your weapons"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "mahendra-bhūbhṛti": {
+  "en": [
+   "on Mount Mahendra"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "tanvan": {
+  "en": [
+   "practising"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "majjitām": {
+  "en": [
+   "submerged"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "gokarṇa-avadhi": {
+  "en": [
+   "as far as Gokarṇa"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "sāgareṇa": {
+  "en": [
+   "by the sea"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "arthitaḥ": {
+  "en": [
+   "entreated"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "tāpasaiḥ": {
+  "en": [
+   "by ascetics"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "dhyāta-iṣvāsa-dhṛta-anala-astra-cakitam": {
+  "en": [
+   "frightened by the fire weapon on the bow You summoned by thought"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "sindhum": {
+  "en": [
+   "the sea"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "sruva-kṣepaṇāt": {
+  "en": [
+   "by throwing a ladle"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "utsārya": {
+  "en": [
+   "driving back"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "uddhṛta-keralaḥ": {
+  "en": [
+   "who raised up Kerala"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "bhṛgu-pate": {
+  "en": [
+   "O Lord of the Bhṛgus"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "vāta-īśa": {
+  "en": [
+   "O Lord of Guruvāyūr"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "saṃrakṣa": {
+  "en": [
+   "protect"
+  ],
+  "refs": [
+   "Narayaneeyam 36.11"
+  ]
+ },
+ "sāndra-ānanda-tano": {
+  "en": [
+   "O You whose form is dense bliss"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "daiva-āsure saṅgare": {
+  "en": [
+   "in the war of gods and demons"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "tvat-kṛttāḥ": {
+  "en": [
+   "killed by You"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "karma-śeṣa-vaśataḥ": {
+  "en": [
+   "because of remaining karma"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "na yātāḥ": {
+  "en": [
+   "did not attain"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "bhū-tala-janmanām": {
+  "en": [
+   "born on earth"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "diti-bhuvām": {
+  "en": [
+   "demons"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "bhāreṇa": {
+  "en": [
+   "by the burden"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "dūra-arditā": {
+  "en": [
+   "sorely distressed"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "prāpa": {
+  "en": [
+   "went to"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "āśrita-padam": {
+  "en": [
+   "whose feet had been sought"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "purā eva āgataiḥ": {
+  "en": [
+   "who had come before"
+  ],
+  "refs": [
+   "Narayaneeyam 37.1"
+  ]
+ },
+ "durjana-bhūri-bhāra-mathitām": {
+  "en": [
+   "crushed by the great burden of the wicked"
+  ],
+  "refs": [
+   "Narayaneeyam 37.2"
+  ]
+ },
+ "pāthonidhau": {
+  "en": [
+   "into the ocean"
+  ],
+  "refs": [
+   "Narayaneeyam 37.2"
+  ]
+ },
+ "pātukām": {
+  "en": [
+   "about to fall"
+  ],
+  "refs": [
+   "Narayaneeyam 37.2"
+  ]
+ },
+ "vivaśatām": {
+  "en": [
+   "helplessness"
+  ],
+  "refs": [
+   "Narayaneeyam 37.2"
+  ]
+ },
+ "sampṛccha": {
+  "en": [
+   "ask"
+  ],
+  "refs": [
+   "Narayaneeyam 37.2"
+  ]
+ },
+ "iti ādi": {
+  "en": [
+   "with such words"
+  ],
+  "refs": [
+   "Narayaneeyam 37.2",
+   "Narayaneeyam 38.6"
+  ]
+ },
+ "pracura-pralāpa-vivaśām": {
+  "en": [
+   "helpless with much lamenting"
+  ],
+  "refs": [
+   "Narayaneeyam 37.2"
+  ]
+ },
+ "ālokya": {
+  "en": [
+   "seeing"
+  ],
+  "refs": [
+   "Narayaneeyam 37.2"
+  ]
+ },
+ "vadanāni": {
+  "en": [
+   "faces"
+  ],
+  "refs": [
+   "Narayaneeyam 37.2"
+  ]
+ },
+ "dadhyau": {
+  "en": [
+   "meditated on"
+  ],
+  "refs": [
+   "Narayaneeyam 37.2"
+  ]
+ },
+ "ambuja-bhūḥ": {
+  "en": [
+   "the lotus-born"
+  ],
+  "refs": [
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "dharitryāḥ": {
+  "en": [
+   "of the Earth"
+  ],
+  "refs": [
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "bhavatām": {
+  "en": [
+   "your"
+  ],
+  "refs": [
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "rakṣaṇa-vidhau": {
+  "en": [
+   "in protecting"
+  ],
+  "refs": [
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "lakṣmī-patiḥ": {
+  "en": [
+   "the Lord of Lakṣmī"
+  ],
+  "refs": [
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "śarva-puraḥ-sarāḥ": {
+  "en": [
+   "led by Śiva"
+  ],
+  "refs": [
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "payaḥ-vāridhim": {
+  "en": [
+   "to the ocean of milk"
+  ],
+  "refs": [
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "stumahe": {
+  "en": [
+   "let us praise"
+  ],
+  "refs": [
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "yayuḥ": {
+  "en": [
+   "they went"
+  ],
+  "refs": [
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "āketanam": {
+  "en": [
+   "abode"
+  ],
+  "refs": [
+   "Narayaneeyam 37.3"
+  ]
+ },
+ "mugdha-anila-śāli-dugdha-jaladheḥ": {
+  "en": [
+   "of the ocean of milk with its gentle breezes"
+  ],
+  "refs": [
+   "Narayaneeyam 37.4"
+  ]
+ },
+ "tīram": {
+  "en": [
+   "the shore"
+  ],
+  "refs": [
+   "Narayaneeyam 37.4"
+  ]
+ },
+ "tvat-pada-cintana-eka-manasaḥ": {
+  "en": [
+   "their minds fixed on Your feet"
+  ],
+  "refs": [
+   "Narayaneeyam 37.4"
+  ]
+ },
+ "tvat-vācam": {
+  "en": [
+   "Your word"
+  ],
+  "refs": [
+   "Narayaneeyam 37.4"
+  ]
+ },
+ "sakalān": {
+  "en": [
+   "all"
+  ],
+  "refs": [
+   "Narayaneeyam 37.4"
+  ]
+ },
+ "ūcivān": {
+  "en": [
+   "said",
+   "told"
+  ],
+  "refs": [
+   "Narayaneeyam 37.4",
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "ākhyātaḥ": {
+  "en": [
+   "I have been told"
+  ],
+  "refs": [
+   "Narayaneeyam 37.4"
+  ]
+ },
+ "paramātmanā": {
+  "en": [
+   "by the Supreme Self"
+  ],
+  "refs": [
+   "Narayaneeyam 37.4"
+  ]
+ },
+ "ākarṇyatām": {
+  "en": [
+   "listen"
+  ],
+  "refs": [
+   "Narayaneeyam 37.4"
+  ]
+ },
+ "dīna-daśām": {
+  "en": [
+   "the wretched state"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "diviṣadām": {
+  "en": [
+   "of the gods"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "bhūmeḥ": {
+  "en": [
+   "of the Earth"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "bhīmaiḥ nṛpaiḥ": {
+  "en": [
+   "because of fearsome kings"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "tat-kṣepāya": {
+  "en": [
+   "to remove them"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "yādava-kule": {
+  "en": [
+   "in the Yādava race"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "samagra-ātmanā": {
+  "en": [
+   "in My full self"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "vṛṣṇi-kule": {
+  "en": [
+   "in the Vṛṣṇi race"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "kalayā": {
+  "en": [
+   "in part"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "deva-aṅganāḥ": {
+  "en": [
+   "the goddesses"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "avanau": {
+  "en": [
+   "on earth"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "mat-sevā-artham": {
+  "en": [
+   "to serve Me"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "tvadīya-vacanam": {
+  "en": [
+   "Your word"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5"
+  ]
+ },
+ "pāthojabhūḥ": {
+  "en": [
+   "the lotus-born"
+  ],
+  "refs": [
+   "Narayaneeyam 37.5",
+   "Narayaneeyam 37.4"
+  ]
+ },
+ "karṇa-rasāyanam": {
+  "en": [
+   "nectar to the ears"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "nirvāpita-svānteṣu": {
+  "en": [
+   "their hearts soothed"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "gateṣu": {
+  "en": [
+   "having gone"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "tāvaka-kṛpā-pīyūṣa-tṛpta-ātmasu": {
+  "en": [
+   "filled with the nectar of Your grace"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "vikhyāte": {
+  "en": [
+   "renowned"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "madhurā-pure": {
+  "en": [
+   "in the city of Mathurā"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "bhavat-sānnidhya-puṇya-uttare": {
+  "en": [
+   "made holier by Your presence"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "dhanyām": {
+  "en": [
+   "blessed"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "devaka-nandanām": {
+  "en": [
+   "Devaka's daughter, Devakī"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "udavahat": {
+  "en": [
+   "married"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "saḥ śūra-ātmajaḥ": {
+  "en": [
+   "Vasudeva, son of Śūra"
+  ],
+  "refs": [
+   "Narayaneeyam 37.6"
+  ]
+ },
+ "udvāha-avasitau": {
+  "en": [
+   "at the end of the wedding"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "tadīya-sahajaḥ": {
+  "en": [
+   "her brother"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "kaṃsaḥ": {
+  "en": [
+   "Kaṃsa"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "sammānayan": {
+  "en": [
+   "honouring"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "etau": {
+  "en": [
+   "the couple"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "sūtatayā": {
+  "en": [
+   "as charioteer"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "rathe": {
+  "en": [
+   "in the chariot"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "vyoma-utthayā": {
+  "en": [
+   "rising from the sky"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "tvat-girā": {
+  "en": [
+   "by Your voice"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "atiduṣṭam": {
+  "en": [
+   "most wicked"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "aṣṭama-sutaḥ": {
+  "en": [
+   "eighth son"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "hantā": {
+  "en": [
+   "will kill"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "īritaḥ": {
+  "en": [
+   "told"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "santrāsāt": {
+  "en": [
+   "in terror"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "antika-gatām": {
+  "en": [
+   "beside him"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "kṛpāṇīm": {
+  "en": [
+   "a sword"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "adhāt": {
+  "en": [
+   "took up"
+  ],
+  "refs": [
+   "Narayaneeyam 37.7"
+  ]
+ },
+ "gṛhṇānaḥ": {
+  "en": [
+   "seizing"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "cikureṣu": {
+  "en": [
+   "by the hair"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "khala-matiḥ": {
+  "en": [
+   "the wicked-minded"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "śaureḥ": {
+  "en": [
+   "of Vasudeva"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8",
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "sāntvanaiḥ": {
+  "en": [
+   "by pleas"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "na muñcan": {
+  "en": [
+   "not letting go"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "ātmaja-arpaṇa-girā": {
+  "en": [
+   "by the promise to hand over the sons"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "gṛhān": {
+  "en": [
+   "home"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "tvat-sahajam": {
+  "en": [
+   "Your elder brother"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "arpitam": {
+  "en": [
+   "handed over"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "snehena": {
+  "en": [
+   "out of affection"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "duṣṭānām": {
+  "en": [
+   "even of the wicked"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "puṣṭa-karuṇā": {
+  "en": [
+   "full of compassion"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "dṛṣṭā": {
+  "en": [
+   "is seen"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "dhīḥ": {
+  "en": [
+   "the mind"
+  ],
+  "refs": [
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "tvat-manasā": {
+  "en": [
+   "by Your will alone"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "bhoja-īśvaram": {
+  "en": [
+   "to the king of the Bhojas, Kaṃsa"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "yūyam": {
+  "en": [
+   "you"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "asurāḥ": {
+  "en": [
+   "are demons"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "yadavaḥ": {
+  "en": [
+   "the Yādavas"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "bhavat-vadha-kṛte": {
+  "en": [
+   "to kill you"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "bhāvī": {
+  "en": [
+   "will be born"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "sura-prārthanāt": {
+  "en": [
+   "at the gods' prayer"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "yadūn": {
+  "en": [
+   "the Yādavas"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "adūdhunat": {
+  "en": [
+   "persecuted"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "sūnūn": {
+  "en": [
+   "the sons"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9"
+  ]
+ },
+ "ahan": {
+  "en": [
+   "killed"
+  ],
+  "refs": [
+   "Narayaneeyam 37.9",
+   "Narayaneeyam 37.8"
+  ]
+ },
+ "saptama-garbhatām": {
+  "en": [
+   "the seventh child in the womb"
+  ],
+  "refs": [
+   "Narayaneeyam 37.10"
+  ]
+ },
+ "ahi-patau": {
+  "en": [
+   "the lord of serpents, Ananta"
+  ],
+  "refs": [
+   "Narayaneeyam 37.10"
+  ]
+ },
+ "tvat-preraṇāt": {
+  "en": [
+   "at Your bidding",
+   "by Your prompting"
+  ],
+  "refs": [
+   "Narayaneeyam 37.10",
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "nīte": {
+  "en": [
+   "was moved"
+  ],
+  "refs": [
+   "Narayaneeyam 37.10"
+  ]
+ },
+ "rohiṇīm": {
+  "en": [
+   "to Rohiṇī"
+  ],
+  "refs": [
+   "Narayaneeyam 37.10"
+  ]
+ },
+ "sat-cit-sukha-eka-ātmakaḥ": {
+  "en": [
+   "whose very self is being, consciousness and bliss"
+  ],
+  "refs": [
+   "Narayaneeyam 37.10"
+  ]
+ },
+ "devakyāḥ": {
+  "en": [
+   "of Devakī"
+  ],
+  "refs": [
+   "Narayaneeyam 37.10"
+  ]
+ },
+ "jaṭharam": {
+  "en": [
+   "the womb"
+  ],
+  "refs": [
+   "Narayaneeyam 37.10"
+  ]
+ },
+ "viveśitha": {
+  "en": [
+   "entered"
+  ],
+  "refs": [
+   "Narayaneeyam 37.10"
+  ]
+ },
+ "roga-paṭalīm": {
+  "en": [
+   "my host of illnesses"
+  ],
+  "refs": [
+   "Narayaneeyam 37.10"
+  ]
+ },
+ "ānanda-rūpa": {
+  "en": [
+   "O You whose form is bliss"
+  ],
+  "refs": [
+   "Narayaneeyam 38.1"
+  ]
+ },
+ "avatāre prāpte": {
+  "en": [
+   "when the incarnation drew near"
+  ],
+  "refs": [
+   "Narayaneeyam 38.1"
+  ]
+ },
+ "pradīpta-bhavat-aṅga-nirīyamāṇaiḥ": {
+  "en": [
+   "coming out from Your shining body"
+  ],
+  "refs": [
+   "Narayaneeyam 38.1"
+  ]
+ },
+ "kānti-vrajaiḥ iva": {
+  "en": [
+   "as if with streams of radiance"
+  ],
+  "refs": [
+   "Narayaneeyam 38.1"
+  ]
+ },
+ "ghanāghana-maṇḍalaiḥ": {
+  "en": [
+   "with masses of rain clouds"
+  ],
+  "refs": [
+   "Narayaneeyam 38.1"
+  ]
+ },
+ "dyām": {
+  "en": [
+   "the sky"
+  ],
+  "refs": [
+   "Narayaneeyam 38.1"
+  ]
+ },
+ "āvṛṇvatī": {
+  "en": [
+   "covering"
+  ],
+  "refs": [
+   "Narayaneeyam 38.1"
+  ]
+ },
+ "viruruce": {
+  "en": [
+   "shone"
+  ],
+  "refs": [
+   "Narayaneeyam 38.1"
+  ]
+ },
+ "varṣa-velā": {
+  "en": [
+   "the rainy season"
+  ],
+  "refs": [
+   "Narayaneeyam 38.1"
+  ]
+ },
+ "āśāsu": {
+  "en": [
+   "the quarters"
+  ],
+  "refs": [
+   "Narayaneeyam 38.2"
+  ]
+ },
+ "śītalatarāsu": {
+  "en": [
+   "being very cool"
+  ],
+  "refs": [
+   "Narayaneeyam 38.2"
+  ]
+ },
+ "payoda-toyaiḥ": {
+  "en": [
+   "with the rain of the clouds"
+  ],
+  "refs": [
+   "Narayaneeyam 38.2"
+  ]
+ },
+ "āśāsita-āpti-vivaśeṣu": {
+  "en": [
+   "overcome at the fulfilment of their hopes"
+  ],
+  "refs": [
+   "Narayaneeyam 38.2"
+  ]
+ },
+ "sat-janeṣu": {
+  "en": [
+   "the good"
+  ],
+  "refs": [
+   "Narayaneeyam 38.2"
+  ]
+ },
+ "naiśākara-udaya-vidhau": {
+  "en": [
+   "at the rising of the moon"
+  ],
+  "refs": [
+   "Narayaneeyam 38.2"
+  ]
+ },
+ "niśi madhyamāyām": {
+  "en": [
+   "at midnight"
+  ],
+  "refs": [
+   "Narayaneeyam 38.2"
+  ]
+ },
+ "kleśa-apahaḥ": {
+  "en": [
+   "remover of suffering"
+  ],
+  "refs": [
+   "Narayaneeyam 38.2"
+  ]
+ },
+ "bālya-spṛśā": {
+  "en": [
+   "though a child's"
+  ],
+  "refs": [
+   "Narayaneeyam 38.3"
+  ]
+ },
+ "vapuṣā": {
+  "en": [
+   "with a body"
+  ],
+  "refs": [
+   "Narayaneeyam 38.3"
+  ]
+ },
+ "dadhuṣā": {
+  "en": [
+   "bearing"
+  ],
+  "refs": [
+   "Narayaneeyam 38.3"
+  ]
+ },
+ "vibhūtīḥ": {
+  "en": [
+   "divine glories"
+  ],
+  "refs": [
+   "Narayaneeyam 38.3"
+  ]
+ },
+ "udyat-kirīṭa-kaṭaka-aṅgada-hāra-bhāsā": {
+  "en": [
+   "shining with a bright crown, bracelets, armlets and necklace"
+  ],
+  "refs": [
+   "Narayaneeyam 38.3"
+  ]
+ },
+ "śaṅkha-ari-vārija-gadā-paribhāsitena": {
+  "en": [
+   "resplendent with conch, discus, lotus and mace"
+  ],
+  "refs": [
+   "Narayaneeyam 38.3"
+  ]
+ },
+ "megha-asitena": {
+  "en": [
+   "dark as a cloud"
+  ],
+  "refs": [
+   "Narayaneeyam 38.3"
+  ]
+ },
+ "parilesitha": {
+  "en": [
+   "You shone"
+  ],
+  "refs": [
+   "Narayaneeyam 38.3"
+  ]
+ },
+ "sūti-gehe": {
+  "en": [
+   "in the birth chamber"
+  ],
+  "refs": [
+   "Narayaneeyam 38.3"
+  ]
+ },
+ "vakṣaḥ-sthalī-sukha-nilīna-vilāsi-lakṣmī-manda-akṣa-lakṣita-kaṭākṣa-vimokṣa-bhedaiḥ": {
+  "en": [
+   "with the various shy side-glances of the playful Lakṣmī, nestled happily on Your chest"
+  ],
+  "refs": [
+   "Narayaneeyam 38.4"
+  ]
+ },
+ "tat-mandirasya": {
+  "en": [
+   "of that house"
+  ],
+  "refs": [
+   "Narayaneeyam 38.4"
+  ]
+ },
+ "khala-kaṃsa-kṛtām": {
+  "en": [
+   "caused by the wicked Kaṃsa"
+  ],
+  "refs": [
+   "Narayaneeyam 38.4"
+  ]
+ },
+ "alakṣmīm": {
+  "en": [
+   "misfortune"
+  ],
+  "refs": [
+   "Narayaneeyam 38.4"
+  ]
+ },
+ "unmārjayan iva": {
+  "en": [
+   "as if wiping away"
+  ],
+  "refs": [
+   "Narayaneeyam 38.4"
+  ]
+ },
+ "virejitha": {
+  "en": [
+   "You shone"
+  ],
+  "refs": [
+   "Narayaneeyam 38.4"
+  ]
+ },
+ "dhīra-muni-maṇḍala-cetasaḥ": {
+  "en": [
+   "even from the minds of wise sages"
+  ],
+  "refs": [
+   "Narayaneeyam 38.5"
+  ]
+ },
+ "dūra-sthitam": {
+  "en": [
+   "far removed"
+  ],
+  "refs": [
+   "Narayaneeyam 38.5"
+  ]
+ },
+ "nija-īkṣaṇābhyām": {
+  "en": [
+   "with his own eyes"
+  ],
+  "refs": [
+   "Narayaneeyam 38.5"
+  ]
+ },
+ "ānanda-vāṣpa-pulaka-udgama-gadgada-ārdraḥ": {
+  "en": [
+   "melting, with tears of joy, thrilling hair and a choking voice"
+  ],
+  "refs": [
+   "Narayaneeyam 38.5"
+  ]
+ },
+ "tuṣṭāva": {
+  "en": [
+   "praised"
+  ],
+  "refs": [
+   "Narayaneeyam 38.5"
+  ]
+ },
+ "dṛṣṭi-makaranda-rasam": {
+  "en": [
+   "the honey of the eyes"
+  ],
+  "refs": [
+   "Narayaneeyam 38.5"
+  ]
+ },
+ "para-pūruṣa": {
+  "en": [
+   "O Supreme Person"
+  ],
+  "refs": [
+   "Narayaneeyam 38.6"
+  ]
+ },
+ "tāpa-vallī-nirlūna-dātra-sama-netra-kalā-vilāsin": {
+  "en": [
+   "whose graceful glances are like a sickle that cuts the creeper of suffering"
+  ],
+  "refs": [
+   "Narayaneeyam 38.6"
+  ]
+ },
+ "kṛpā-gurubhiḥ": {
+  "en": [
+   "heavy with compassion"
+  ],
+  "refs": [
+   "Narayaneeyam 38.6"
+  ]
+ },
+ "kaṭākṣaiḥ": {
+  "en": [
+   "with Your glances"
+  ],
+  "refs": [
+   "Narayaneeyam 38.6"
+  ]
+ },
+ "muditena": {
+  "en": [
+   "joyful"
+  ],
+  "refs": [
+   "Narayaneeyam 38.6"
+  ]
+ },
+ "mātrā": {
+  "en": [
+   "by Your mother"
+  ],
+  "refs": [
+   "Narayaneeyam 38.7",
+   "Narayaneeyam 17.11"
+  ]
+ },
+ "netra-salila-āstṛta-gātra-valyā": {
+  "en": [
+   "her slender body bathed in tears"
+  ],
+  "refs": [
+   "Narayaneeyam 38.7"
+  ]
+ },
+ "abhiṣṭuta-guṇaḥ": {
+  "en": [
+   "Your virtues praised"
+  ],
+  "refs": [
+   "Narayaneeyam 38.7"
+  ]
+ },
+ "karuṇā-ālayaḥ": {
+  "en": [
+   "abode of compassion"
+  ],
+  "refs": [
+   "Narayaneeyam 38.7"
+  ]
+ },
+ "prācīna-janma-yugalam": {
+  "en": [
+   "their two former births"
+  ],
+  "refs": [
+   "Narayaneeyam 38.7"
+  ]
+ },
+ "pratibodhya": {
+  "en": [
+   "reminding"
+  ],
+  "refs": [
+   "Narayaneeyam 38.7"
+  ]
+ },
+ "mātuḥ girā": {
+  "en": [
+   "at Your mother's word"
+  ],
+  "refs": [
+   "Narayaneeyam 38.7"
+  ]
+ },
+ "dadhitha": {
+  "en": [
+   "took"
+  ],
+  "refs": [
+   "Narayaneeyam 38.7"
+  ]
+ },
+ "mānuṣa-bāla-veṣam": {
+  "en": [
+   "the guise of a human child"
+  ],
+  "refs": [
+   "Narayaneeyam 38.7"
+  ]
+ },
+ "tvat-preritaḥ": {
+  "en": [
+   "prompted by You"
+  ],
+  "refs": [
+   "Narayaneeyam 38.8"
+  ]
+ },
+ "nanda-tanūjayā": {
+  "en": [
+   "with Nanda's daughter"
+  ],
+  "refs": [
+   "Narayaneeyam 38.8"
+  ]
+ },
+ "vyatyāsam": {
+  "en": [
+   "exchange"
+  ],
+  "refs": [
+   "Narayaneeyam 38.8"
+  ]
+ },
+ "āracayitum": {
+  "en": [
+   "to make"
+  ],
+  "refs": [
+   "Narayaneeyam 38.8"
+  ]
+ },
+ "saḥ śūra-sūnuḥ": {
+  "en": [
+   "Vasudeva, son of Śūra"
+  ],
+  "refs": [
+   "Narayaneeyam 38.8"
+  ]
+ },
+ "hastayoḥ": {
+  "en": [
+   "in his hands"
+  ],
+  "refs": [
+   "Narayaneeyam 38.8"
+  ]
+ },
+ "adhṛta": {
+  "en": [
+   "held"
+  ],
+  "refs": [
+   "Narayaneeyam 38.8"
+  ]
+ },
+ "citta-vidhāryam": {
+  "en": [
+   "to be held in the mind"
+  ],
+  "refs": [
+   "Narayaneeyam 38.8"
+  ]
+ },
+ "āryaiḥ": {
+  "en": [
+   "by the noble"
+  ],
+  "refs": [
+   "Narayaneeyam 38.8"
+  ]
+ },
+ "ambhoruha-stha-kalahaṃsa-kiśora-ramyam": {
+  "en": [
+   "lovely as a young swan on a lotus"
+  ],
+  "refs": [
+   "Narayaneeyam 38.8"
+  ]
+ },
+ "paśupa-sadmani": {
+  "en": [
+   "in the cowherd's house"
+  ],
+  "refs": [
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "yoga-nidrā": {
+  "en": [
+   "Yoganidrā, Yogamāyā"
+  ],
+  "refs": [
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "nidrā-vimudritam": {
+  "en": [
+   "sealed in sleep"
+  ],
+  "refs": [
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "paura-lokam": {
+  "en": [
+   "the townspeople"
+  ],
+  "refs": [
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "kim iva citram": {
+  "en": [
+   "what wonder is it"
+  ],
+  "refs": [
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "acetanaiḥ": {
+  "en": [
+   "by the lifeless"
+  ],
+  "refs": [
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "dvāraiḥ": {
+  "en": [
+   "the doors"
+  ],
+  "refs": [
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "vyaghaṭi": {
+  "en": [
+   "opened"
+  ],
+  "refs": [
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "saṅghaṭitaiḥ": {
+  "en": [
+   "closed"
+  ],
+  "refs": [
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "sugāḍham": {
+  "en": [
+   "tightly"
+  ],
+  "refs": [
+   "Narayaneeyam 38.9"
+  ]
+ },
+ "śeṣeṇa": {
+  "en": [
+   "by Śeṣa"
+  ],
+  "refs": [
+   "Narayaneeyam 38.10"
+  ]
+ },
+ "bhūri-phaṇa-vārita-vāriṇā": {
+  "en": [
+   "keeping off the rain with his many hoods"
+  ],
+  "refs": [
+   "Narayaneeyam 38.10"
+  ]
+ },
+ "pradarśita-pathaḥ": {
+  "en": [
+   "shown the way"
+  ],
+  "refs": [
+   "Narayaneeyam 38.10"
+  ]
+ },
+ "maṇi-dīpitena": {
+  "en": [
+   "lit by his jewels"
+  ],
+  "refs": [
+   "Narayaneeyam 38.10"
+  ]
+ },
+ "dhanyatamaḥ": {
+  "en": [
+   "most blessed"
+  ],
+  "refs": [
+   "Narayaneeyam 38.10"
+  ]
+ },
+ "pratasthe": {
+  "en": [
+   "set out"
+  ],
+  "refs": [
+   "Narayaneeyam 38.10"
+  ]
+ },
+ "nāśaya": {
+  "en": [
+   "destroy"
+  ],
+  "refs": [
+   "Narayaneeyam 38.10"
+  ]
+ },
+ "roga-vegān": {
+  "en": [
+   "the onslaughts of illness"
+  ],
+  "refs": [
+   "Narayaneeyam 38.10"
+  ]
+ },
+ "yadu-kula-udvahaḥ": {
+  "en": [
+   "the pride of the Yadu race, Vasudeva"
+  ],
+  "refs": [
+   "Narayaneeyam 39.1"
+  ]
+ },
+ "nissaran": {
+  "en": [
+   "going out"
+  ],
+  "refs": [
+   "Narayaneeyam 39.1"
+  ]
+ },
+ "dadarśa": {
+  "en": [
+   "saw"
+  ],
+  "refs": [
+   "Narayaneeyam 39.1"
+  ]
+ },
+ "gagana-uccalat-jala-bharām": {
+  "en": [
+   "whose waters surged up to the sky"
+  ],
+  "refs": [
+   "Narayaneeyam 39.1"
+  ]
+ },
+ "kalinda-ātmajām": {
+  "en": [
+   "the Yamunā"
+  ],
+  "refs": [
+   "Narayaneeyam 39.1"
+  ]
+ },
+ "salila-sañcayaḥ": {
+  "en": [
+   "mass of water"
+  ],
+  "refs": [
+   "Narayaneeyam 39.1"
+  ]
+ },
+ "aindrajāla-uditaḥ": {
+  "en": [
+   "conjured by magic"
+  ],
+  "refs": [
+   "Narayaneeyam 39.1"
+  ]
+ },
+ "jala-oghaḥ iva": {
+  "en": [
+   "like a flood"
+  ],
+  "refs": [
+   "Narayaneeyam 39.1"
+  ]
+ },
+ "prapada-meyatām": {
+  "en": [
+   "ankle depth"
+  ],
+  "refs": [
+   "Narayaneeyam 39.1"
+  ]
+ },
+ "āyayau": {
+  "en": [
+   "came down to"
+  ],
+  "refs": [
+   "Narayaneeyam 39.1"
+  ]
+ },
+ "prasupta-paśupālikām": {
+  "en": [
+   "where the cowherd women slept"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "nibhṛtam": {
+  "en": [
+   "softly"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "ārudat-bālikām": {
+  "en": [
+   "where a baby girl cried"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "apāvṛta-kavāṭikām": {
+  "en": [
+   "with open doors"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "paśupa-vāṭikām": {
+  "en": [
+   "the cowherd settlement"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "arpayan": {
+  "en": [
+   "placing"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "prasava-talpake": {
+  "en": [
+   "on the birth bed"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "tat-padāt": {
+  "en": [
+   "from that place"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "kapaṭa-kanyakām": {
+  "en": [
+   "the girl who was Māyā in disguise"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "sva-puram": {
+  "en": [
+   "to his own city"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "āgataḥ": {
+  "en": [
+   "returned"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "vegataḥ": {
+  "en": [
+   "quickly"
+  ],
+  "refs": [
+   "Narayaneeyam 39.2"
+  ]
+ },
+ "tvat-anujā-rava-kṣapita-nidra-vega-dravat-bhaṭa-utkara-nivedita-prasava-vārtayā": {
+  "en": [
+   "by the news of the birth brought by the guards, who woke at the cry of Your younger sister and ran fast"
+  ],
+  "refs": [
+   "Narayaneeyam 39.3"
+  ]
+ },
+ "ārtimān": {
+  "en": [
+   "distressed"
+  ],
+  "refs": [
+   "Narayaneeyam 39.3"
+  ]
+ },
+ "vimukta-cikura-utkaraḥ": {
+  "en": [
+   "his hair dishevelled"
+  ],
+  "refs": [
+   "Narayaneeyam 39.3"
+  ]
+ },
+ "āpatan": {
+  "en": [
+   "rushing in"
+  ],
+  "refs": [
+   "Narayaneeyam 39.3"
+  ]
+ },
+ "bhoja-rāṭ": {
+  "en": [
+   "the king of the Bhojas"
+  ],
+  "refs": [
+   "Narayaneeyam 39.3"
+  ]
+ },
+ "atuṣṭaḥ iva": {
+  "en": [
+   "as if displeased"
+  ],
+  "refs": [
+   "Narayaneeyam 39.3"
+  ]
+ },
+ "bhaginikā-kare": {
+  "en": [
+   "in his sister's arms"
+  ],
+  "refs": [
+   "Narayaneeyam 39.3"
+  ]
+ },
+ "kanyakām": {
+  "en": [
+   "a girl"
+  ],
+  "refs": [
+   "Narayaneeyam 39.3"
+  ]
+ },
+ "kapaṭa-śālinaḥ": {
+  "en": [
+   "of the deceitful"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "madhu-harasya": {
+  "en": [
+   "slayer of Madhu, Viṣṇu"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "kiśorikām": {
+  "en": [
+   "the girl"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "bhaginikā-kara-āliṅgitām": {
+  "en": [
+   "clasped in his sister's arms"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "dvipaḥ": {
+  "en": [
+   "an elephant"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "nalinikā-antarāt": {
+  "en": [
+   "from a lotus pond"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "mṛṇālikām": {
+  "en": [
+   "a lotus stalk"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "ākṣipan": {
+  "en": [
+   "snatching"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "tvat-anujām": {
+  "en": [
+   "Your younger sister"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "ajām": {
+  "en": [
+   "the unborn goddess"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "upala-paṭṭake": {
+  "en": [
+   "on a stone slab"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "piṣṭavān": {
+  "en": [
+   "dashed"
+  ],
+  "refs": [
+   "Narayaneeyam 39.4"
+  ]
+ },
+ "bhavat-upāsakaḥ": {
+  "en": [
+   "Your devotee"
+  ],
+  "refs": [
+   "Narayaneeyam 39.5"
+  ]
+ },
+ "mṛtyu-pāśāt iva": {
+  "en": [
+   "as if from the noose of death"
+  ],
+  "refs": [
+   "Narayaneeyam 39.5"
+  ]
+ },
+ "pramucya": {
+  "en": [
+   "slipping free"
+  ],
+  "refs": [
+   "Narayaneeyam 39.5"
+  ]
+ },
+ "samadhirūḍha-rūpa-antarā": {
+  "en": [
+   "taking another form"
+  ],
+  "refs": [
+   "Narayaneeyam 39.5"
+  ]
+ },
+ "adhaḥ-talam": {
+  "en": [
+   "to the ground"
+  ],
+  "refs": [
+   "Narayaneeyam 39.5"
+  ]
+ },
+ "ajagmuṣī": {
+  "en": [
+   "not going"
+  ],
+  "refs": [
+   "Narayaneeyam 39.5"
+  ]
+ },
+ "vikasat-aṣṭa-bāhu-sphurat-mahā-āyudham": {
+  "en": [
+   "with eight bright arms holding great weapons"
+  ],
+  "refs": [
+   "Narayaneeyam 39.5"
+  ]
+ },
+ "gatā": {
+  "en": [
+   "going"
+  ],
+  "refs": [
+   "Narayaneeyam 39.5",
+   "Narayaneeyam 17.1"
+  ]
+ },
+ "vihāyasā": {
+  "en": [
+   "through the sky"
+  ],
+  "refs": [
+   "Narayaneeyam 39.5"
+  ]
+ },
+ "didyute": {
+  "en": [
+   "shone"
+  ],
+  "refs": [
+   "Narayaneeyam 39.5"
+  ]
+ },
+ "nṛśaṃsatara": {
+  "en": [
+   "most cruel"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "kaṃsa": {
+  "en": [
+   "Kaṃsa"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "mayā viniṣpiṣṭayā": {
+  "en": [
+   "crushing me"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "bhavat-antakaḥ": {
+  "en": [
+   "your slayer"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "kvacana": {
+  "en": [
+   "somewhere"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "cintyatām": {
+  "en": [
+   "think of"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "tvat-anujā": {
+  "en": [
+   "Your younger sister"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "khalam": {
+  "en": [
+   "the wicked one"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "jagmuṣī": {
+  "en": [
+   "went away"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "marut-gaṇa-paṇāyitā": {
+  "en": [
+   "praised by the hosts of gods"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "mandirāṇi": {
+  "en": [
+   "her shrines"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "eyuṣī": {
+  "en": [
+   "went to"
+  ],
+  "refs": [
+   "Narayaneeyam 39.6"
+  ]
+ },
+ "aga-ātmajā-vacanam": {
+  "en": [
+   "the words of the goddess, daughter of the mountain"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "īritāḥ": {
+  "en": [
+   "told"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "bhūbhujā": {
+  "en": [
+   "by the king"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "pralamba-baka-pūtanā-pramukha-dānavāḥ": {
+  "en": [
+   "the demons led by Pralamba, Baka and Pūtanā"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "māninaḥ": {
+  "en": [
+   "proud"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "bhavat-nidhana-kāmyayā": {
+  "en": [
+   "wanting Your death"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "babhramuḥ": {
+  "en": [
+   "roamed"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "nirbhayāḥ": {
+  "en": [
+   "fearless"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "kumāraka-vimārakāḥ": {
+  "en": [
+   "killers of children"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "duṣkaram": {
+  "en": [
+   "is too hard"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "niṣkṛpaiḥ": {
+  "en": [
+   "for the pitiless"
+  ],
+  "refs": [
+   "Narayaneeyam 39.7"
+  ]
+ },
+ "paśupa-mandire": {
+  "en": [
+   "in the cowherd's house"
+  ],
+  "refs": [
+   "Narayaneeyam 39.8"
+  ]
+ },
+ "nanda-priyā-prasūti-śayane-śaye": {
+  "en": [
+   "lying on the birth bed of Nanda's wife"
+  ],
+  "refs": [
+   "Narayaneeyam 39.8"
+  ]
+ },
+ "rudati": {
+  "en": [
+   "crying"
+  ],
+  "refs": [
+   "Narayaneeyam 39.8"
+  ]
+ },
+ "añcat-pade": {
+  "en": [
+   "moving Your feet"
+  ],
+  "refs": [
+   "Narayaneeyam 39.8"
+  ]
+ },
+ "vanitā-janaiḥ": {
+  "en": [
+   "by the women"
+  ],
+  "refs": [
+   "Narayaneeyam 39.8"
+  ]
+ },
+ "tanaya-sambhave": {
+  "en": [
+   "the birth of a son"
+  ],
+  "refs": [
+   "Narayaneeyam 39.8"
+  ]
+ },
+ "ghoṣite": {
+  "en": [
+   "being announced"
+  ],
+  "refs": [
+   "Narayaneeyam 39.8"
+  ]
+ },
+ "kim u vadāmi": {
+  "en": [
+   "what shall I say"
+  ],
+  "refs": [
+   "Narayaneeyam 39.8"
+  ]
+ },
+ "ākulam": {
+  "en": [
+   "astir"
+  ],
+  "refs": [
+   "Narayaneeyam 39.8"
+  ]
+ },
+ "gokulam": {
+  "en": [
+   "Gokula"
+  ],
+  "refs": [
+   "Narayaneeyam 39.8"
+  ]
+ },
+ "yaśodayā": {
+  "en": [
+   "by Yaśodā"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "nava-kalāya-cetaḥ-haram": {
+  "en": [
+   "captivating as a fresh kalāya flower"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "prathamam": {
+  "en": [
+   "first"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "āpibantyā": {
+  "en": [
+   "drinking in"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "dṛśā": {
+  "en": [
+   "with her eyes"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "stana-bharam": {
+  "en": [
+   "her full breast"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "sapadi": {
+  "en": [
+   "at once"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "pāyayantyā": {
+  "en": [
+   "feeding"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "manohara-tanu-spṛśā": {
+  "en": [
+   "touching Your lovely body"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "puṇyavantaḥ": {
+  "en": [
+   "all the virtuous"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "jitāḥ": {
+  "en": [
+   "were surpassed"
+  ],
+  "refs": [
+   "Narayaneeyam 39.9"
+  ]
+ },
+ "bhavat-kuśala-kāmyayā": {
+  "en": [
+   "wishing for Your welfare"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10"
+  ]
+ },
+ "nanda-gopaḥ": {
+  "en": [
+   "Nanda the cowherd"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10"
+  ]
+ },
+ "pramoda-bhara-saṅkulaḥ": {
+  "en": [
+   "overflowing with joy"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10"
+  ]
+ },
+ "dvija-kulāya": {
+  "en": [
+   "to the brahmins"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10"
+  ]
+ },
+ "kim na adadāt": {
+  "en": [
+   "what did he not give"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10"
+  ]
+ },
+ "paśupālakāḥ": {
+  "en": [
+   "the cowherds"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10"
+  ]
+ },
+ "kim u na": {
+  "en": [
+   "what did not"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10"
+  ]
+ },
+ "maṅgalam": {
+  "en": [
+   "festivities"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10",
+   "VS · Shloka 7"
+  ]
+ },
+ "tenire": {
+  "en": [
+   "held"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10"
+  ]
+ },
+ "jagat-tritaya-maṅgala": {
+  "en": [
+   "O blessing of the three worlds"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10"
+  ]
+ },
+ "āmayāt": {
+  "en": [
+   "from illness"
+  ],
+  "refs": [
+   "Narayaneeyam 39.10"
   ]
  }
 }
