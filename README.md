@@ -9,17 +9,18 @@ The deck covers:
 | Source | Groups | Words |
 | --- | --- | --- |
 | Bhagavad Gita | Chapters 0–18 (0 = Gītā Dhyānam) | 4,073 |
-| Vishnu Sahasranamam | Pūrva-bhāga, Stotram (the thousand names), Uttara-bhāga | 1,307 |
-| Mukundamala | Dhyāna śloka, Stotram (verses 1–40) | 569 |
-| Narayaneeyam | Daśakas 1–100 (word lists so far for daśakas 1–50) | 5,472 |
-| Bhaja Govindam | Refrain, Dvādaśa-mañjarikā, Caturdaśa-mañjarikā, concluding verses | 177 |
+| Vishnu Sahasranamam | Pūrva-bhāga, Stotram (the thousand names), Uttara-bhāga | 1,308 |
+| Mukundamala | Dhyāna śloka, Stotram (verses 1–40) | 570 |
+| Narayaneeyam | Daśakas 1–100 (word lists so far for daśakas 1–60) | 6,217 |
+| Bhaja Govindam | Refrain, Dvādaśa-mañjarikā, Caturdaśa-mañjarikā, concluding verses | 178 |
 
-That is 10,560 unique cards. Each word appears once, however many chapters or verses it
+That is 11,266 unique cards. Each word appears once, however many chapters or verses it
 occurs in, and its card lists all of those verses. Spelling variants such as `vedavid` and
 `veda-vit` are merged. Phrases that only add a particle (`drupadaḥ ca`) are merged into
-the word. A phrase whose words all have cards of their own (`mām eva`) is dropped.
+the word. A phrase whose words all have cards of their own (`mām eva`) is dropped, unless it is an idiom
+listed in `KEEP_PHRASES` in `tools/build_deck.py` (`dine dine`, `mā sma gāḥ`).
 
-4,212 cards have a Telugu meaning so far, including every Bhaja Govindam and Mukundamala word. The rest show the English meaning, and the words
+4,215 cards have a Telugu meaning so far, including all but 26 of the 570 Mukundamala words and all but 5 of the 178 Bhaja Govindam words. The rest show the English meaning, and the words
 still needing a Telugu meaning are listed in `missing_te.json`.
 
 The words come from the `Words:` lists in the
@@ -46,7 +47,7 @@ For development you can also run `swift run --package-path app`.
   verse cards, in a bigger font, with the other two smaller below it.
 - **Words / Verses / Grammar** (top left of the toolbar): practice single words, whole verses,
   or grammar lessons. There are 1,999 verse cards: 1,036 from the Narayaneeyam
-  (518 of them, daśakas 1–50, with meanings), 710 from the Gita, 181 from the Vishnu Sahasranamam,
+  (620 of them, daśakas 1–60, with meanings), 710 from the Gita, 181 from the Vishnu Sahasranamam,
   41 from Mukundamala and 31 from Bhaja Govindam. Gita verses show who is speaking (*arjuna uvāca*,
   *śrī-bhagavān uvāca*, …) above the verse in each script, on the card; printouts show it only
   where the speaker changes.

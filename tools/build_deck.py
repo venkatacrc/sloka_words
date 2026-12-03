@@ -220,6 +220,9 @@ def word_key(head):
 
 
 PARTICLES = {'ca', 'eva', 'api', 'hi', 'tu', 'vā'}
+# Idioms whose meaning is not the sum of their words; never dropped as "covered" phrases.
+# mā sma gāḥ: gāḥ is the aorist "go", not the noun "cows"; dine dine: distributive "day after day".
+KEEP_PHRASES = {'mā sma gāḥ', 'dine dine'}
 
 
 def strip_particles(iast):
@@ -251,7 +254,7 @@ def consolidate(words):
 
     singles = {k for k, w in merged.items() if ' ' not in w['iast']}
     dropped = 0
-    for key in [k for k, w in merged.items() if ' ' in w['iast']]:
+    for key in [k for k, w in merged.items() if ' ' in w['iast'] and w['iast'] not in KEEP_PHRASES]:
         parts = [word_key(t) for t in merged[key]['iast'].split()]
         if all(p in singles for p in parts):
             for p in parts:
