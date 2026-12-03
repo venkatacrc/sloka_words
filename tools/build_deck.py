@@ -222,7 +222,7 @@ def word_key(head):
 PARTICLES = {'ca', 'eva', 'api', 'hi', 'tu', 'vā'}
 # Idioms whose meaning is not the sum of their words; never dropped as "covered" phrases.
 # mā sma gāḥ: gāḥ is the aorist "go", not the noun "cows"; dine dine: distributive "day after day".
-KEEP_PHRASES = {'mā sma gāḥ', 'dine dine'}
+KEEP_PHRASES = {'mā sma gāḥ', 'dine dine', 'na cirāt'}
 
 
 def strip_particles(iast):
