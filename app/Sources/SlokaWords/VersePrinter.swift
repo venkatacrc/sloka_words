@@ -109,7 +109,7 @@ enum VersePrinter {
         let muted = NSColor(white: 0.35, alpha: 1)
 
         let telugu = NSFont(name: "KohinoorTelugu-Medium", size: 13) ?? .systemFont(ofSize: 13, weight: .medium)
-        let deva = NSFont(name: "KohinoorDevanagari-Regular", size: 13) ?? .systemFont(ofSize: 13)
+        let deva = NSFont(name: "KohinoorDevanagari-Medium", size: 15) ?? .systemFont(ofSize: 15)
         let iast = NSFontManager.shared.convert(.systemFont(ofSize: 10), toHaveTrait: .italicFontMask)
         let teSmall = NSFont(name: "KohinoorTelugu-Regular", size: 9.5) ?? .systemFont(ofSize: 9.5)
         let labelFont = NSFont.systemFont(ofSize: 7.5, weight: .medium)
