@@ -320285,8 +320285,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "किं तद्ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम ।",
-    "अधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते ॥ १॥"
+    "किं  तद् ब्रह्म  किम् अध्यात्मं · किं  कर्म  पुरुषोत्तम  ।",
+    "अधिभूतं  च  किं  प्रोक्तम् · अधिदैवं  किमुच्यते  ॥ १ ॥"
    ],
    "te": [
     "కిం తద్-బ్రహ్మ కిమధ్యాత్మం కిం కర్మ పురుషోత్తమ ।",
@@ -320299,13 +320299,13 @@
    "te_meaning": "అర్జునుడు అడిగాడు: పురుషోత్తమా, బ్రహ్మం అంటే ఏమిటి? అధ్యాత్మం అంటే ఏమిటి? కర్మ అంటే ఏమిటి? అధిభూతం అని దేనిని అంటారు? అధిదైవం అని దేనిని అంటారు?",
    "en_meaning": "O Supreme Person, what is Brahman? What exists in the individual plane? What is action? What is said to exist in the physical plane? And what is said to exist in the divine plane?",
    "words": "kim (what), tat (that), brahma (Brahman), kim (what), adhyātmam (the individual soul), kim (what), karma (the principle of karma), puruṣa-uttama (Shree Krishna, the Supreme Divine Personality), adhibhūtam (the material manifestation), cha (and), kim (what), proktam (is called), adhidaivam (the Lord of the celestial gods), kim (what), uchyate (is called)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 0,
    "split": {
     "deva": [
-     "किं तद् ब्रह्म किम् अध्यात्मं किं कर्म पुरुषोत्तम ।",
-     "अधिभूतं च किं प्रोक्तम् अधिदैवं किम् उच्यते ॥ १ ॥"
+     "किं तद् ब्रह्म किम् अध्यात्मं · किं कर्म पुरुषोत्तम ।",
+     "अधिभूतं च किं प्रोक्तम् · अधिदैवं किम् उच्यते ॥ १ ॥"
     ],
     "te": [
      "కిం తద్ బ్రహ్మ కిమ్ అధ్యాత్మం కిం కర్మ పురుషోత్తమ ।",
@@ -320328,8 +320328,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "अधियज्ञः कथं कोऽत्र देहेऽस्मिन्मधुसूदन ।",
-    "प्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः ॥ २॥"
+    "अधियज्ञः  कथं  कोऽत्र · देहेऽस्मिन् मधुसूदन ।",
+    "प्रयाणकाले च कथं · ज्ञेयोऽसि नियतात्मभिः ॥ २॥"
    ],
    "te": [
     "అధి-యజ్ఞః కథం కోఽత్ర దేహేఽస్మిన్-మధుసూదన ।",
@@ -320342,13 +320342,13 @@
    "te_meaning": "మధుసూదనా, ఈ శరీరంలో అధియజ్ఞుడు ఎవరు, ఎలా ఉంటాడు? మనసును అదుపులో ఉంచుకున్నవారు మరణ సమయంలో నిన్ను ఎలా తెలుసుకుంటారు?",
    "en_meaning": "O Madhusudana, how is the entity existing in the sacrifice here in this body, and who is it? And how are You to be known by people of concentrated minds at the time of death?",
    "words": "adhiyajñaḥ (the Lord all sacrificial performances), katham (how), kaḥ (who), atra (here), dehe (in body), asmin (this), madhusūdana (Shree Krishna, the killer of the demon named Madhu), prayāṇa-kāle (at the time of death), cha (and), katham (how), jñeyaḥ (to be known), asi (are (you)), niyata-ātmabhiḥ (by those of steadfast mind)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 1,
    "split": {
     "deva": [
-     "अधियज्ञः कथं कोऽत्र देहेऽस्मिन् मधुसूदन ।",
-     "प्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः ॥ २ ॥"
+     "अधियज्ञः कथं कोऽत्र · देहेऽस्मिन् मधुसूदन ।",
+     "प्रयाणकाले च कथं · ज्ञेयोऽसि नियतात्मभिः ॥ २ ॥"
     ],
     "te": [
      "అధియజ్ఞః కథం కోఽత్ర దేహేఽస్మిన్ మధుసూదన ।",
@@ -320371,8 +320371,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते ।",
-    "भूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः ॥ ३॥"
+    "अक्षरं ब्रह्म परमं · स्वभावोऽध्यात्ममुच्यते ।",
+    "भूत भावोद्भव करः · विसर्गः कर्म संज्ञितः ॥ ३॥"
    ],
    "te": [
     "అక్షరం బ్రహ్మ పరమం స్వభావోఽధ్యాత్మముచ్యతే ।",
@@ -320385,13 +320385,13 @@
    "te_meaning": "శ్రీ భగవానుడు అన్నారు: నాశనం లేనిది (అక్షరం) పరబ్రహ్మం; ప్రతి జీవిలో ఉన్న స్వభావమే అధ్యాత్మం; జీవుల పుట్టుకకు కారణమైన సమర్పణ (సృష్టి కార్యం) కర్మ అని చెప్పబడింది.",
    "en_meaning": "The Immutable is the supreme Brahman; selfhood is said to be the entity present in the individual plane. By action is meant the offerings that bring about the origin of existence of things.\"",
    "words": "akṣaram (indestructible), brahma (Brahman), paramam (the Supreme), svabhāvaḥ (nature), adhyātmam (one’s own self), uchyate (is called), bhūta-bhāva-udbhava-karaḥ (Actions pertaining to the material personality of living beings, and its development), visargaḥ (creation), karma (fruitive activities), sanjñitaḥ (are called)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 2,
    "split": {
     "deva": [
-     "अक्षरं ब्रह्म परमं स्वभावोऽध्यात्मम् उच्यते ।",
-     "भूत भावोद्भव करो विसर्गः कर्म संज्ञितः ॥ ३ ॥"
+     "अक्षरं ब्रह्म परमं · स्वभावोऽध्यात्मम् उच्यते ।",
+     "भूत भावोद्भव करः · विसर्गः कर्म संज्ञितः ॥ ३ ॥"
     ],
     "te": [
      "అక్షరం బ్రహ్మ పరమం స్వభావోఽధ్యాత్మమ్ ఉచ్యతే ।",
@@ -320414,8 +320414,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अधिभूतं क्षरो भावः पुरुषश्चाधिदैवतम् ।",
-    "अधियज्ञोऽहमेवात्र देहे देहभृतां वर ॥ ४॥"
+    "अधिभूतं  क्षरो  भावः · पुरुष श्चाधि दैवतम् ।",
+    "अधियज्ञोऽहमेवात्र · देहे  देहभृतां  वर ॥ ४॥"
    ],
    "te": [
     "అధి-భూతం క్షరో భావః పురుషశ్-చాధిదైవతమ్ ।",
@@ -320428,13 +320428,13 @@
    "te_meaning": "దేహధారులలో శ్రేష్ఠుడా, నశించే పదార్థమే అధిభూతం; పురుషుడే (విశ్వ పురుషుడు) అధిదైవం; ఈ శరీరంలో అధియజ్ఞుడను నేనే.",
    "en_meaning": "That which exists in the physical plane is the mutable entity, and what exists in the divine plane is the Person. O best among the embodied beings, I Myself am the entity that exists in the sacrifice within this body.",
    "words": "adhibhūtam (the ever changing physical manifestation), kṣaraḥ (perishable), bhāvaḥ (nature), puruṣaḥ (the cosmic personality of God, encompassing the material creation), cha (and), adhidaivatam (the Lord of the celestial gods), adhiyajñaḥ (the Lord of all sacrifices), aham (I), eva (certainly), atra (here), dehe (in the body), deha-bhṛtām (of the embodied), vara (O best)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 3,
    "split": {
     "deva": [
-     "अधिभूतं क्षरो भावः पुरुषश् चाधिदैवतम् ।",
-     "अधियज्ञोऽहम् एवात्र देहे देहभृतां वर ॥ ४ ॥"
+     "अधिभूतं क्षरो भावः · पुरुष श् चाधि दैवतम् ।",
+     "अधियज्ञोऽहम् एवात्र · देहे देहभृतां वर ॥ ४ ॥"
     ],
     "te": [
      "అధిభూతం క్షరో భావః పురుషశ్ చాధిదైవతమ్ ।",
@@ -320457,8 +320457,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम् ।",
-    "यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥ ५॥"
+    "अन्तकाले  च  मामेव · स्मरन् मुक्त्वा  कलेवरम् ।",
+    "यः प्रयाति स  मद् भावं · याति नास्त्यत्र संशयः ॥ ५॥"
    ],
    "te": [
     "అంత-కాలే చ మామేవ స్మరన్-ముక్త్వా కలేవరమ్ ।",
@@ -320471,13 +320471,13 @@
    "te_meaning": "మరణ సమయంలో నన్నే తలచుకుంటూ శరీరం వదిలి వెళ్ళేవాడు నా స్వరూపాన్నే పొందుతాడు; ఇందులో సందేహం లేదు.",
    "en_meaning": "And at the time of death, anyone who departs, giving up the body while thinking of Me alone, attains My state; there is no doubt about this.",
    "words": "anta-kāle (at the time of death), cha (and), mām (me), eva (alone), smaran (remembering), muktvā (relinquish), kalevaram (the body), yaḥ (who), prayāti (goes), saḥ (he), mat-bhāvam (Godlike nature), yāti (achieves), na (no), asti (there is), atra (here), sanśayaḥ (doubt)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 4,
    "split": {
     "deva": [
-     "अन्तकाले च माम् एव स्मरन् मुक्त्वा कलेवरम् ।",
-     "यः प्रयाति स मद् भावं याति नास्त्यत्र संशयः ॥ ५ ॥"
+     "अन्तकाले च माम् एव · स्मरन् मुक्त्वा कलेवरम् ।",
+     "यः प्रयाति स मद् भावं · याति नास्त्यत्र संशयः ॥ ५ ॥"
     ],
     "te": [
      "అంతకాలే చ మామ్ ఏవ స్మరన్ ముక్త్వా కలేవరమ్ ।",
@@ -320500,8 +320500,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् ।",
-    "तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥ ६॥"
+    "यं यं वापि स्मरन् भावं · त्यजत्यन्ते कलेवरम् ।",
+    "तं तमेवैति कौन्तेय · सदा  तद् भाव भावितः ॥ ६॥"
    ],
    "te": [
     "యం యం వాపి స్మరన్-భావం త్యజత్యంతే కలేవరమ్ ।",
@@ -320514,13 +320514,13 @@
    "te_meaning": "కౌంతేయా, చివరి సమయంలో ఏ భావాన్ని తలచుకుంటూ శరీరం వదులుతాడో, ఎల్లప్పుడూ ఆ భావంలోనే మునిగి ఉన్నవాడు ఆ భావాన్నే పొందుతాడు.",
    "en_meaning": "O son of Kunti, thinking of any entity, whichever it may be, one gives up the body at the end; he attains that very one, having been always engrossed in its thought.",
    "words": "yam yam (whatever), vā (or), api (even), smaran (remembering), bhāvam (remembrance), tyajati (gives up), ante (in the end), kalevaram (the body), tam (to that), tam (to that), eva (certainly), eti (gets), kaunteya (Arjun, the son of Kunti), sadā (always), tat (that), bhāva-bhāvitaḥ (absorbed in contemplation)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 5,
    "split": {
     "deva": [
-     "यं यं वापि स्मरन् भावं त्यजत्यन्ते कलेवरम् ।",
-     "तं तम् एवैति कौन्तेय सदा तद् भावभावितः ॥ ६ ॥"
+     "यं यं वापि स्मरन् भावं · त्यजत्यन्ते कलेवरम् ।",
+     "तं तम् एवैति कौन्तेय · सदा तद् भाव भावितः ॥ ६ ॥"
     ],
     "te": [
      "యం యం వాపి స్మరన్ భావం త్యజత్యంతే కలేవరమ్ ।",
@@ -320543,8 +320543,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च ।",
-    "मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम् ॥ ७॥"
+    "तस्मात् सर्वेषु  कालेषु · माम् अनुस्मर  युध्य  च ।",
+    "मय्यर्पित मनो बुद्धिः · मामेवैष्यस्य संशयम् ॥ ७॥"
    ],
    "te": [
     "తస్మాత్-సర్వేషు కాలేషు మామనుస్మర యుధ్య చ ।",
@@ -320557,13 +320557,13 @@
    "te_meaning": "కాబట్టి ఎల్లప్పుడూ నన్ను తలచుకుంటూ యుద్ధం చేయి. మనసును, బుద్ధిని నాకే అర్పిస్తే నువ్వు నన్నే పొందుతావు; ఇందులో సందేహం లేదు.",
    "en_meaning": "Therefore, think of Me at all times and fight; there is no doubt that by dedicating your mind and intellect to Me, you will attain only Me.",
    "words": "tasmāt (therefore), sarveṣu (in all), kāleṣu (times), mām (me), anusmara (remember), yudhya (fight), cha (and), mayi (to me), arpita (surrender), manaḥ (mind), buddhiḥ (intellect), mām (to me), eva (surely), eṣyasi (you shall attain), asanśayaḥ (without a doubt)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 6,
    "split": {
     "deva": [
-     "तस्मात् सर्वेषु कालेषु माम् अनुस्मर युध्य च ।",
-     "मय्यर्पित मनो बुद्धिर् माम् एवैष्यस्यसंशयम् ॥ ७ ॥"
+     "तस्मात् सर्वेषु कालेषु · माम् अनुस्मर युध्य च ।",
+     "मय्यर्पित मनो बुद्धिः · माम् एवैष्यस्य संशयम् ॥ ७ ॥"
     ],
     "te": [
      "తస్మాత్ సర్వేషు కాలేషు మామ్ అనుస్మర యుధ్య చ ।",
@@ -320586,8 +320586,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अभ्यासयोगयुक्तेन चेतसा नान्यगामिना ।",
-    "परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ॥ ८॥"
+    "अभ्यास योग युक्तेन · चेतसा  नान्य गामिना ।",
+    "परमं पुरुषं दिव्यं · याति  पार्थानु चिन्तयन् ॥ ८॥"
    ],
    "te": [
     "అభ్యాస-యోగ-యుక్తేన చేతసా నాన్య-గామినా ।",
@@ -320600,13 +320600,13 @@
    "te_meaning": "పార్థా, అభ్యాస యోగంలో నిమగ్నమై, వేరే దేని వైపూ మళ్ళని మనసుతో ధ్యానించేవాడు దివ్యమైన పరమ పురుషుడిని పొందుతాడు.",
    "en_meaning": "O son of Prtha, by meditating with a mind engaged in the yoga of practice and not straying away to anything else, one reaches the supreme Person existing in the effulgent region.",
    "words": "abhyāsa-yoga (by practice of yog), yuktena (being constantly engaged in remembrance), chetasā (by the mind), na anya-gāminā (without deviating), paramam puruṣam (the Supreme Divine Personality), divyam (divine), yāti (one attains), pārtha (Arjun, the son of Pritha), anuchintayan (constant remembrance)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 7,
    "split": {
     "deva": [
-     "अभ्यास योग युक्तेन चेतसा नान्यगामिना ।",
-     "परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ॥ ८ ॥"
+     "अभ्यास योग युक्तेन · चेतसा नान्य गामिना ।",
+     "परमं पुरुषं दिव्यं · याति पार्थानु चिन्तयन् ॥ ८ ॥"
     ],
     "te": [
      "అభ్యాస యోగ యుక్తేన చేతసా నాన్యగామినా ।",
@@ -320629,8 +320629,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "कविं पुराणमनुशासितार मणोरणीयांसमनुस्मरेद्यः ।",
-    "सर्वस्य धातारमचिन्त्यरूप मादित्यवर्णं तमसः परस्तात् ॥ ९॥"
+    "कविं  पुराणम् अनुशासितारम् ·· अणोरणीयां समनुस्मरेद्यः ।",
+    "सर्वस्य  धातारम् अचिन्त्य रूपम् ·· आदित्य वर्णं  तमसः  परस्तात् ॥ ९॥"
    ],
    "te": [
     "కవిం పురాణమనుశాసితార మణోరణీయాంసమనుస్మరేద్-యః ।",
@@ -320643,13 +320643,13 @@
    "te_meaning": "సర్వజ్ఞుడు, పురాతనుడు, అందరినీ పాలించేవాడు, సూక్ష్మం కంటే సూక్ష్మమైనవాడు, అన్నింటినీ నిలబెట్టేవాడు, ఊహకు అందని రూపం గలవాడు, సూర్యునిలా ప్రకాశించేవాడు, చీకటికి అతీతుడు అయిన ఆయనను ధ్యానించేవాడు,",
    "en_meaning": "He who meditates on the Omniscient, the Ancient, the Ruler, subtler than the subtle, the Ordainer of everything, of inconceivable form, effulgent like the sun, and beyond darkness—he attains the Supreme Person.",
    "words": "kavim (poet), purāṇam (ancient), anuśāsitāram (the controller), aṇoḥ (than the atom), aṇīyānsam (smaller), anusmaret (always remembers), yaḥ (who), sarvasya (of everything), dhātāram (the support), achintya (inconceivable), rūpam (divine form), āditya-varṇam (effulgent like the sun), tamasaḥ (to the darkness of ignorance), parastāt (beyond)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 8,
    "split": {
     "deva": [
-     "कविं पुराणम् अनुशासितार म् अणोर् अणीयांसम् अनुस्मरेद् यः ।",
-     "सर्वस्य धातारम् अचिन्त्य रूप म् आदित्य वर्णं तमसः परस्तात् ॥ ९ ॥"
+     "कविं पुराणम् अनुशासितारम् ·· अणोर् अणीयां सम् अनुस्मरेद् यः ।",
+     "सर्वस्य धातारम् अचिन्त्य रूपम् ·· आदित्य वर्णं तमसः परस्तात् ॥ ९ ॥"
     ],
     "te": [
      "కవిం పురాణమ్ అనుశాసితార మ్ అణోర్ అణీయాంసమ్ అనుస్మరేద్ యః ।",
@@ -320672,8 +320672,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "प्रयाणकाले मनसाऽचलेन भक्त्या युक्तो योगबलेन चैव ।",
-    "भ्रुवोर्मध्ये प्राणमावेश्य सम्यक् स तं परं पुरुषमुपैति दिव्यम् ॥ १०॥"
+    "प्रयाणकाले मनसाऽचलेन ·· भक्त्या युक्तो योगबलेन चैव ।",
+    "भ्रुवोर् मध्ये प्राणमावेश्य सम्यक् ·· स तं परं  पुरुषम् उपैति  दिव्यम् ॥ १०॥"
    ],
    "te": [
     "ప్రయాణ-కాలే మనసాఽచలేన భక్త్యా యుక్తో యోగ-బలేన చైవ ।",
@@ -320686,13 +320686,13 @@
    "te_meaning": "మరణ సమయంలో చలించని మనసుతో, భక్తితో, యోగ బలంతో ప్రాణాన్ని కనుబొమ్మల మధ్య సరిగ్గా నిలిపి, ఆ దివ్యమైన పరమ పురుషుడిని పొందుతాడు.",
    "en_meaning": "At the time of death, having fully fixed the Prana (vital force) between the eyebrows with an unwavering mind, and being imbued with devotion as well as the strength of concentration, he reaches that resplendent Supreme Person.",
    "words": "prayāṇa-kāle (at the time of death), manasā (mind), achalena (steadily), bhaktyā (remembering with great devotion), yuktaḥ (united), yoga-balena (through the power of yog), cha (and), eva (certainly), bhruvoḥ (the two eyebrows), madhye (between), prāṇam (life airs), āveśya (fixing), samyak (completely), saḥ (he), tam (him), param puruṣam (the Supreme Divine Lord), upaiti (attains), divyam (divine)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 9,
    "split": {
     "deva": [
-     "प्रयाणकाले मनसाऽचलेन भक्त्या युक्तो योगबलेन चैव ।",
-     "भ्रुवोर् मध्ये प्राणम् आवेश्य सम्यक् स तं परं पुरुषम् उपैति दिव्यम् ॥ १० ॥"
+     "प्रयाणकाले मनसाऽचलेन ·· भक्त्या युक्तो योगबलेन चैव ।",
+     "भ्रुवोर् मध्ये प्राणम् आवेश्य सम्यक् ·· स तं परं पुरुषम् उपैति दिव्यम् ॥ १० ॥"
     ],
     "te": [
      "ప్రయాణకాలే మనసాఽచలేన భక్త్యా యుక్తో యోగబలేన చైవ ।",
@@ -320715,8 +320715,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यदक्षरं वेदविदो वदन्ति विशन्ति यद्यतयो वीतरागाः ।",
-    "यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण प्रवक्ष्ये ॥ ११॥"
+    "यदक्षरं वेदविदो वदन्ति ·· विशन्ति  यद् यतयो  वीतरागाः ।",
+    "यदिच्छन्तो ब्रह्मचर्यं चरन्ति ·· तत्ते पदं संग्रहेण प्रवक्ष्ये ॥ ११॥"
    ],
    "te": [
     "యదక్షరం వేద-విదో వదంతి విశంతి యద్-యతయో వీత-రాగాః ।",
@@ -320729,13 +320729,13 @@
    "te_meaning": "వేదం తెలిసినవారు దేనిని అక్షరం (నాశనం లేనిది) అంటారో, ఆసక్తి లేని యతులు దేనిలో ప్రవేశిస్తారో, దేనిని కోరి బ్రహ్మచర్యం ఆచరిస్తారో, ఆ స్థానాన్ని నీకు క్లుప్తంగా చెబుతాను.",
    "en_meaning": "I will briefly tell you about that immutable Goal which the knowers of the Vedas declare; those who are diligent, free from attachment, and aspire for it, enter into it. People practice celibacy for it.",
    "words": "yat (which), akṣaram (Imperishable), veda-vidaḥ (scholars of the Vedas), vadanti (describe), viśanti (enter), yat (which), yatayaḥ (great ascetics), vīta-rāgāḥ (free from attachment), yat (which), ichchhantaḥ (desiring), brahmacharyam (celibacy), charanti (practice), tat (that), te (to you), padam (goal), saṅgraheṇa (briefly), pravakṣye (I shall explain)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 10,
    "split": {
     "deva": [
-     "यद् अक्षरं वेदविदो वदन्ति विशन्ति यद् यतयो वीतरागाः ।",
-     "यद् इच्छन्तो ब्रह्मचर्यं चरन्ति तत् ते पदं संग्रहेण प्रवक्ष्ये ॥ ११ ॥"
+     "यद् अक्षरं वेदविदो वदन्ति ·· विशन्ति यद् यतयो वीतरागाः ।",
+     "यद् इच्छन्तो ब्रह्मचर्यं चरन्ति ·· तत् ते पदं संग्रहेण प्रवक्ष्ये ॥ ११ ॥"
     ],
     "te": [
      "యద్ అక్షరం వేదవిదో వదంతి విశంతి యద్ యతయో వీతరాగాః ।",
@@ -320758,8 +320758,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च ।",
-    "मूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम् ॥ १२॥"
+    "सर्व द्वाराणि  संयम्य · मनो हृदि निरुध्य च ।",
+    "मूर्ध्न्या धायात्मनः  प्राणम् · आस्थितो  योग धारणाम् ॥ १२॥"
    ],
    "te": [
     "సర్వ-ద్వారాణి సంయమ్య మనో హృది నిరుధ్య చ ।",
@@ -320772,13 +320772,13 @@
    "te_meaning": "ఇంద్రియ ద్వారాలన్నింటినీ అదుపులో ఉంచి, మనసును హృదయంలో నిలిపి, తన ప్రాణాన్ని తలలో నిలిపి, యోగ ధారణలో స్థిరంగా ఉండి,",
    "en_meaning": "Having controlled all the senses, confined the mind in the heart, and fixed his own vital force in the head, he should remain firm in yoga.",
    "words": "sarva-dvārāṇi (all gates), sanyamya (restraining), manaḥ (the mind), hṛdi (in the heart region), nirudhya (confining), cha (and), mūrdhni (in the head), ādhāya (establish), ātmanaḥ (of the self), prāṇam (the life breath), āsthitaḥ (situated (in)), yoga-dhāraṇām (the yogic concentration)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 11,
    "split": {
     "deva": [
-     "सर्व द्वाराणि संयम्य मनो हृदि निरुध्य च ।",
-     "मूर्ध्न्याधायात्मनः प्राणम् आस्थितो योगधारणाम् ॥ १२ ॥"
+     "सर्व द्वाराणि संयम्य · मनो हृदि निरुध्य च ।",
+     "मूर्ध्न्या धायात्मनः प्राणम् · आस्थितो योग धारणाम् ॥ १२ ॥"
     ],
     "te": [
      "సర్వ ద్వారాణి సంయమ్య మనో హృది నిరుధ్య చ ।",
@@ -320801,8 +320801,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन् ।",
-    "यः प्रयाति त्यजन्देहं स याति परमां गतिम् ॥ १३॥"
+    "ओमित्येकाक्षरं ब्रह्म · व्याहरन् माम् अनुस्मरन् ।",
+    "यः  प्रयाति  त्यजन् देहं · स याति परमां गतिम् ॥ १३॥"
    ],
    "te": [
     "ఓమిత్యేకాక్షరం బ్రహ్మ వ్యాహరన్-మామనుస్మరన్ ।",
@@ -320815,13 +320815,13 @@
    "te_meaning": "బ్రహ్మ స్వరూపమైన “ఓం” అనే ఏకాక్షరాన్ని ఉచ్చరిస్తూ, నన్ను తలచుకుంటూ శరీరం వదిలి వెళ్ళేవాడు పరమ గతిని పొందుతాడు.",
    "en_meaning": "He who departs, leaving the body while uttering the single syllable, \"Om,\" which is Brahman, and thinking of Me, attains the supreme Goal.",
    "words": "om (sacred syllable representing the formless aspect of God), iti (thus), eka-akṣaram (one syllabled), brahma (the Absolute Truth), vyāharan (chanting), mām (me (Shree Krishna)), anusmaran (remembering), yaḥ (who), prayāti (departs), tyajan (quitting), deham (the body), saḥ (he), yāti (attains), paramām (the supreme), gatim (goal)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 12,
    "split": {
     "deva": [
-     "ओमित्येकाक्षरं ब्रह्म व्याहरन् माम् अनुस्मरन् ।",
-     "यः प्रयाति त्यजन् देहं स याति परमां गतिम् ॥ १३ ॥"
+     "ओमित्येकाक्षरं ब्रह्म · व्याहरन् माम् अनुस्मरन् ।",
+     "यः प्रयाति त्यजन् देहं · स याति परमां गतिम् ॥ १३ ॥"
     ],
     "te": [
      "ఓమిత్యేకాక్షరం బ్రహ్మ వ్యాహరన్ మామ్ అనుస్మరన్ ।",
@@ -320844,8 +320844,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अनन्यचेताः सततं यो मां स्मरति नित्यशः ।",
-    "तस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ॥ १४॥"
+    "अनन्यचेताः सततं · यो मां स्मरति नित्यशः ।",
+    "तस्याहं सुलभः पार्थ · नित्य युक्तस्य  योगिनः ॥ १४॥"
    ],
    "te": [
     "అనన్య-చేతాః సతతం యో మాం స్మరతి నిత్యశః ।",
@@ -320858,13 +320858,13 @@
    "te_meaning": "పార్థా, వేరే ఆలోచన లేని మనసుతో ఎల్లప్పుడూ నిరంతరంగా నన్ను తలచుకునే, నాలో నిలిచిన యోగికి నేను సులభంగా లభిస్తాను.",
    "en_meaning": "O son of Prtha, to that yogi of constant concentration and single-minded attention, who remembers Me uninterruptedly and for a long time, I am easily attained.",
    "words": "ananya-chetāḥ (without deviation of the mind), satatam (always), yaḥ (who), mām (me), smarati (remembers), nityaśaḥ (regularly), tasya (to him), aham (I), su-labhaḥ (easily attainable), pārtha (Arjun, the son of Pritha), nitya (constantly), yuktasya (engaged), yoginaḥ (of the yogis)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 13,
    "split": {
     "deva": [
-     "अनन्यचेताः सततं यो मां स्मरति नित्यशः ।",
-     "तस्याहं सुलभः पार्थ नित्य युक्तस्य योगिनः ॥ १४ ॥"
+     "अनन्यचेताः सततं · यो मां स्मरति नित्यशः ।",
+     "तस्याहं सुलभः पार्थ · नित्य युक्तस्य योगिनः ॥ १४ ॥"
     ],
     "te": [
      "అనన్యచేతాః సతతం యో మాం స్మరతి నిత్యశః ।",
@@ -320887,8 +320887,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।",
-    "नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥ १५॥"
+    "मामुपेत्य पुनर्जन्म · दुःखालयम् अशाश्वतम्।",
+    "नाप्नुवन्ति महात्मानः · संसिद्धिं परमां गताः ॥ १५॥"
    ],
    "te": [
     "మాముపేత్య పునర్-జన్మ దుఃఖాలయమశాశ్వతమ్ ।",
@@ -320901,13 +320901,13 @@
    "te_meaning": "నన్ను పొందిన మహాత్ములు పరమ సిద్ధిని పొందారు; వారు దుఃఖాలకు నిలయమైన, శాశ్వతం కాని పునర్జన్మను మళ్ళీ పొందరు.",
    "en_meaning": "As a result of reaching Me, the exalted ones who have attained the highest perfection do not get rebirth, which is an abode of sorrows and is impermanent.",
    "words": "mām (me), upetya (having attained), punaḥ (again), janma (birth), duḥkha-ālayam (place full of miseries), aśāśvatam (temporary), na (never), āpnuvanti (attain), mahā-ātmānaḥ (the great souls), sansiddhim (perfection), paramām (highest), gatāḥ (having achieved)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 14,
    "split": {
     "deva": [
-     "माम् उपेत्य पुनर् जन्म दुःखालयम् अशाश्वतम् ।",
-     "नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥ १५ ॥"
+     "माम् उपेत्य पुनर् जन्म · दुःखालयम् अशाश्वतम् ।",
+     "नाप्नुवन्ति महात्मानः · संसिद्धिं परमां गताः ॥ १५ ॥"
     ],
     "te": [
      "మామ్ ఉపేత్య పునర్ జన్మ దుఃఖాలయమ్ అశాశ్వతమ్ ।",
@@ -320930,8 +320930,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।",
-    "मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥ १६॥"
+    "आ ब्रह्म भुवनाल्लोकाः · पुनरावर्तिनोऽर्जुन ।",
+    "मामुपेत्य तु कौन्तेय · पुनर्जन्म न विद्यते ॥ १६॥"
    ],
    "te": [
     "ఆ-బ్రహ్మ-భువనాల్-లోకాః పునరావర్తినోఽర్జున ।",
@@ -320944,13 +320944,13 @@
    "te_meaning": "అర్జునా, బ్రహ్మలోకంతో సహా అన్ని లోకాలూ తిరిగి రావడానికి లోబడినవే. కానీ కౌంతేయా, నన్ను పొందినవానికి పునర్జన్మ లేదు.",
    "en_meaning": "O Arjuna, all the worlds together with the world of Brahma are subject to return. But, O son of Kunti, there is no return after reaching Me.",
    "words": "ā-brahma-bhuvanāt (up to the abode of Brahma), lokāḥ (worlds), punaḥ āvartinaḥ (subject to rebirth), arjuna (Arjun), mām (mine), upetya (having attained), tu (but), kaunteya (Arjun, the son of Kunti), punaḥ janma (rebirth), na (never), vidyate (is)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 15,
    "split": {
     "deva": [
-     "आ ब्रह्म भुवनाल् लोकाः पुनर् आवर्तिनोऽर्जुन ।",
-     "माम् उपेत्य तु कौन्तेय पुनर् जन्म न विद्यते ॥ १६ ॥"
+     "आ ब्रह्म भुवनाल् लोकाः · पुनर् आवर्तिनोऽर्जुन ।",
+     "माम् उपेत्य तु कौन्तेय · पुनर् जन्म न विद्यते ॥ १६ ॥"
     ],
     "te": [
      "ఆ బ్రహ్మ భువనాల్ లోకాః పునర్ ఆవర్తినోఽర్జున ।",
@@ -320973,8 +320973,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुः ।",
-    "रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः ॥ १७॥"
+    "सहस्र युग पर्यन्तम् · अहर् यद् ब्रह्मणो  विदुः ।",
+    "रात्रिं  युग सहस्रान्तां · तेऽहो रात्र विदो  जनाः ॥ १७॥"
    ],
    "te": [
     "సహస్ర-యుగ-పర్యంతమహర్-యద్-బ్రహ్మణో విదుః ।",
@@ -320987,13 +320987,13 @@
    "te_meaning": "వెయ్యి యుగాలతో ముగిసే బ్రహ్మదేవుని పగలును, వెయ్యి యుగాలతో ముగిసే ఆయన రాత్రిని తెలుసుకున్నవారే పగలు రాత్రుల తత్త్వం తెలిసినవారు.",
    "en_meaning": "Those people who know what day and night are, know the day of Brahma which ends in a thousand yugas, and His night which also ends in a thousand yugas.",
    "words": "sahasra (one thousand), yuga (age), paryantam (until), ahaḥ (one day), yat (which), brahmaṇaḥ (of Brahma), viduḥ (know), rātrim (night), yuga-sahasra-antām (lasts one thousand yugas), te (they), ahaḥ-rātra-vidaḥ (those who know his day and night), janāḥ (people)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 16,
    "split": {
     "deva": [
-     "सहस्र युग पर्यन्तम् अहर् यद् ब्रह्मणो विदुः ।",
-     "रात्रिं युग सहस्रान्तां तेऽहो रात्र विदो जनाः ॥ १७ ॥"
+     "सहस्र युग पर्यन्तम् · अहर् यद् ब्रह्मणो विदुः ।",
+     "रात्रिं युग सहस्रान्तां · तेऽहो रात्र विदो जनाः ॥ १७ ॥"
     ],
     "te": [
      "సహస్ర యుగ పర్యంతమ్ అహర్ యద్ బ్రహ్మణో విదుః ।",
@@ -321016,8 +321016,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अव्यक्ताद्व्यक्तयः सर्वाः प्रभवन्त्यहरागमे ।",
-    "रात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञके ॥ १८॥"
+    "अव्यक्ताद् व्यक्तयः  सर्वाः · प्रभवन्त्यह रागमे ।",
+    "रात्र्यागमे प्रलीयन्ते · तत्रैवाव्यक्त संज्ञके ॥ १८॥"
    ],
    "te": [
     "అవ్యక్తాద్-వ్యక్తయః సర్వాః ప్రభవంత్యహరాగమే ।",
@@ -321030,13 +321030,13 @@
    "te_meaning": "పగలు మొదలైనప్పుడు అవ్యక్తం నుండి వ్యక్తమైనవన్నీ పుడతాయి; రాత్రి వచ్చినప్పుడు అవ్యక్తం అని పిలువబడే దానిలోనే లయమవుతాయి.",
    "en_meaning": "With the coming of day, all manifested things emerge from the Unmanifest, and when night comes, they merge into that which is called the Unmanifested.",
    "words": "avyaktāt (from the unmanifested), vyaktayaḥ (the manifested), sarvāḥ (all), prabhavanti (emanate), ahaḥ-āgame (at the advent of Brahma’s day), rātri-āgame (at the fall of Brahma’s night), pralīyante (they dissolve), tatra (into that), eva (certainly), avyakta-sanjñake (in that which is called the unmanifest)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 17,
    "split": {
     "deva": [
-     "अव्यक्ताद् व्यक्तयः सर्वाः प्रभवन्त्यहर् आगमे ।",
-     "रात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्त संज्ञके ॥ १८ ॥"
+     "अव्यक्ताद् व्यक्तयः सर्वाः · प्रभवन्त्यह र् आगमे ।",
+     "रात्र्यागमे प्रलीयन्ते · तत्रैवाव्यक्त संज्ञके ॥ १८ ॥"
     ],
     "te": [
      "అవ్యక్తాద్ వ్యక్తయః సర్వాః ప్రభవంత్యహర్ ఆగమే ।",
@@ -321059,8 +321059,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते ।",
-    "रात्र्यागमेऽवशः पार्थ प्रभवत्यहरागमे ॥ १९॥"
+    "भूतग्रामः स एवायं · भूत्वा भूत्वा प्रलीयते ।",
+    "रात्र्यागमेऽवशः पार्थ  · प्रभवत्यह रागमे ॥ १९॥"
    ],
    "te": [
     "భూత-గ్రామః స ఏవాయం భూత్వా భూత్వా ప్రలీయతే ।",
@@ -321073,13 +321073,13 @@
    "te_meaning": "పార్థా, అదే జీవుల సమూహం మళ్ళీ మళ్ళీ పుడుతూ, రాత్రి రాగానే తనంతట తానే లయమవుతుంది; పగలు రాగానే మళ్ళీ పుడుతుంది.",
    "en_meaning": "O son of Prtha, after being born again and again, that very multitude of beings disappears of its own accord at the approach of night. It comes to life again at the approach of day.",
    "words": "bhūta-grāmaḥ (the multitude of beings), saḥ (these), eva (certainly), ayam (this), bhūtvā bhūtvā (repeatedly taking birth), pralīyate (dissolves), rātri-āgame (with the advent of night), avaśaḥ (helpless), pārtha (Arjun, the son of Pritha), prabhavati (become manifest), ahaḥ-āgame (with the advent of day)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 18,
    "split": {
     "deva": [
-     "भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते ।",
-     "रात्र्यागमेऽवशः पार्थ प्रभवत्यहर् आगमे ॥ १९ ॥"
+     "भूतग्रामः स एवायं · भूत्वा भूत्वा प्रलीयते ।",
+     "रात्र्यागमेऽवशः पार्थ · प्रभवत्यह र् आगमे ॥ १९ ॥"
     ],
     "te": [
      "భూతగ్రామః స ఏవాయం భూత్వా భూత్వా ప్రలీయతే ।",
@@ -321102,8 +321102,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः ।",
-    "यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ २०॥"
+    "परस् तस्मात्तु भावोऽन्योऽ  ·  व्यक्तोऽव्यक्तात् सनातनः ।",
+    "यः स सर्वेषु भूतेषु · नश्यत्सु न विनश्यति ॥ २०॥"
    ],
    "te": [
     "పరస్-తస్మాత్-తు భావోఽన్యోఽవ్యక్తోఽవ్యక్తాత్-సనాతనః ।",
@@ -321116,13 +321116,13 @@
    "te_meaning": "కానీ ఆ అవ్యక్తానికి అతీతంగా మరొక శాశ్వతమైన అవ్యక్త తత్త్వం ఉంది; అన్ని జీవులూ నశించినా అది నశించదు.",
    "en_meaning": "But distinct from that Unmanifested is the other eternal, unmanifest Reality, who does not get destroyed when all beings are destroyed.",
    "words": "paraḥ (transcendental), tasmāt (than that), tu (but), bhāvaḥ (creation), anyaḥ (another), avyaktaḥ (unmanifest), avyaktāt (to the unmanifest), sanātanaḥ (eternal), yaḥ (who), saḥ (that), sarveṣu (all), bhūteṣu (in beings), naśyatsu (cease to exist), na (never), vinaśyati (is annihilated)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 19,
    "split": {
     "deva": [
-     "परस् तस्मात् तु भावोऽन्योऽव्यक्तोऽव्यक्तात् सनातनः ।",
-     "यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ २० ॥"
+     "परस् तस्मात् तु भावोऽन्योऽ · व्यक्तोऽव्यक्तात् सनातनः ।",
+     "यः स सर्वेषु भूतेषु · नश्यत्सु न विनश्यति ॥ २० ॥"
     ],
     "te": [
      "పరస్ తస్మాత్ తు భావోఽన్యోఽవ్యక్తోఽవ్యక్తాత్ సనాతనః ।",
@@ -321145,8 +321145,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।",
-    "यं प्राप्य न निवर्तन्ते तद्धाम परमं मम ॥ २१॥"
+    "अव्यक्तोऽक्षर  इत्युक्तः  · तमाहुः परमां गतिम् ।",
+    "यं प्राप्य न निवर्तन्ते · तद्धाम परमं मम ॥ २१॥"
    ],
    "te": [
     "అవ్యక్తోఽక్షర ఇత్యుక్తస్-తమాహుః పరమాం గతిమ్ ।",
@@ -321159,13 +321159,13 @@
    "te_meaning": "ఆ అవ్యక్తాన్నే అక్షరం అని, పరమ గతి అని చెబుతారు. దేనిని పొందిన తర్వాత తిరిగి రారో, అదే నా పరమ ధామం.",
    "en_meaning": "They call Him who has been mentioned as the Unmanifested, the Immutable, the supreme Goal. That is the supreme abode of Mine, from which they do not return once they reach it.",
    "words": "avyaktaḥ (unmanifest), akṣaraḥ (imperishable), iti (thus), uktaḥ (is said), tam (that), āhuḥ (is called), paramām (the supreme), gatim (destination), yam (which), prāpya (having reached), na (never), nivartante (come back), tat (that), dhāma (abode), paramam (the supreme), mama (my)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 20,
    "split": {
     "deva": [
-     "अव्यक्तोऽक्षर इत्युक्तस् तम् आहुः परमां गतिम् ।",
-     "यं प्राप्य न निवर्तन्ते तद् धाम परमं मम ॥ २१ ॥"
+     "अव्यक्तोऽक्षर इत्युक्तः · तम् आहुः परमां गतिम् ।",
+     "यं प्राप्य न निवर्तन्ते · तद् धाम परमं मम ॥ २१ ॥"
     ],
     "te": [
      "అవ్యక్తోఽక్షర ఇత్యుక్తస్ తమ్ ఆహుః పరమాం గతిమ్ ।",
@@ -321188,8 +321188,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया ।",
-    "यस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम् ॥ २२॥"
+    "पुरुषः स परः पार्थ · भक्त्या  लभ्यस् त्वनन्यया  ।",
+    "यस्यान्तःस्थानि भूतानि · येन सर्वमिदं ततम् ॥ २२॥"
    ],
    "te": [
     "పురుషః స పరః పార్థ భక్త్యా లభ్యస్-త్వనన్యయా ।",
@@ -321202,13 +321202,13 @@
    "te_meaning": "పార్థా, ఏ పరమ పురుషునిలో అన్ని జీవులూ ఉన్నాయో, ఎవరితో ఇదంతా వ్యాపించి ఉందో, ఆయనను ఏకైక భక్తితోనే పొందవచ్చు.",
    "en_meaning": "O son of Prtha, that supreme Person—in whom all beings are included and by whom all this is pervaded—is, indeed, reached through one-pointed devotion.",
    "words": "puruṣaḥ (the Supreme Divine Personality), saḥ (he), paraḥ (greatest), pārtha (Arjun, the son of Pritha), bhaktyā (through devotion), labhyaḥ (is attainable), tu (indeed), ananyayā (without another), yasya (of whom), antaḥ-sthāni (situated within), bhūtāni (beings), yena (by whom), sarvam (all), idam (this), tatam (is pervaded)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 21,
    "split": {
     "deva": [
-     "पुरुषः स परः पार्थ भक्त्या लभ्यस् त्वनन्यया ।",
-     "यस्यान्तः स्थानि भूतानि येन सर्वम् इदं ततम् ॥ २२ ॥"
+     "पुरुषः स परः पार्थ · भक्त्या लभ्यस् त्वनन्यया ।",
+     "यस्यान्तः स्थानि भूतानि · येन सर्वम् इदं ततम् ॥ २२ ॥"
     ],
     "te": [
      "పురుషః స పరః పార్థ భక్త్యా లభ్యస్ త్వనన్యయా ।",
@@ -321231,8 +321231,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः ।",
-    "प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ ॥ २३॥"
+    "यत्र  काले  त्वनावृत्तिम् · आवृत्तिं चैव योगिनः ।",
+    "प्रयाता यान्ति तं कालं · वक्ष्यामि भरतर्षभ ॥ २३॥"
    ],
    "te": [
     "యత్ర కాలే త్వనావృత్తిమావృత్తిం చైవ యోగినః ।",
@@ -321245,13 +321245,13 @@
    "te_meaning": "భరతశ్రేష్ఠా, ఏ కాలంలో శరీరం వదిలిన యోగులు తిరిగి రాని స్థితిని, ఏ కాలంలో వదిలినవారు తిరిగి వచ్చే స్థితిని పొందుతారో ఆ కాలాన్ని చెబుతాను.",
    "en_meaning": "O best of the Bharata dynasty, I shall now speak of that time by which the yogis depart and attain the State of Non-return, and also the State of Return.",
    "words": "yatra (where), kāle (time), tu (certainly), anāvṛttim (no return), āvṛttim (return), cha (and), eva (certainly), yoginaḥ (a yogi), prayātāḥ (having departed), yānti (attain), tam (that), kālam (time), vakṣyāmi (I shall describe), bharata-ṛṣabha (Arjun, the best of the Bharatas)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 22,
    "split": {
     "deva": [
-     "यत्र काले त्वनावृत्तिम् आवृत्तिं चैव योगिनः ।",
-     "प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ ॥ २३ ॥"
+     "यत्र काले त्वनावृत्तिम् · आवृत्तिं चैव योगिनः ।",
+     "प्रयाता यान्ति तं कालं · वक्ष्यामि भरतर्षभ ॥ २३ ॥"
     ],
     "te": [
      "యత్ర కాలే త్వనావృత్తిమ్ ఆవృత్తిం చైవ యోగినః ।",
@@ -321274,8 +321274,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम् ।",
-    "तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः ॥ २४॥"
+    "अग्निर् ज्योतिर् अहः  शुक्लः · षण्मासा उत्तरायणम् ।",
+    "तत्र प्रयाता गच्छन्ति · ब्रह्म ब्रह्मविदो जनाः ॥ २४॥"
    ],
    "te": [
     "అగ్నిర్-జ్యోతిరహః శుక్లః షణ్-మాసా ఉత్తరాయణమ్ ।",
@@ -321288,13 +321288,13 @@
    "te_meaning": "అగ్ని, వెలుగు, పగలు, శుక్ల పక్షం, ఉత్తరాయణంలోని ఆరు నెలలు — ఈ మార్గంలో వెళ్ళే బ్రహ్మజ్ఞానులు మరణించిన తర్వాత బ్రహ్మాన్ని పొందుతారు.",
    "en_meaning": "Fire, light, daytime, the bright fortnight, the six months of the northern solstice—by following this path, persons who are knowers of Brahman attain Brahman when they die.",
    "words": "agniḥ (fire), jyotiḥ (light), ahaḥ (day), śuklaḥ (the bright fortnight of the moon), ṣaṭ-māsāḥ (six months), uttara-ayanam (the sun’s northern course), tatra (there), prayātāḥ (departed), gachchhanti (go), brahma (Brahman), brahma-vidaḥ (those who know the Brahman), janāḥ (persons)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 23,
    "split": {
     "deva": [
-     "अग्निर् ज्योतिर् अहः शुक्लः षण् मासा उत्तरायणम् ।",
-     "तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः ॥ २४ ॥"
+     "अग्निर् ज्योतिर् अहः शुक्लः · षण् मासा उत्तरायणम् ।",
+     "तत्र प्रयाता गच्छन्ति · ब्रह्म ब्रह्मविदो जनाः ॥ २४ ॥"
     ],
     "te": [
      "అగ్నిర్ జ్యోతిర్ అహః శుక్లః షణ్ మాసా ఉత్తరాయణమ్ ।",
@@ -321317,8 +321317,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम् ।",
-    "तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते ॥ २५॥"
+    "धूमो रात्रिस्तथा कृष्णः · षण्मासा दक्षिणायनम् ।",
+    "तत्र चान्द्रमसं ज्योतिः · योगी प्राप्य निवर्तते ॥ २५॥"
    ],
    "te": [
     "ధూమో రాత్రిస్-తథా కృష్ణః షణ్-మాసా దక్షిణాయనమ్ ।",
@@ -321331,13 +321331,13 @@
    "te_meaning": "పొగ, రాత్రి, కృష్ణ పక్షం, దక్షిణాయనంలోని ఆరు నెలలు — ఈ మార్గంలో వెళ్ళిన యోగి చంద్ర లోకపు వెలుగును పొంది తిరిగి వస్తాడు.",
    "en_meaning": "Following this Path, the yogi, having reached the lunar light, returns, smoke, night, as also the dark fortnight and the six months of the Southern solstice.",
    "words": "dhūmaḥ (smoke), rātriḥ (night), tathā (and), kṛṣṇaḥ (the dark fortnight of the moon), ṣaṭ-māsāḥ (six months), dakṣiṇa-ayanam (the sun’s southern course), tatra (there), chāndra-masam (lunar), jyotiḥ (light), yogī (a yogi), prāpya (attain), nivartate (comes back)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 24,
    "split": {
     "deva": [
-     "धूमो रात्रिस् तथा कृष्णः षण् मासा दक्षिणायनम् ।",
-     "तत्र चान्द्रमसं ज्योतिर् योगी प्राप्य निवर्तते ॥ २५ ॥"
+     "धूमो रात्रिस् तथा कृष्णः · षण् मासा दक्षिणायनम् ।",
+     "तत्र चान्द्रमसं ज्योतिः · योगी प्राप्य निवर्तते ॥ २५ ॥"
     ],
     "te": [
      "ధూమో రాత్రిస్ తథా కృష్ణః షణ్ మాసా దక్షిణాయనమ్ ।",
@@ -321360,8 +321360,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते ।",
-    "एकया यात्यनावृत्तिमन्ययाऽऽवर्तते पुनः ॥ २६॥"
+    "शुक्लकृष्णे गती ह्येते · जगतः शाश्वते मते ।",
+    "एकया यात्यनावृत्तिम् · अन्ययाऽऽवर्तते पुनः ॥ २६॥"
    ],
    "te": [
     "శుక్ల-కృష్ణే గతీ హ్యేతే జగతః శాశ్వతే మతే ।",
@@ -321374,13 +321374,13 @@
    "te_meaning": "లోకంలోని ఈ శుక్ల (తెల్లని), కృష్ణ (నల్లని) మార్గాలు శాశ్వతమైనవిగా భావించబడతాయి. ఒకదానితో తిరిగి రాని స్థితిని, మరొకదానితో మళ్ళీ తిరిగి వచ్చే స్థితిని పొందుతారు.",
    "en_meaning": "These two paths of the world, which are white and black, are indeed considered eternal. Through one, a person goes to the state of non-return; through the other, they return again.",
    "words": "śukla (bright), kṛṣṇe (dark), gatī (paths), hi (certainly), ete (these), jagataḥ (of the material world), śāśvate (eternal), mate (opinion), ekayā (by one), yāti (goes), anāvṛttim (to non return), anyayā (by the other), āvartate (comes back), punaḥ (again)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 25,
    "split": {
     "deva": [
-     "शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते ।",
-     "एकया यात्यनावृत्तिम् अन्ययाऽऽवर्तते पुनः ॥ २६ ॥"
+     "शुक्लकृष्णे गती ह्येते · जगतः शाश्वते मते ।",
+     "एकया यात्यनावृत्तिम् · अन्ययाऽऽवर्तते पुनः ॥ २६ ॥"
     ],
     "te": [
      "శుక్లకృష్ణే గతీ హ్యేతే జగతః శాశ్వతే మతే ।",
@@ -321403,8 +321403,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "नैते सृती पार्थ जानन्योगी मुह्यति कश्चन ।",
-    "तस्मात्सर्वेषु कालेषु योगयुक्तो भवार्जुन ॥ २७॥"
+    "नैते सृती पार्थ जानन् · योगी मुह्यति कश्चन ।",
+    "तस्मात्सर्वेषु कालेषु · योगयुक्तो भवार्जुन ॥ २७॥"
    ],
    "te": [
     "నైతే సృతీ పార్థ జానన్-యోగీ ముహ్యతి కశ్చన ।",
@@ -321417,13 +321417,13 @@
    "te_meaning": "పార్థా, ఈ రెండు మార్గాలను తెలుసుకున్న ఏ యోగీ మోహపడడు. కాబట్టి అర్జునా, ఎల్లప్పుడూ యోగంలో నిలిచి ఉండు.",
    "en_meaning": "O son of Prtha, no yogi—one steadfast in meditation—whosoever has known these two courses becomes deluded. Therefore, O Arjuna, be steadfast in yoga at all times.",
    "words": "na (never), ete (these two), sṛtī (paths), pārtha (Arjun, the son of Pritha), jānan (knowing), yogī (a yogi), muhyati (bewildered), kaśchana (any), tasmāt (therefore), sarveṣu kāleṣu (always), yoga-yuktaḥ (situated in Yog), bhava (be), arjuna (Arjun)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 26,
    "split": {
     "deva": [
-     "नैते सृती पार्थ जानन् योगी मुह्यति कश्चन ।",
-     "तस्मात् सर्वेषु कालेषु योगयुक्तो भवार्जुन ॥ २७ ॥"
+     "नैते सृती पार्थ जानन् · योगी मुह्यति कश्चन ।",
+     "तस्मात् सर्वेषु कालेषु · योगयुक्तो भवार्जुन ॥ २७ ॥"
     ],
     "te": [
      "నైతే సృతీ పార్థ జానన్ యోగీ ముహ్యతి కశ్చన ।",
@@ -321446,8 +321446,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "वेदेषु यज्ञेषु तपःसु चैव दानेषु यत्पुण्यफलं प्रदिष्टम् ।",
-    "अत्येति तत्सर्वमिदं विदित्वा योगी परं स्थानमुपैति चाद्यम् ॥ २८॥"
+    "वेदेषु यज्ञेषु तपःसु चैव ·· दानेषु  यत् पुण्यफलं  प्रदिष्टम् ।",
+    "अत्येति  तत् सर्वमिदं  विदित्वा ·· योगी परं  स्थानम् उपैति  चाद्यम् ॥ २८॥"
    ],
    "te": [
     "వేదేషు యజ్ఞేషు తపఃసు చైవ దానేషు యత్-పుణ్య-ఫలం ప్రదిష్టమ్ ।",
@@ -321460,13 +321460,13 @@
    "te_meaning": "దీనిని తెలుసుకున్న యోగి వేదాలలో, యజ్ఞాలలో, తపస్సులలో, దానాలలో చెప్పబడిన పుణ్యఫలాలన్నింటినీ దాటి, ఆదియైన పరమ స్థానాన్ని పొందుతాడు.",
    "en_meaning": "Having known this, the yogi transcends all the results of righteous deeds declared in the Vedas, sacrifices, austerities, and charities, and reaches the primordial, supreme state.",
    "words": "vedeṣu (in the study of the Vedas), yajñeṣu (in performance of sacrifices), tapaḥsu (in austerities), cha (and), eva (certainly), dāneṣu (in giving charities), yat (which), puṇya-phalam (fruit of merit), pradiṣṭam (is gained), atyeti (surpasses), tat sarvam (all), idam (this), viditvā (having known), yogī (a yogi), param (Supreme), sthānam (Abode), upaiti (achieves), cha (and), ādyam (original)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_08_akshara_brahma_yoga.html",
    "block": 27,
    "split": {
     "deva": [
-     "वेदेषु यज्ञेषु तपःसु चैव दानेषु यत् पुण्यफलं प्रदिष्टम् ।",
-     "अत्येति तत् सर्वम् इदं विदित्वा योगी परं स्थानम् उपैति चाद्यम् ॥ २८ ॥"
+     "वेदेषु यज्ञेषु तपःसु चैव ·· दानेषु यत् पुण्यफलं प्रदिष्टम् ।",
+     "अत्येति तत् सर्वम् इदं विदित्वा ·· योगी परं स्थानम् उपैति चाद्यम् ॥ २८ ॥"
     ],
     "te": [
      "వేదేషు యజ్ఞేషు తపఃసు చైవ దానేషు యత్ పుణ్యఫలం ప్రదిష్టమ్ ।",
@@ -325360,11 +325360,11 @@
    },
    "deva": [
     "पश्यामि देवांस्तव देव देहे सर्वांस्तथा भूतविशेषसङ्घान् ।",
-    "ब्रह्माणमीशं कमलासनस्थ मृषींश्च सर्वानुरगांश्च दिव्यान् ॥ १५॥"
+    "ब्रह्माणमीशं कमलासनस्थमृषींश्च सर्वानुरगांश्च दिव्यान् ॥ १५॥"
    ],
    "te": [
     "పశ్యామి దేవాంస్-తవ దేవ దేహే సర్వాంస్-తథా భూత-విశేష-సంఘాన్ ।",
-    "బ్రహ్మాణమీశం కమలాసన-స్థ మృషీంశ్-చ సర్వానురగాంశ్-చ దివ్యాన్ ॥ 15 ॥"
+    "బ్రహ్మాణమీశం కమలాసన-స్థమృషీంశ్-చ సర్వానురగాంశ్-చ దివ్యాన్ ॥ 15 ॥"
    ],
    "iast": [
     "paśyāmi devāns tava deva dehe |",
@@ -325379,11 +325379,11 @@
    "split": {
     "deva": [
      "पश्यामि देवांस् तव देव देहे सर्वांस् तथा भूत विशेष सङ्घान् ।",
-     "ब्रह्माणम् ईशं कमलासन स्थ म् ऋषींश् च सर्वान् उरगांश् च दिव्यान् ॥ १५ ॥"
+     "ब्रह्माणम् ईशं कमलासन स्थम् ऋषींश् च सर्वान् उरगांश् च दिव्यान् ॥ १५ ॥"
     ],
     "te": [
      "పశ్యామి దేవాంస్ తవ దేవ దేహే సర్వాంస్ తథా భూత విశేష సంఘాన్ ।",
-     "బ్రహ్మాణమ్ ఈశం కమలాసన స్థ మ్ ఋషీంశ్ చ సర్వాన్ ఉరగాంశ్ చ దివ్యాన్ ॥ 15 ॥"
+     "బ్రహ్మాణమ్ ఈశం కమలాసన స్థమ్ ఋషీంశ్ చ సర్వాన్ ఉరగాంశ్ చ దివ్యాన్ ॥ 15 ॥"
     ],
     "iast": [
      "paśyāmi devāns tava deva dehe |",
@@ -330652,7 +330652,7 @@
     "छन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित् ॥ १॥"
    ],
    "te": [
-    "ఊర్ధ్వమూలమధఃశాఖం - అశ్వత్థం ప్రాహురవ్యయమ్ ।",
+    "ఊర్ధ్వమూలమ్ అధఃశాఖం - అశ్వత్థం ప్రాహుర్ అవ్యయమ్ ।",
     "ఛందాంసి యస్య పర్ణాని - యస్తం వేద స వేదవిత్ ॥ 1 ॥"
    ],
    "iast": [
@@ -330671,7 +330671,7 @@
      "छन्दांसि यस्य पर्णानि यस् तं वेद स वेदवित् ॥ १ ॥"
     ],
     "te": [
-     "ఊర్ధ్వమూలమ్ అధఃశాఖం - అశ్వత్థం ప్రాహుర్ అవ్యయమ్ ।",
+     "ఊర్ధ్వమూలమ్ అధఃశాఖం - అశ్వత్థం ప్రాహుర్ అవ్యయమ్ ।",
      "ఛందాంసి యస్య పర్ణాని - యస్ తం వేద స వేదవిత్ ॥ 1 ॥"
     ],
     "iast": [
@@ -330695,7 +330695,7 @@
     "अधश्च मूलान्यनुसन्ततानि कर्मानुबन्धीनि मनुष्यलोके ॥ २॥"
    ],
    "te": [
-    "అధశ్చోర్ధ్వం ప్రసృతాస్తస్య శాఖాః - గుణప్రవృద్ధా విషయప్రవాలాః ।",
+    "అధశ్చోర్ధ్వం ప్రసృతాస్ తస్య శాఖాః - గుణప్రవృద్ధా విషయప్రవాలాః ।",
     "అధశ్చ మూలాన్యనుసంతతాని - కర్మానుబంధీని మనుష్యలోకే ॥ 2 ॥"
    ],
    "iast": [
@@ -330714,7 +330714,7 @@
      "अधश्च मूलान्य् अनुसन्ततानि कर्मानुबन्धीनि मनुष्यलोके ॥ २ ॥"
     ],
     "te": [
-     "అధశ్చోర్ధ్వం ప్రసృతాస్ తస్య శాఖాః - గుణ ప్రవృద్ధా విషయ ప్రవాలాః ।",
+     "అధశ్చోర్ధ్వం ప్రసృతాస్ తస్య శాఖాః - గుణ ప్రవృద్ధా విషయ ప్రవాలాః ।",
      "అధశ్చ మూలాన్య్ అనుసంతతాని - కర్మానుబంధీని మనుష్యలోకే ॥ 2 ॥"
     ],
     "iast": [
@@ -330738,8 +330738,8 @@
     "अश्वत्थमेनं सुविरूढमूल मसङ्गशस्त्रेण दृढेन छित्त्वा ॥ ३॥"
    ],
    "te": [
-    "న రూపమస్యేహ తథోపలభ్యతే - నాంతో న చాదిర్న చ సంప్రతిష్ఠా ।",
-    "అశ్వత్థమేనం సువిరూఢమూలం - మసంగశస్త్రేణ దృఢేన ఛిత్త్వా ॥ 3 ॥"
+    "న రూపమ్ అస్యేహ తథోపలభ్యతే - నాంతో న చాదిర్ న చ సంప్రతిష్ఠా ।",
+    "అశ్వత్థమేనం సువిరూఢమూలం - అసంగశస్త్రేణ దృఢేన ఛిత్త్వా ॥ 3 ॥"
    ],
    "iast": [
     "na rūpam asyeha tathopalabhyate |",
@@ -330757,8 +330757,8 @@
      "अश्वत्थम् एनं सु विरूढ मूल म् असङ्ग शस्त्रेण दृढेन छित्त्वा ॥ ३ ॥"
     ],
     "te": [
-     "న రూపమ్ అస్యేహ తథోపలభ్యతే - నాంతో న చాదిర్ న చ సంప్రతిష్ఠా ।",
-     "అశ్వత్థమ్ ఏనం సు విరూఢ మూలం - మ్ అసంగ శస్త్రేణ దృఢేన ఛిత్త్వా ॥ 3 ॥"
+     "న రూపమ్ అస్యేహ తథోపలభ్యతే - నాంతో న చాదిర్ న చ సంప్రతిష్ఠా ।",
+     "అశ్వత్థమ్ ఏనం సు విరూఢ మూలం - అసంగ శస్త్రేణ దృఢేన ఛిత్త్వా ॥ 3 ॥"
     ],
     "iast": [
      "na rūpam asyeha tathopalabhyate |",
@@ -330825,7 +330825,7 @@
    ],
    "te": [
     "నిర్మానమోహా జితసంగదోషాః - అధ్యాత్మనిత్యా వినివృత్తకామాః ।",
-    "ద్వంద్వైర్విముక్తాః సుఖదుఃఖసంజ్ఞైః - గచ్ఛంత్యమూఢాః పదమవ్యయం తత్ ॥ 5 ॥"
+    "ద్వంద్వైర్ విముక్తాః సుఖదుఃఖసంజ్ఞైః - గచ్ఛంత్యమూఢాః పదమవ్యయం తత్ ॥ 5 ॥"
    ],
    "iast": [
     "nirmāna-mohā jita-saṅga-doṣā |",
@@ -330844,7 +330844,7 @@
     ],
     "te": [
      "నిర్మానమోహా జిత సంగ దోషాః - అధ్యాత్మ నిత్యా వినివృత్త కామాః ।",
-     "ద్వంద్వైర్ విముక్తాః సుఖ దుఃఖ సంజ్ఞైః - గచ్ఛంత్య్ అమూఢాః పదమ్ అవ్యయం తత్ ॥ 5 ॥"
+     "ద్వంద్వైర్ విముక్తాః సుఖ దుఃఖ సంజ్ఞైః - గచ్ఛంత్య్ అమూఢాః పదమ్ అవ్యయం తత్ ॥ 5 ॥"
     ],
     "iast": [
      "nirmāna-mohā jita saṅga doṣā |",
@@ -330867,7 +330867,7 @@
     "यद्गत्वा न निवर्तन्ते तद्धाम परमं मम ॥ ६॥"
    ],
    "te": [
-    "న తద్భాసయతే సూర్యః - న శశాంకో న పావకః ।",
+    "న తద్ భాసయతే సూర్యః - న శశాంకో న పావకః ।",
     "యద్గత్వా న నివర్తంతే - తద్ధామ పరమం మమ ॥ 6 ॥"
    ],
    "iast": [
@@ -330886,7 +330886,7 @@
      "यद् गत्वा न निवर्तन्ते तद् धाम परमं मम ॥ ६ ॥"
     ],
     "te": [
-     "న తద్ భాసయతే సూర్యః - న శశాంకో న పావకః ।",
+     "న తద్ భాసయతే సూర్యః - న శశాంకో న పావకః ।",
      "యద్ గత్వా న నివర్తంతే - తద్ ధామ పరమం మమ ॥ 6 ॥"
     ],
     "iast": [
