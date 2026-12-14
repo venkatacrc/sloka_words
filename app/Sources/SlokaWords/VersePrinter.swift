@@ -109,7 +109,7 @@ enum VersePrinter {
         let muted = NSColor(white: 0.35, alpha: 1)
 
         let telugu = NSFont(name: "KohinoorTelugu-Medium", size: 13) ?? .systemFont(ofSize: 13, weight: .medium)
-        let deva = NSFont(name: "KohinoorDevanagari-Medium", size: 15) ?? .systemFont(ofSize: 15)
+        let deva = NSFont(name: "NotoSansDevanagari-Medium", size: 15) ?? .systemFont(ofSize: 15)
         let iast = NSFontManager.shared.convert(.systemFont(ofSize: 10), toHaveTrait: .italicFontMask)
         let teSmall = NSFont(name: "KohinoorTelugu-Regular", size: 9.5) ?? .systemFont(ofSize: 9.5)
         let labelFont = NSFont.systemFont(ofSize: 7.5, weight: .medium)
@@ -279,11 +279,12 @@ struct PrintVersesView: View {
     @AppStorage("printEnMeaning") private var enMeaning = true
     @AppStorage("printWords") private var words = false
     @AppStorage("printReviewOnly") private var reviewOnly = false
+    @AppStorage("printEditedOnly") private var editedOnly = false
     @AppStorage("printSplitTe") private var splitTe = false
     @AppStorage("printSplit") private var splitDeva = false
     @AppStorage("printSplitIast") private var splitIast = false
 
-    private var picked: [Verse] { reviewOnly ? verses.filter { reviewIDs.contains($0.id) } : verses }
+    private var picked: [Verse] { verses.filter { (!reviewOnly || reviewIDs.contains($0.id)) && (!editedOnly || $0.edited) } }
     private var options: PrintOptions {
         PrintOptions(te: te, deva: deva, iast: iast, teMeaning: teMeaning, enMeaning: enMeaning, words: words,
                      splitTe: splitTe, splitDeva: splitDeva, splitIast: splitIast)
@@ -311,6 +312,7 @@ struct PrintVersesView: View {
             GroupBox("Verses") {
                 VStack(alignment: .leading, spacing: 6) {
                     Toggle("Only verses marked for review", isOn: $reviewOnly)
+                    Toggle("Only edited verses", isOn: $editedOnly)
                     Text("\(picked.count) verse\(picked.count == 1 ? "" : "s") will be printed")
                         .font(.callout.weight(.medium))
                 }
