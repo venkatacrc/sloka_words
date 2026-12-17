@@ -318995,8 +318995,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मय्यासक्तमनाः पार्थ योगं युञ्जन्मदाश्रयः ।",
-    "असंशयं समग्रं मां यथा ज्ञास्यसि तच्छृणु ॥ १॥"
+    "मय्यासक्तमनाः पार्थ · योगं युञ्जन्मदाश्रयः ।",
+    "असंशयं समग्रं मां · यथा ज्ञास्यसि तच्छृणु ॥ १॥"
    ],
    "te": [
     "మయ్యాసక్త-మనాః పార్థ యోగం యుంజన్-మదాశ్రయః ।",
@@ -319009,13 +319009,13 @@
    "te_meaning": "శ్రీ భగవానుడు అన్నారు: పార్థా, నాపై మనసు నిలిపి, నన్నే ఆశ్రయించి యోగాన్ని అభ్యసిస్తూ, నన్ను సందేహం లేకుండా పూర్తిగా ఎలా తెలుసుకుంటావో విను.",
    "en_meaning": "O Partha, hear how, with your mind fixed on Me, practicing the Yoga of Meditation and taking refuge in Me, you will certainly and fully know Me.",
    "words": "mayi (to me), āsakta-manāḥ (with the mind attached), pārtha (Arjun, the son of Pritha), yogam (bhakti yog), yuñjan (practicing), mat-āśrayaḥ (surrendering to me), asanśayam (free from doubt), samagram (completely), mām (me), yathā (how), jñāsyasi (you shall know), tat (that), śṛṇu (listen)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 0,
    "split": {
     "deva": [
-     "मय्यासक्त मनाः पार्थ योगं युञ्जन् मद् आश्रयः ।",
-     "असंशयं समग्रं मां यथा ज्ञास्यसि तच् छृणु ॥ १ ॥"
+     "मय्यासक्त मनाः पार्थ · योगं युञ्जन् मद् आश्रयः ।",
+     "असंशयं समग्रं मां · यथा ज्ञास्यसि तच् छृणु ॥ १ ॥"
     ],
     "te": [
      "మయ్యాసక్త మనాః పార్థ యోగం యుంజన్ మద్ ఆశ్రయః ।",
@@ -319038,8 +319038,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ज्ञानं तेऽहं सविज्ञानमिदं वक्ष्याम्यशेषतः ।",
-    "यज्ज्ञात्वा नेह भूयोऽन्यज्ज्ञातव्यमवशिष्यते ॥ २॥"
+    "ज्ञानं तेऽहं सविज्ञानम् · इदं वक्ष्याम्यशेषतः ।",
+    "यज्ज्ञात्वा नेह भूयोऽन्यत् · ज्ञातव्यमवशिष्यते ॥ २॥"
    ],
    "te": [
     "జ్ఞానం తేఽహం స-విజ్ఞానమిదం వక్ష్యామ్యశేషతః ।",
@@ -319052,13 +319052,13 @@
    "te_meaning": "అనుభవంతో కూడిన ఈ జ్ఞానాన్ని నీకు పూర్తిగా చెబుతాను; దీనిని తెలుసుకున్న తర్వాత ఈ లోకంలో తెలుసుకోవలసినది ఇంకేమీ మిగలదు.",
    "en_meaning": "I shall tell you in detail of this Knowledge, which is combined with realization, after experiencing which there remains nothing else here to be known.",
    "words": "jñānam (knowledge), te (unto you), aham (I), sa (with), vijñānam (wisdom), idam (this), vakṣyāmi (shall reveal), aśeṣataḥ (in full), yat (which), jñātvā (having known), na (not), iha (in this world), bhūyaḥ (further), anyat (anything else), jñātavyam (to be known), avaśiṣyate (remains)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 1,
    "split": {
     "deva": [
-     "ज्ञानं तेऽहं सविज्ञानम् इदं वक्ष्याम्यशेषतः ।",
-     "यज् ज्ञात्वा नेह भूयोऽन्यज् ज्ञातव्यम् अवशिष्यते ॥ २ ॥"
+     "ज्ञानं तेऽहं सविज्ञानम् · इदं वक्ष्याम्यशेषतः ।",
+     "यज् ज्ञात्वा नेह भूयोऽन्यत् · ज्ञातव्यम् अवशिष्यते ॥ २ ॥"
     ],
     "te": [
      "జ్ఞానం తేఽహం సవిజ్ఞానమ్ ఇదం వక్ష్యామ్యశేషతః ।",
@@ -319081,8 +319081,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मनुष्याणां सहस्रेषु कश्चिद्यतति सिद्धये ।",
-    "यततामपि सिद्धानां कश्चिन्मां वेत्ति तत्त्वतः ॥ ३॥"
+    "मनुष्याणां सहस्रेषु · कश्चिद्यतति सिद्धये ।",
+    "यततामपि सिद्धानां · कश्चिन्मां वेत्ति तत्त्वतः ॥ ३॥"
    ],
    "te": [
     "మనుష్యాణాం సహస్రేషు కశ్చిద్-యతతి సిద్ధయే ।",
@@ -319095,13 +319095,13 @@
    "te_meaning": "వేలాది మనుషులలో ఎవరో ఒక్కరు సిద్ధి కోసం ప్రయత్నిస్తారు. ప్రయత్నించి సిద్ధి పొందినవారిలో కూడా ఎవరో ఒక్కరే నన్ను నిజంగా తెలుసుకుంటారు.",
    "en_meaning": "Among thousands of men, a rare one endeavors for perfection. Even among the perfected ones who are diligent, one perchance knows Me in truth.",
    "words": "manuṣyāṇām (of men), sahasreṣu (out of many thousands), kaśchit (someone), yatati (strives), siddhaye (for perfection), yatatām (of those who strive), api (even), siddhānām (of those who have achieved perfection), kaśchit (someone), mām (me), vetti (knows), tattvataḥ (in truth)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 2,
    "split": {
     "deva": [
-     "मनुष्याणां सहस्रेषु कश्चिद् यतति सिद्धये ।",
-     "यतताम् अपि सिद्धानां कश्चिन् मां वेत्ति तत्त्वतः ॥ ३ ॥"
+     "मनुष्याणां सहस्रेषु · कश्चिद् यतति सिद्धये ।",
+     "यतताम् अपि सिद्धानां · कश्चिन् मां वेत्ति तत्त्वतः ॥ ३ ॥"
     ],
     "te": [
      "మనుష్యాణాం సహస్రేషు కశ్చిద్ యతతి సిద్ధయే ।",
@@ -319124,8 +319124,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च ।",
-    "अहङ्कार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥ ४॥"
+    "भूमिरापोऽनलो वायुः · खं मनो बुद्धिरेव च ।",
+    "अहङ्कार इतीयं मे · भिन्ना प्रकृतिरष्टधा ॥ ४॥"
    ],
    "te": [
     "భూమిరాపోఽనలో వాయుః ఖం మనో బుద్ధిరేవ చ ।",
@@ -319138,13 +319138,13 @@
    "te_meaning": "భూమి, నీరు, అగ్ని, గాలి, ఆకాశం, మనసు, బుద్ధి, అహంకారం — ఇలా నా ప్రకృతి ఎనిమిది విధాలుగా విభజించబడింది.",
    "en_meaning": "This Prakrti of Mine is divided eightfold thus: earth, water, fire, air, space, mind, intellect, and egoism.",
    "words": "bhūmiḥ (earth), āpaḥ (water), analaḥ (fire), vāyuḥ (air), kham (space), manaḥ (mind), buddhiḥ (intellect), eva (certainly), cha (and), ahankāraḥ (ego), iti (thus), iyam (all these), me (my), bhinnā (divisions), prakṛtiḥ (material energy), aṣṭadhā (eightfold)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 3,
    "split": {
     "deva": [
-     "भूमिर् आपोऽनलो वायुः खं मनो बुद्धिर् एव च ।",
-     "अहङ्कार इतीयं मे भिन्ना प्रकृतिर् अष्टधा ॥ ४ ॥"
+     "भूमिर् आपोऽनलो वायुः · खं मनो बुद्धिर् एव च ।",
+     "अहङ्कार इतीयं मे · भिन्ना प्रकृतिर् अष्टधा ॥ ४ ॥"
     ],
     "te": [
      "భూమిర్ ఆపోఽనలో వాయుః ఖం మనో బుద్ధిర్ ఏవ చ ।",
@@ -319167,8 +319167,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अपरेयमितस्त्वन्यां प्रकृतिं विद्धि मे पराम् ।",
-    "जीवभूतां महाबाहो ययेदं धार्यते जगत् ॥ ५॥"
+    "अपरेयमितस्त्वन्यां · प्रकृतिं विद्धि मे पराम् ।",
+    "जीवभूतां महाबाहो · ययेदं धार्यते जगत् ॥ ५॥"
    ],
    "te": [
     "అపరేయమితస్-త్వన్యాం ప్రకృతిం విద్ధి మే పరామ్ ।",
@@ -319181,13 +319181,13 @@
    "te_meaning": "మహాబాహూ, ఇది నా అపరా (తక్కువ) ప్రకృతి. దీనికంటే వేరైన, జీవరూపంలో ఉండి ఈ లోకాన్ని నిలబెడుతున్న నా పరా (ఉన్నతమైన) ప్రకృతిని తెలుసుకో.",
    "en_meaning": "O mighty-armed one, this is the inferior Prakrti. Know the other Prakrti of Mine, which is however higher than this, which has taken the form of individual souls, and by which this world is upheld.",
    "words": "aparā (inferior), iyam (this), itaḥ (besides this), tu (but), anyām (another), prakṛtim (energy), viddhi (know), me (my), parām (superior), jīva-bhūtām (living beings), mahā-bāho (mighty-armed one), yayā (by whom), idam (this), dhāryate (the basis), jagat (the material world)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 4,
    "split": {
     "deva": [
-     "अपरेयम् इतस् त्वन्यां प्रकृतिं विद्धि मे पराम् ।",
-     "जीवभूतां महाबाहो ययेदं धार्यते जगत् ॥ ५ ॥"
+     "अपरेयम् इतस् त्वन्यां · प्रकृतिं विद्धि मे पराम् ।",
+     "जीवभूतां महाबाहो · ययेदं धार्यते जगत् ॥ ५ ॥"
     ],
     "te": [
      "అపరేయమ్ ఇతస్ త్వన్యాం ప్రకృతిం విద్ధి మే పరామ్ ।",
@@ -319210,8 +319210,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "एतद्योनीनि भूतानि सर्वाणीत्युपधारय ।",
-    "अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा ॥ ६॥"
+    "एतद्योनीनि भूतानि · सर्वाणीत्युपधारय ।",
+    "अहं कृत्स्नस्य जगतः · प्रभवः प्रलयस्तथा ॥ ६॥"
    ],
    "te": [
     "ఏతద్-యోనీని భూతాని సర్వాణీత్యుపధారయ ।",
@@ -319224,13 +319224,13 @@
    "te_meaning": "అన్ని జీవులూ ఈ రెండు ప్రకృతుల నుండే పుడతాయని తెలుసుకో. మొత్తం విశ్వానికి పుట్టుకకూ, లయానికీ నేనే కారణం.",
    "en_meaning": "Understand thus that all things—sentient and insentient—have these as their source. I am the origin as well as the end of the entire universe.",
    "words": "etat yonīni (these two (energies) are the source of), bhūtāni (living beings), sarvāṇi (all), iti (that), upadhāraya (know), aham (I), kṛtsnasya (entire), jagataḥ (creation), prabhavaḥ (the source), pralayaḥ (dissolution), tathā (and)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 5,
    "split": {
     "deva": [
-     "एतद् योनीनि भूतानि सर्वाणीत्युपधारय ।",
-     "अहं कृत्स्नस्य जगतः प्रभवः प्रलयस् तथा ॥ ६ ॥"
+     "एतद् योनीनि भूतानि · सर्वाणीत्युपधारय ।",
+     "अहं कृत्स्नस्य जगतः · प्रभवः प्रलयस् तथा ॥ ६ ॥"
     ],
     "te": [
      "ఏతద్ యోనీని భూతాని సర్వాణీత్యుపధారయ ।",
@@ -319253,8 +319253,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मत्तः परतरं नान्यत्किञ्चिदस्ति धनञ्जय ।",
-    "मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव ॥ ७॥"
+    "मत्तः परतरं नान्यत् · किञ्चिदस्ति धनञ्जय ।",
+    "मयि सर्वमिदं प्रोतं · सूत्रे मणिगणा इव ॥ ७॥"
    ],
    "te": [
     "మత్తః పరతరం నాన్యత్-కించిదస్తి ధనంజయ ।",
@@ -319267,13 +319267,13 @@
    "te_meaning": "ధనంజయా, నాకంటే గొప్పది వేరేదీ లేదు. దారంలో ముత్యాలు గుచ్చినట్లు ఇదంతా నాలోనే గుచ్చబడి ఉంది.",
    "en_meaning": "O Dhananjaya, there is nothing else higher than Myself. All this is strung on Me like pearls on a string.",
    "words": "mattaḥ (than me), para-taram (superior), na (not), anyat kiñchit (anything else), asti (there is), dhanañjaya (Arjun, conqueror of wealth), mayi (in me), sarvam (all), idam (which we see), protam (is strung), sūtre (on a thread), maṇi-gaṇāḥ (beads), iva (like)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 6,
    "split": {
     "deva": [
-     "मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय ।",
-     "मयि सर्वम् इदं प्रोतं सूत्रे मणिगणा इव ॥ ७ ॥"
+     "मत्तः परतरं नान्यत् · किञ्चिद् अस्ति धनञ्जय ।",
+     "मयि सर्वम् इदं प्रोतं · सूत्रे मणिगणा इव ॥ ७ ॥"
     ],
     "te": [
      "మత్తః పరతరం నాన్యత్ కించిద్ అస్తి ధనంజయ ।",
@@ -319296,8 +319296,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "रसोऽहमप्सु कौन्तेय प्रभास्मि शशिसूर्ययोः ।",
-    "प्रणवः सर्ववेदेषु शब्दः खे पौरुषं नृषु ॥ ८॥"
+    "रसोऽहमप्सु कौन्तेय · प्रभास्मि शशिसूर्ययोः ।",
+    "प्रणवः सर्ववेदेषु · शब्दः खे पौरुषं नृषु ॥ ८॥"
    ],
    "te": [
     "రసోఽహమప్సు కౌంతేయ ప్రభాస్మి శశి-సూర్యయోః ।",
@@ -319310,13 +319310,13 @@
    "te_meaning": "కౌంతేయా, నీటిలో రుచిని నేను, చంద్ర సూర్యులలో కాంతిని నేను, వేదాలన్నింటిలో ఓంకారాన్ని నేను, ఆకాశంలో శబ్దాన్ని నేను, మనుషులలో పౌరుషాన్ని నేను.",
    "en_meaning": "O son of Kunti, I am the taste of water, I am the effulgence of the moon and the sun; the letter 'Om' in all the Vedas, the sound in space, and manhood in men.",
    "words": "rasaḥ (taste), aham (I), apsu (in water), kaunteya (Arjun, the son of Kunti), prabhā (the radiance), asmi (I am), śaśi-sūryayoḥ (of the moon and the sun), praṇavaḥ (the sacred syllable Om), sarva (in all), vedeṣu (Vedas), śabdaḥ (sound), khe (in ether), pauruṣam (ability), nṛṣu (in humans)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 7,
    "split": {
     "deva": [
-     "रसोऽहम् अप्सु कौन्तेय प्रभास्मि शशि सूर्ययोः ।",
-     "प्रणवः सर्ववेदेषु शब्दः खे पौरुषं नृषु ॥ ८ ॥"
+     "रसोऽहम् अप्सु कौन्तेय · प्रभास्मि शशि सूर्ययोः ।",
+     "प्रणवः सर्ववेदेषु · शब्दः खे पौरुषं नृषु ॥ ८ ॥"
     ],
     "te": [
      "రసోఽహమ్ అప్సు కౌంతేయ ప్రభాస్మి శశి సూర్యయోః ।",
@@ -319339,8 +319339,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "पुण्यो गन्धः पृथिव्यां च तेजश्चास्मि विभावसौ ।",
-    "जीवनं सर्वभूतेषु तपश्चास्मि तपस्विषु ॥ ९॥"
+    "पुण्यो गन्धः पृथिव्यां च · तेजश्चास्मि विभावसौ ।",
+    "जीवनं सर्वभूतेषु · तपश्चास्मि तपस्विषु ॥ ९॥"
    ],
    "te": [
     "పుణ్యో గంధః పృథివ్యాం చ తేజశ్-చాస్మి విభావసౌ ।",
@@ -319353,13 +319353,13 @@
    "te_meaning": "భూమిలో పవిత్రమైన సువాసనను నేను, అగ్నిలో తేజస్సును నేను, అన్ని జీవులలో ప్రాణాన్ని నేను, తపస్వులలో తపస్సును నేను.",
    "en_meaning": "I am also the sweet fragrance in the earth; I am the brilliance in the fire, and the life in all beings; and I am the austerity of the ascetics.",
    "words": "puṇyaḥ (pure), gandhaḥ (fragrance), pṛthivyām (of the earth), cha (and), tejaḥ (brilliance), cha (and), asmi (I am), vibhāvasau (in the fire), jīvanam (the life-force), sarva (in all), bhūteṣu (beings), tapaḥ (penance), cha (and), asmi (I am), tapasviṣu (of the ascetics)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 8,
    "split": {
     "deva": [
-     "पुण्यो गन्धः पृथिव्यां च तेजश् चास्मि विभावसौ ।",
-     "जीवनं सर्वभूतेषु तपश् चास्मि तपस्विषु ॥ ९ ॥"
+     "पुण्यो गन्धः पृथिव्यां च · तेजश् चास्मि विभावसौ ।",
+     "जीवनं सर्वभूतेषु · तपश् चास्मि तपस्विषु ॥ ९ ॥"
     ],
     "te": [
      "పుణ్యో గంధః పృథివ్యాం చ తేజశ్ చాస్మి విభావసౌ ।",
@@ -319382,8 +319382,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "बीजं मां सर्वभूतानां विद्धि पार्थ सनातनम् ।",
-    "बुद्धिर्बुद्धिमतामस्मि तेजस्तेजस्विनामहम् ॥ १०॥"
+    "बीजं मां सर्वभूतानां · विद्धि पार्थ सनातनम् ।",
+    "बुद्धिर् बुद्धिमतामस्मि · तेजस् तेजस्विनामहम् ॥ १०॥"
    ],
    "te": [
     "బీజం మాం సర్వ-భూతానాం విద్ధి పార్థ సనాతనమ్ ।",
@@ -319396,13 +319396,13 @@
    "te_meaning": "పార్థా, అన్ని జీవులకూ శాశ్వతమైన బీజాన్ని నేనే అని తెలుసుకో. బుద్ధిమంతులలో బుద్ధిని నేను, తేజస్వులలో తేజస్సును నేను.",
    "en_meaning": "O Partha, know Me to be the eternal seed of all beings. I am the intellect of the intelligent, and I am the courage of the courageous.",
    "words": "bījam (the seed), mām (me), sarva-bhūtānām (of all beings), viddhi (know), pārtha (Arjun, the son of Pritha), sanātanam (the eternal), buddhiḥ (intellect), buddhi-matām (of the intelligent), asmi ((I) am), tejaḥ (splendor), tejasvinām (of the splendid), aham (I)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 9,
    "split": {
     "deva": [
-     "बीजं मां सर्व भूतानां विद्धि पार्थ सनातनम् ।",
-     "बुद्धिर् बुद्धिमताम् अस्मि तेजस् तेजस्विनाम् अहम् ॥ १० ॥"
+     "बीजं मां सर्व भूतानां · विद्धि पार्थ सनातनम् ।",
+     "बुद्धिर् बुद्धिमताम् अस्मि · तेजस् तेजस्विनाम् अहम् ॥ १० ॥"
     ],
     "te": [
      "బీజం మాం సర్వ భూతానాం విద్ధి పార్థ సనాతనమ్ ।",
@@ -319425,8 +319425,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "बलं बलवतां चाहं कामरागविवर्जितम् ।",
-    "धर्माविरुद्धो भूतेषु कामोऽस्मि भरतर्षभ ॥ ११॥"
+    "बलं बलवतां चाहं · कामरागविवर्जितम् ।",
+    "धर्माविरुद्धो भूतेषु · कामोऽस्मि भरतर्षभ ॥ ११॥"
    ],
    "te": [
     "బలం బలవతాం చాహం కామ-రాగ-వివర్జితమ్ ।",
@@ -319439,13 +319439,13 @@
    "te_meaning": "బలవంతులలో కోరిక, ఆసక్తి లేని బలాన్ని నేను. భరతశ్రేష్ఠా, జీవులలో ధర్మానికి విరుద్ధం కాని కోరికను నేను.",
    "en_meaning": "And of the strong, I am the strength that is devoid of passion and attachment. Among creatures, I am desire that is not contrary to righteousness, O scion of the Bharata dynasty.",
    "words": "balam (strength), bala-vatām (of the strong), cha (and), aham (I), kāma (desire), rāga (passion), vivarjitam (devoid of), dharma-aviruddhaḥ (not conflicting with dharma), bhūteṣu (in all beings), kāmaḥ (sexual activity), asmi ((I) am), bharata-ṛṣabha (Arjun, the best of the Bharats)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 10,
    "split": {
     "deva": [
-     "बलं बलवतां चाहं काम राग विवर्जितम् ।",
-     "धर्माविरुद्धो भूतेषु कामोऽस्मि भरतर्षभ ॥ ११ ॥"
+     "बलं बलवतां चाहं · काम राग विवर्जितम् ।",
+     "धर्माविरुद्धो भूतेषु · कामोऽस्मि भरतर्षभ ॥ ११ ॥"
     ],
     "te": [
      "బలం బలవతాం చాహం కామ రాగ వివర్జితమ్ ।",
@@ -319468,8 +319468,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ये चैव सात्त्विका भावा राजसास्तामसाश्च ये ।",
-    "मत्त एवेति तान्विद्धि नत्वहं तेषु ते मयि ॥ १२॥"
+    "ये चैव सात्त्विका भावाः · राजसास् तामसाश्च ये ।",
+    "मत्त एवेति तान्विद्धि · न त्वहं तेषु ते मयि ॥ १२॥"
    ],
    "te": [
     "యే చైవ సాత్త్వికా భావా రాజసాస్-తామసాశ్-చ యే ।",
@@ -319482,13 +319482,13 @@
    "te_meaning": "సత్త్వ గుణంతో కూడినవి, రజో తమో గుణాలతో కూడినవి — ఇవన్నీ నా నుండే పుట్టాయని తెలుసుకో. కానీ నేను వాటిలో లేను; అవి నాలో ఉన్నాయి.",
    "en_meaning": "Those things that are made of the quality of sattva, and those things that are made of the quality of rajas and tamas, know them to have sprung from Me alone. However, I am not in them; they are within Me!",
    "words": "ye (whatever), cha (and), eva (certainly), sāttvikāḥ (in the mode of goodness), bhāvāḥ (states of material existence), rājasāḥ (in the mode of passion), tāmasāḥ (in the mode of ignorance), cha (and), ye (whatever), mattaḥ (from me), eva (certainly), iti (thus), tān (those), viddhi (know), na (not), tu (but), aham (I), teṣu (in them), te (they), mayi (in me)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 11,
    "split": {
     "deva": [
-     "ये चैव सात्त्विका भावा राजसास् तामसाश् च ये ।",
-     "मत्त एवेति तान् विद्धि न त्वहं तेषु ते मयि ॥ १२ ॥"
+     "ये चैव सात्त्विका भावाः · राजसास् तामसाश् च ये ।",
+     "मत्त एवेति तान् विद्धि · न त्वहं तेषु ते मयि ॥ १२ ॥"
     ],
     "te": [
      "యే చైవ సాత్త్వికా భావా రాజసాస్ తామసాశ్ చ యే ।",
@@ -319511,8 +319511,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "त्रिभिर्गुणमयैर्भावैरेभिः सर्वमिदं जगत् ।",
-    "मोहितं नाभिजानाति मामेभ्यः परमव्ययम् ॥ १३॥"
+    "त्रिभिर् गुणमयैर् भावैः · एभि सर्वमिदं जगत् ।",
+    "मोहितं नाभिजानाति · मामेभ्यः परमव्ययम् ॥ १३॥"
    ],
    "te": [
     "త్రిభిర్-గుణ-మయైర్-భావైరేభిః సర్వమిదం జగత్ ।",
@@ -319525,13 +319525,13 @@
    "te_meaning": "ఈ మూడు గుణాలతో కూడిన భావాలతో మోహపడిన ఈ లోకమంతా, వాటికి అతీతుడిని, నాశనం లేనివాడిని అయిన నన్ను తెలుసుకోలేకపోతోంది.",
    "en_meaning": "All this world, deluded as it is by these three qualities made of the gunas, does not know Me, who am transcendental to these and undecaying.",
    "words": "tribhiḥ (by three), guṇa-mayaiḥ (consisting of the modes of material nature), bhāvaiḥ (states), ebhiḥ (all these), sarvam (whole), idam (this), jagat (universe), mohitam (deluded), na (not), abhijānāti (know), mām (me), ebhyaḥ (these), param (the supreme), avyayam (imperishable)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 12,
    "split": {
     "deva": [
-     "त्रिभिर् गुणमयैर् भावैर् एभिः सर्वम् इदं जगत् ।",
-     "मोहितं नाभिजानाति मामेभ्यः परम् अव्ययम् ॥ १३ ॥"
+     "त्रिभिर् गुणमयैर् भावैः · एभि सर्वम् इदं जगत् ।",
+     "मोहितं नाभिजानाति · मामेभ्यः परम् अव्ययम् ॥ १३ ॥"
     ],
     "te": [
      "త్రిభిర్ గుణమయైర్ భావైర్ ఏభిః సర్వమ్ ఇదం జగత్ ।",
@@ -319554,8 +319554,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "दैवी ह्येषा गुणमयी मम माया दुरत्यया ।",
-    "मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते ॥ १४॥"
+    "दैवी ह्येषा गुणमयी · मम माया दुरत्यया ।",
+    "मामेव ये प्रपद्यन्ते · मायामेतां तरन्ति ते ॥ १४॥"
    ],
    "te": [
     "దైవీ హ్యేషా గుణ-మయీ మమ మాయా దురత్యయా ।",
@@ -319568,13 +319568,13 @@
    "te_meaning": "గుణాలతో కూడిన ఈ నా దివ్యమైన మాయను దాటడం కష్టం. నన్నే ఆశ్రయించినవారు మాత్రమే ఈ మాయను దాటగలరు.",
    "en_meaning": "Since this divine Maya of Mine, which is constituted by the gunas, is difficult to cross over, those who take refuge in Me alone can transcend this Maya.",
    "words": "daivī (divine), hi (certainly), eṣā (this), guṇa-mayī (consisting of the three modes of nature), mama (my), māyā (one of God’s energies. It that veils God’s true nature from souls who have not yet attained the eligibility for God-realization), duratyayā (very difficult to overcome), mām (unto me), eva (certainly), ye (who), prapadyante (surrender), māyām etām (this Maya), taranti (cross over), te (they)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 13,
    "split": {
     "deva": [
-     "दैवी ह्येषा गुणमयी मम माया दुरत्यया ।",
-     "माम् एव ये प्रपद्यन्ते मायाम् एतां तरन्ति ते ॥ १४ ॥"
+     "दैवी ह्येषा गुणमयी · मम माया दुरत्यया ।",
+     "माम् एव ये प्रपद्यन्ते · मायाम् एतां तरन्ति ते ॥ १४ ॥"
     ],
     "te": [
      "దైవీ హ్యేషా గుణమయీ మమ మాయా దురత్యయా ।",
@@ -319597,8 +319597,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "न मां दुष्कृतिनो मूढाः प्रपद्यन्ते नराधमाः ।",
-    "माययापहृतज्ञाना आसुरं भावमाश्रिताः ॥ १५॥"
+    "न मां दुष्कृतिनो मूढाः · प्रपद्यन्ते नराधमाः ।",
+    "माययापहृतज्ञानाः · आसुरं भावमाश्रिताः ॥ १५॥"
    ],
    "te": [
     "న మాం దుష్కృతినో మూఢాః ప్రపద్యంతే నరాధమాః ।",
@@ -319611,13 +319611,13 @@
    "te_meaning": "మూఢులు, దుష్కర్మలు చేసేవారు, మనుషులలో అధములు, మాయ వల్ల జ్ఞానం కోల్పోయినవారు, అసుర స్వభావాన్ని ఆశ్రయించినవారు నన్ను ఆశ్రయించరు.",
    "en_meaning": "The foolish evildoers, who are the most depraved among men, who are deprived of their wisdom by Maya, and who resort to demonic ways, do not take refuge in Me.",
    "words": "na (not), mām (unto me), duṣkṛtinaḥ (the evil doers), mūḍhāḥ (the ignorant), prapadyante (surrender), nara-adhamāḥ (one who lazily follows one’s lower nature), māyayā (by God’s material energy), apahṛta jñānāḥ (those with deluded intellect), āsuram (demoniac), bhāvam (nature), āśritāḥ (surrender)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 14,
    "split": {
     "deva": [
-     "न मां दुष्कृतिनो मूढाः प्रपद्यन्ते नराधमाः ।",
-     "माययापहृत ज्ञाना आसुरं भावम् आश्रिताः ॥ १५ ॥"
+     "न मां दुष्कृतिनो मूढाः · प्रपद्यन्ते नराधमाः ।",
+     "माययापहृत ज्ञानाः · आसुरं भावम् आश्रिताः ॥ १५ ॥"
     ],
     "te": [
      "న మాం దుష్కృతినో మూఢాః ప్రపద్యంతే నరాధమాః ।",
@@ -319640,8 +319640,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "चतुर्विधा भजन्ते मां जनाः सुकृतिनोऽर्जुन ।",
-    "आर्तो जिज्ञासुरर्थार्थी ज्ञानी च भरतर्षभ ॥ १६॥"
+    "चतुर्विधा भजन्ते मां · जनाः सुकृतिनोऽर्जुन ।",
+    "आर्तो जिज्ञासुरर्थार्थी · ज्ञानी च भरतर्षभ ॥ १६॥"
    ],
    "te": [
     "చతుర్-విధా భజంతే మాం జనాః సుకృతినోఽర్జున ।",
@@ -319654,13 +319654,13 @@
    "te_meaning": "భరతశ్రేష్ఠా అర్జునా, నాలుగు రకాల పుణ్యాత్ములు నన్ను భజిస్తారు — కష్టాలలో ఉన్నవారు (ఆర్తులు), జ్ఞానం కోరేవారు (జిజ్ఞాసువులు), సంపద కోరేవారు (అర్థార్థులు), జ్ఞానులు.",
    "en_meaning": "O Arjuna, foremost of the Bharata dynasty, four classes of people of virtuous deeds adore Me: the afflicted, the seekers of Knowledge, the seekers of wealth, and the man of Knowledge.",
    "words": "chatuḥ-vidhāḥ (four kinds), bhajante (worship), mām (me), janāḥ (people), su-kṛtinaḥ (those who are pious), arjuna (Arjun), ārtaḥ (the distressed), jijñāsuḥ (the seekers of knowledge), artha-arthī (the seekers of material gain), jñānī (those who are situated in knowledge), cha (and), bharata-ṛṣabha (The best amongst the Bharatas, Arjun)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 15,
    "split": {
     "deva": [
-     "चतुर् विधा भजन्ते मां जनाः सुकृतिनोऽर्जुन ।",
-     "आर्तो जिज्ञासुर् अर्थार्थी ज्ञानी च भरतर्षभ ॥ १६ ॥"
+     "चतुर् विधा भजन्ते मां · जनाः सुकृतिनोऽर्जुन ।",
+     "आर्तो जिज्ञासुर् अर्थार्थी · ज्ञानी च भरतर्षभ ॥ १६ ॥"
     ],
     "te": [
      "చతుర్ విధా భజంతే మాం జనాః సుకృతినోఽర్జున ।",
@@ -319683,8 +319683,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।",
-    "प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः ॥ १७॥"
+    "तेषां ज्ञानी नित्ययुक्त · एकभक्तिर् विशिष्यते ।",
+    "प्रियो हि ज्ञानिनोऽत्यर्थम्  · अहं स च मम प्रियः ॥ १७॥"
    ],
    "te": [
     "తేషాం జ్ఞానీ నిత్య-యుక్త ఏక-భక్తిర్-విశిష్యతే ।",
@@ -319697,13 +319697,13 @@
    "te_meaning": "వారిలో ఎల్లప్పుడూ నాలో నిలిచి, ఏకైక భక్తి గల జ్ఞాని శ్రేష్ఠుడు. జ్ఞానికి నేను చాలా ప్రియుడిని, అతను కూడా నాకు ప్రియుడు.",
    "en_meaning": "Of them, the man of knowledge, endowed with constant steadfastness and one-pointed devotion, excels. For I am very dear to the man of knowledge, and he too is dear to me.",
    "words": "teṣām (amongst these), jñānī (those who are situated in knowledge), nitya-yuktaḥ (ever steadfast), eka (exclusively), bhaktiḥ (devotion), viśiṣyate (highest), priyaḥ (very dear), hi (certainly), jñāninaḥ (to the person in knowledge), atyartham (highly), aham (I), saḥ (he), cha (and), mama (to me), priyaḥ (dear)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 16,
    "split": {
     "deva": [
-     "तेषां ज्ञानी नित्ययुक्त एकभक्तिर् विशिष्यते ।",
-     "प्रियो हि ज्ञानिनोऽत्यर्थम् अहं स च मम प्रियः ॥ १७ ॥"
+     "तेषां ज्ञानी नित्ययुक्त · एकभक्तिर् विशिष्यते ।",
+     "प्रियो हि ज्ञानिनोऽत्यर्थम्  · अहं स च मम प्रियः ॥ १७ ॥"
     ],
     "te": [
      "తేషాం జ్ఞానీ నిత్యయుక్త ఏకభక్తిర్ విశిష్యతే ।",
@@ -319726,8 +319726,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।",
-    "आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम् ॥ १८॥"
+    "उदाराः सर्व एवैते · ज्ञानी त्वात्मैव मे मतम् ।",
+    "आस्थितः स हि युक्तात्मा · मामेवानुत्तमां गतिम् ॥ १८॥"
    ],
    "te": [
     "ఉదారాః సర్వ ఏవైతే జ్ఞానీ త్వాత్మైవ మే మతమ్ ।",
@@ -319740,13 +319740,13 @@
    "te_meaning": "వీరందరూ గొప్పవారే, కానీ జ్ఞాని నా ఆత్మయే అని నా అభిప్రాయం. ఎందుకంటే స్థిరమైన మనసుతో అతను పరమ గతి అయిన నా మార్గంలోనే నిలిచి ఉంటాడు.",
    "en_meaning": "Indeed, all of these are noble, but the man of Knowledge is the Self itself. This is my opinion. For, with a steadfast mind, he is set on the path leading only to Me, who am the supreme Goal.",
    "words": "udārāḥ (noble), sarve (all), eva (indeed), ete (these), jñānī (those in knowledge), tu (but), ātmā eva (my very self), me (my), matam (opinion), āsthitaḥ (situated), saḥ (he), hi (certainly), yukta-ātmā (those who are united), mām (in me), eva (certainly), anuttamām (the supreme), gatim (goal)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 17,
    "split": {
     "deva": [
-     "उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।",
-     "आस्थितः स हि युक्तात्मा माम् एवानुत्तमां गतिम् ॥ १८ ॥"
+     "उदाराः सर्व एवैते · ज्ञानी त्वात्मैव मे मतम् ।",
+     "आस्थितः स हि युक्तात्मा · माम् एवानुत्तमां गतिम् ॥ १८ ॥"
     ],
     "te": [
      "ఉదారాః సర్వ ఏవైతే జ్ఞానీ త్వాత్మైవ మే మతమ్ ।",
@@ -319769,8 +319769,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "बहूनां जन्मनामन्ते ज्ञानवान्मां प्रपद्यते ।",
-    "वासुदेवः सर्वमिति स महात्मा सुदुर्लभः ॥ १९॥"
+    "बहूनां जन्मनाम् अन्ते · ज्ञानवान्मां प्रपद्यते ।",
+    "वासुदेवः सर्वमिति · स महात्मा सुदुर्लभः ॥ १९॥"
    ],
    "te": [
     "బహూనాం జన్మనామంతే జ్ఞానవాన్-మాం ప్రపద్యతే ।",
@@ -319783,13 +319783,13 @@
    "te_meaning": "ఎన్నో జన్మల చివరలో జ్ఞాని “వాసుదేవుడే సర్వం” అని గ్రహించి నన్ను పొందుతాడు. అలాంటి మహాత్ముడు చాలా అరుదు.",
    "en_meaning": "At the end of many births, the man of knowledge attains Me, realizing that Vasudeva is all. Such a high-souled one is very rare.",
    "words": "bahūnām (many), janmanām (births), ante (after), jñāna-vān (one who is endowed with knowledge), mām (unto me), prapadyate (surrenders), vāsudevaḥ (Shree Krishna, the son of Vasudev), sarvam (all), iti (that), saḥ (that), mahā-ātmā (great soul), su-durlabhaḥ (very rare)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 18,
    "split": {
     "deva": [
-     "बहूनां जन्मनाम् अन्ते ज्ञानवान् मां प्रपद्यते ।",
-     "वासुदेवः सर्वम् इति स महात्मा सुदुर्लभः ॥ १९ ॥"
+     "बहूनां जन्मनाम् अन्ते · ज्ञानवान् मां प्रपद्यते ।",
+     "वासुदेवः सर्वम् इति · स महात्मा सुदुर्लभः ॥ १९ ॥"
     ],
     "te": [
      "బహూనాం జన్మనామ్ అంతే జ్ఞానవాన్ మాం ప్రపద్యతే ।",
@@ -319812,8 +319812,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "कामैस्तैस्तैर्हृतज्ञानाः प्रपद्यन्तेऽन्यदेवताः ।",
-    "तं तं नियममास्थाय प्रकृत्या नियताः स्वया ॥ २०॥"
+    "कामैस्तैस्तैर् हृतज्ञानाः · प्रपद्यन्तेऽन्यदेवताः ।",
+    "तं तं नियममास्थाय · प्रकृत्या नियताः स्वया ॥ २०॥"
    ],
    "te": [
     "కామైస్-తైస్-తైర్-హృత-జ్ఞానాః ప్రపద్యంతేఽన్య-దేవతాః ।",
@@ -319826,13 +319826,13 @@
    "te_meaning": "రకరకాల కోరికల వల్ల జ్ఞానం కోల్పోయినవారు, తమ స్వభావం ప్రకారం, ఆయా నియమాలను పాటిస్తూ ఇతర దేవతలను ఆశ్రయిస్తారు.",
    "en_meaning": "People, deprived of their wisdom by desires for various objects and guided by their own nature, resort to other deities, following the relevant methods.",
    "words": "kāmaiḥ (by material desires), taiḥ taiḥ (by various), hṛta-jñānāḥ (whose knowledge has been carried away), prapadyante (surrender), anya (to other), devatāḥ (celestial gods), tam tam (the various), niyamam (rules and regulations), āsthāya (following), prakṛtyā (by nature), niyatāḥ (controlled), svayā (by their own)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 19,
    "split": {
     "deva": [
-     "कामैस् तैस् तैर् हृतज्ञानाः प्रपद्यन्तेऽन्यदेवताः ।",
-     "तं तं नियमम् आस्थाय प्रकृत्या नियताः स्वया ॥ २० ॥"
+     "कामैस् तैस् तैर् हृतज्ञानाः · प्रपद्यन्तेऽन्यदेवताः ।",
+     "तं तं नियमम् आस्थाय · प्रकृत्या नियताः स्वया ॥ २० ॥"
     ],
     "te": [
      "కామైస్ తైస్ తైర్ హృతజ్ఞానాః ప్రపద్యంతేఽన్యదేవతాః ।",
@@ -319855,8 +319855,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यो यो यां यां तनुं भक्तः श्रद्धयार्चितुमिच्छति ।",
-    "तस्य तस्याचलां श्रद्धां तामेव विदधाम्यहम् ॥ २१॥"
+    "यो यो यां यां तनुं भक्तः · श्रद्धयार्चितुमिच्छति ।",
+    "तस्य तस्याचलां श्रद्धां · तामेव विदधाम्यहम् ॥ २१॥"
    ],
    "te": [
     "యో యో యాం యాం తనుం భక్తః శ్రద్ధయార్చితుమిచ్ఛతి ।",
@@ -319869,13 +319869,13 @@
    "te_meaning": "ఏ భక్తుడు ఏ దేవతా రూపాన్ని శ్రద్ధతో పూజించాలనుకుంటాడో, అతని ఆ శ్రద్ధనే నేను స్థిరంగా చేస్తాను.",
    "en_meaning": "Whichever form of a deity any devotee wants to worship with faith, I strengthen that very firm faith of theirs.",
    "words": "yaḥ yaḥ (whoever), yām yām (whichever), tanum (form), bhaktaḥ (devotee), śraddhayā (with faith), architum (to worship), ichchhati (desires), tasya tasya (to him), achalām (steady), śraddhām (faith), tām (in that), eva (certainly), vidadhāmi (bestow), aham (I)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 20,
    "split": {
     "deva": [
-     "यो यो यां यां तनुं भक्तः श्रद्धयार्चितुम् इच्छति ।",
-     "तस्य तस्याचलां श्रद्धां ताम् एव विदधाम्यहम् ॥ २१ ॥"
+     "यो यो यां यां तनुं भक्तः · श्रद्धयार्चितुम् इच्छति ।",
+     "तस्य तस्याचलां श्रद्धां · ताम् एव विदधाम्यहम् ॥ २१ ॥"
     ],
     "te": [
      "యో యో యాం యాం తనుం భక్తః శ్రద్ధయార్చితుమ్ ఇచ్ఛతి ।",
@@ -319898,8 +319898,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "स तया श्रद्धया युक्तस्तस्याराधनमीहते ।",
-    "लभते च ततः कामान्मयैव विहितान् हि तान् ॥ २२॥"
+    "स तया श्रद्धया युक्तः · तस्याराधनमीहते ।",
+    "लभते च ततः कामान्  · मयैव विहितान् हि तान् ॥ २२॥"
    ],
    "te": [
     "స తయా శ్రద్ధయా యుక్తస్-తస్యారాధనమీహతే ।",
@@ -319912,13 +319912,13 @@
    "te_meaning": "ఆ శ్రద్ధతో కూడి అతను ఆ దేవతను పూజిస్తాడు; నేనే ఏర్పాటు చేసిన ఆ కోరిన ఫలాలను అతను అక్కడి నుండి పొందుతాడు.",
    "en_meaning": "Being imbued with that faith, that person engages in worshipping that form, and they get those very desired results as dispensed by Me alone.",
    "words": "saḥ (he), tayā (with that), śraddhayā (faith), yuktaḥ (endowed with), tasya (of that), ārādhanam (worship), īhate (tries to engange in), labhate (obtains), cha (and), tataḥ (from that), kāmān (desires), mayā (by me), eva (alone), vihitān (granted), hi (certainly), tān (those)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 21,
    "split": {
     "deva": [
-     "स तया श्रद्धया युक्तस् तस्याराधनम् ईहते ।",
-     "लभते च ततः कामान् मयैव विहितान् हि तान् ॥ २२ ॥"
+     "स तया श्रद्धया युक्तः · तस्याराधनम् ईहते ।",
+     "लभते च ततः कामान्  · मयैव विहितान् हि तान् ॥ २२ ॥"
     ],
     "te": [
      "స తయా శ్రద్ధయా యుక్తస్ తస్యారాధనమ్ ఈహతే ।",
@@ -319941,8 +319941,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अन्तवत्तु फलं तेषां तद्भवत्यल्पमेधसाम् ।",
-    "देवान्देवयजो यान्ति मद्भक्ता यान्ति मामपि ॥ २३॥"
+    "अन्तवत्तु फलं तेषां · तद् भवत्यल्प मेधसाम् ।",
+    "देवान् देवयजो यान्ति · मद् भक्ता यान्ति मामपि ॥ २३॥"
    ],
    "te": [
     "అంతవత్-తు ఫలం తేషాం తద్-భవత్యల్ప-మేధసామ్ ।",
@@ -319955,13 +319955,13 @@
    "te_meaning": "అల్పబుద్ధులైన వారికి లభించే ఆ ఫలం నశించేది. దేవతలను పూజించేవారు దేవతలను పొందుతారు; నా భక్తులు నన్నే పొందుతారు.",
    "en_meaning": "The result of those who are of poor intellect is indeed limited. The worshippers of gods go to the gods, while My devotees go to Me alone.",
    "words": "anta-vat (perishable), tu (but), phalam (fruit), teṣām (by them), tat (that), bhavati (is), alpa-medhasām (people of small understanding), devān (to the celestial gods), deva-yajaḥ (the worshipers of the celestial gods), yānti (go), mat (my), bhaktāḥ (devotees), yānti (go), mām (to me), api (whereas)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 22,
    "split": {
     "deva": [
-     "अन्तवत् तु फलं तेषां तद् भवत्यल्प मेधसाम् ।",
-     "देवान् देवयजो यान्ति मद् भक्ता यान्ति माम् अपि ॥ २३ ॥"
+     "अन्तवत् तु फलं तेषां · तद् भवत्यल्प मेधसाम् ।",
+     "देवान् देवयजो यान्ति · मद् भक्ता यान्ति माम् अपि ॥ २३ ॥"
     ],
     "te": [
      "అంతవత్ తు ఫలం తేషాం తద్ భవత్యల్ప మేధసామ్ ।",
@@ -319984,8 +319984,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अव्यक्तं व्यक्तिमापन्नं मन्यन्ते मामबुद्धयः ।",
-    "परं भावमजानन्तो ममाव्ययमनुत्तमम् ॥ २४॥"
+    "अव्यक्तं व्यक्तिमापन्नं · मन्यन्ते मामबुद्धयः ।",
+    "परं भावमजानन्तः · ममाव्ययम् अनुत्तमम् ॥ २४॥"
    ],
    "te": [
     "అవ్యక్తం వ్యక్తిమాపన్నం మన్యంతే మామబుద్ధయః ।",
@@ -319998,13 +319998,13 @@
    "te_meaning": "మార్పు లేని, సాటిలేని నా పరమ స్వరూపాన్ని తెలుసుకోలేని బుద్ధిహీనులు, అవ్యక్తుడిని అయిన నన్ను వ్యక్తమైనవాడిగా (సాధారణ మనిషిగా) భావిస్తారు.",
    "en_meaning": "The unintelligent, unaware of My supreme state which is immutable and unsurpassable, think of Me as having become manifest from the unmanifest.",
    "words": "avyaktam (formless), vyaktim (possessing a personality), āpannam (to have assumed), manyante (think), mām (me), abuddhayaḥ (less intelligent), param (Supreme), bhāvam (nature), ajānantaḥ (not understanding), mama (my), avyayam (imperishable), anuttamam (excellent)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 23,
    "split": {
     "deva": [
-     "अव्यक्तं व्यक्तिम् आपन्नं मन्यन्ते माम् अबुद्धयः ।",
-     "परं भावम् अजानन्तो ममाव्ययम् अनुत्तमम् ॥ २४ ॥"
+     "अव्यक्तं व्यक्तिम् आपन्नं · मन्यन्ते माम् अबुद्धयः ।",
+     "परं भावम् अजानन्तः · ममाव्ययम् अनुत्तमम् ॥ २४ ॥"
     ],
     "te": [
      "అవ్యక్తం వ్యక్తిమ్ ఆపన్నం మన్యంతే మామ్ అబుద్ధయః ।",
@@ -320027,8 +320027,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "नाहं प्रकाशः सर्वस्य योगमायासमावृतः ।",
-    "मूढोऽयं नाभिजानाति लोको मामजमव्ययम् ॥ २५॥"
+    "नाहं प्रकाशः सर्वस्य · योग माया समावृतः ।",
+    "मूढोऽयं नाभिजानाति · लोको मामजमव्ययम् ॥ २५॥"
    ],
    "te": [
     "నాహం ప్రకాశః సర్వస్య యోగ-మాయా-సమావృతః ।",
@@ -320041,13 +320041,13 @@
    "te_meaning": "యోగమాయతో కప్పబడి ఉన్న నేను అందరికీ కనిపించను. మోహపడిన ఈ లోకం పుట్టుక లేని, నాశనం లేని నన్ను తెలుసుకోలేదు.",
    "en_meaning": "Being enveloped by yoga-maya, I do not become manifest to all. This deluded world does not know Me, who am birthless and undecaying.",
    "words": "na (not), aham (I), prakāśaḥ (manifest), sarvasya (to everyone), yoga-māyā (God’s supreme (divine) energy), samāvṛtaḥ (veiled), mūḍhaḥ (deluded), ayam (these), na (not), abhijānāti (know), lokaḥ (persons), mām (me), ajam (unborn), avyayam (immutable)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 24,
    "split": {
     "deva": [
-     "नाहं प्रकाशः सर्वस्य योग माया समावृतः ।",
-     "मूढोऽयं नाभिजानाति लोको माम् अजम् अव्ययम् ॥ २५ ॥"
+     "नाहं प्रकाशः सर्वस्य · योग माया समावृतः ।",
+     "मूढोऽयं नाभिजानाति · लोको माम् अजम् अव्ययम् ॥ २५ ॥"
     ],
     "te": [
      "నాహం ప్రకాశః సర్వస్య యోగ మాయా సమావృతః ।",
@@ -320070,8 +320070,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "वेदाहं समतीतानि वर्तमानानि चार्जुन ।",
-    "भविष्याणि च भूतानि मां तु वेद न कश्चन ॥ २६॥"
+    "वेदाहं समतीतानि · वर्तमानानि चार्जुन ।",
+    "भविष्याणि च भूतानि · मां तु वेद न कश्चन ॥ २६॥"
    ],
    "te": [
     "వేదాహం సమతీతాని వర్తమానాని చార్జున ।",
@@ -320084,13 +320084,13 @@
    "te_meaning": "అర్జునా, గతంలో ఉన్న, ఇప్పుడు ఉన్న, రాబోయే జీవులందరూ నాకు తెలుసు; కానీ నన్ను ఎవరూ తెలుసుకోలేరు.",
    "en_meaning": "O Arjuna, I know the past, present, and future beings; but no one knows Me!",
    "words": "veda (know), aham (I), samatītāni (the past), vartamānāni (the present), cha (and), arjuna (Arjun), bhaviṣyāṇi (the future), cha (also), bhūtāni (all living beings), mām (me), tu (but), veda (knows), na kaśchana (no one)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 25,
    "split": {
     "deva": [
-     "वेदाहं समतीतानि वर्तमानानि चार्जुन ।",
-     "भविष्याणि च भूतानि मां तु वेद न कश्चन ॥ २६ ॥"
+     "वेदाहं समतीतानि · वर्तमानानि चार्जुन ।",
+     "भविष्याणि च भूतानि · मां तु वेद न कश्चन ॥ २६ ॥"
     ],
     "te": [
      "వేదాహం సమతీతాని వర్తమానాని చార్జున ।",
@@ -320113,8 +320113,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "इच्छाद्वेषसमुत्थेन द्वन्द्वमोहेन भारत ।",
-    "सर्वभूतानि संमोहं सर्गे यान्ति परन्तप ॥ २७॥"
+    "इच्छा द्वेष समुत्थेन · द्वन्द्व मोहेन भारत ।",
+    "सर्वभूतानि संमोहं · सर्गे यान्ति परन्तप ॥ २७॥"
    ],
    "te": [
     "ఇచ్ఛా-ద్వేష-సముత్థేన ద్వంద్వ-మోహేన భారత ।",
@@ -320127,13 +320127,13 @@
    "te_meaning": "భారతా, పరంతపా, ఇష్టం ద్వేషం నుండి పుట్టే ద్వంద్వ మోహం వల్ల జీవులన్నీ పుట్టినప్పటి నుండే మోహంలో పడిపోతాయి.",
    "en_meaning": "O scion of the Bharata dynasty, O destroyer of foes, due to the delusion of duality arising from likes and dislikes, all creatures become bewildered upon their birth.",
    "words": "ichchhā (desire), dveṣa (aversion), samutthena (arise from), dvandva (of duality), mohena (from the illusion), bhārata (Arjun, descendant of Bharat), sarva (all), bhūtāni (living beings), sammoham (into delusion), sarge (since birth), yānti (enter), parantapa (Arjun, conqueror of enemies)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 26,
    "split": {
     "deva": [
-     "इच्छा द्वेष समुत्थेन द्वन्द्व मोहेन भारत ।",
-     "सर्वभूतानि संमोहं सर्गे यान्ति परन्तप ॥ २७ ॥"
+     "इच्छा द्वेष समुत्थेन · द्वन्द्व मोहेन भारत ।",
+     "सर्वभूतानि संमोहं · सर्गे यान्ति परन्तप ॥ २७ ॥"
     ],
     "te": [
      "ఇచ్ఛా ద్వేష సముత్థేన ద్వంద్వ మోహేన భారత ।",
@@ -320156,8 +320156,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "येषां त्वन्तगतं पापं जनानां पुण्यकर्मणाम् ।",
-    "ते द्वन्द्वमोहनिर्मुक्ता भजन्ते मां दृढव्रताः ॥ २८॥"
+    "येषां त्वन्तगतं पापं · जनानां पुण्यकर्मणाम् ।",
+    "ते द्वन्द्वमोहनिर्मुक्ताः · भजन्ते मां दृढव्रताः ॥ २८॥"
    ],
    "te": [
     "యేషాం త్వంత-గతం పాపం జనానాం పుణ్య-కర్మణామ్ ।",
@@ -320170,13 +320170,13 @@
    "te_meaning": "కానీ పుణ్యకర్మలు చేసి, పాపాలు తొలగిపోయినవారు ద్వంద్వ మోహం నుండి విముక్తులై, దృఢ నిశ్చయంతో నన్ను భజిస్తారు.",
    "en_meaning": "On the other hand, those persons who have done virtuous deeds, whose sin has come to an end, they, being free from the delusion of duality and firm in their convictions, adore Me.",
    "words": "yeṣām (whose), tu (but), anta-gatam (completely destroyed), pāpam (sins), janānām (of persons), puṇya (pious), karmaṇām (activities), te (they), dvandva (of dualities), moha (illusion), nirmuktāḥ (free from), bhajante (worship), mām, dṛḍha-vratāḥ (with determination)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 27,
    "split": {
     "deva": [
-     "येषां त्वन्तगतं पापं जनानां पुण्य कर्मणाम् ।",
-     "ते द्वन्द्व मोह निर्मुक्ता भजन्ते मां दृढव्रताः ॥ २८ ॥"
+     "येषां त्वन्तगतं पापं · जनानां पुण्य कर्मणाम् ।",
+     "ते द्वन्द्व मोह निर्मुक्ताः · भजन्ते मां दृढव्रताः ॥ २८ ॥"
     ],
     "te": [
      "యేషాం త్వంతగతం పాపం జనానాం పుణ్య కర్మణామ్ ।",
@@ -320199,8 +320199,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "जरामरणमोक्षाय मामाश्रित्य यतन्ति ये ।",
-    "ते ब्रह्म तद्विदुः कृत्स्नमध्यात्मं कर्म चाखिलम् ॥ २९॥"
+    "जरामरणमोक्षाय · मामाश्रित्य यतन्ति ये ।",
+    "ते ब्रह्म तद्विदुः कृत्स्नम् · अध्यात्मं कर्म चाखिलम् ॥ २९॥"
    ],
    "te": [
     "జరా-మరణ-మోక్షాయ మామాశ్రిత్య యతంతి యే ।",
@@ -320213,13 +320213,13 @@
    "te_meaning": "ముసలితనం, మరణం నుండి విముక్తి కోసం నన్ను ఆశ్రయించి ప్రయత్నించేవారు ఆ బ్రహ్మాన్ని, ఆధ్యాత్మాన్ని (జీవాత్మను), కర్మ మొత్తాన్ని తెలుసుకుంటారు.",
    "en_meaning": "Those who strive by resorting to Me for becoming free from old age and death, they know Brahman, the individual Self, and all about actions.",
    "words": "jarā (from old age), maraṇa (and death), mokṣāya (for liberation), mām (me), āśritya (take shelter in), yatanti (strive), ye (who), te (they), brahma (Brahman), tat (that), viduḥ (know), kṛtsnam (everything), adhyātmam (the individual self), karma (karmic action), cha (and), akhilam (entire)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 28,
    "split": {
     "deva": [
-     "जरा मरण मोक्षाय माम् आश्रित्य यतन्ति ये ।",
-     "ते ब्रह्म तद्विदुः कृत्स्नम् अध्यात्मं कर्म चाखिलम् ॥ २९ ॥"
+     "जरा मरण मोक्षाय · माम् आश्रित्य यतन्ति ये ।",
+     "ते ब्रह्म तद्विदुः कृत्स्नम् · अध्यात्मं कर्म चाखिलम् ॥ २९ ॥"
     ],
     "te": [
      "జరా మరణ మోక్షాయ మామ్ ఆశ్రిత్య యతంతి యే ।",
@@ -320242,8 +320242,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "साधिभूताधिदैवं मां साधियज्ञं च ये विदुः ।",
-    "प्रयाणकालेऽपि च मां ते विदुर्युक्तचेतसः ॥ ३०॥"
+    "साधिभूताधिदैवं मां · साधियज्ञं च ये विदुः ।",
+    "प्रयाणकालेऽपि च मां · ते विदुर् युक्तचेतसः ॥ ३०॥"
    ],
    "te": [
     "సాధిభూతాధిదైవం మాం సాధియజ్ఞం చ యే విదుః ।",
@@ -320256,13 +320256,13 @@
    "te_meaning": "అధిభూతం (భౌతిక లోకం), అధిదైవం (దైవ లోకం), అధియజ్ఞం (యజ్ఞం) — వీటన్నింటిలో ఉన్నవాడిగా నన్ను తెలుసుకున్నవారు, ఏకాగ్రమైన మనసుతో మరణ సమయంలో కూడా నన్ను తెలుసుకుంటారు.",
    "en_meaning": "Those who know me as existing in both the physical and divine planes, and also in the context of the sacrifice, they with concentrated minds know me even at the time of death.",
    "words": "sa-adhibhūta (governing principle of the field of matter), adhidaivam (governing principle of the celestial gods), mām (me), sa-adhiyajñam (governing principle of the Lord all sacrificial performances), cha (and), ye (who), viduḥ (know), prayāṇa (of death), kāle (at the time), api (even), cha (and), mām (me), te (they), viduḥ (know), yukta-chetasaḥ (in full consciousness of me)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_07_jnana_vijnana_yoga.html",
    "block": 29,
    "split": {
     "deva": [
-     "साधिभूताधिदैवं मां साधियज्ञं च ये विदुः ।",
-     "प्रयाणकालेऽपि च मां ते विदुर् युक्तचेतसः ॥ ३० ॥"
+     "साधिभूताधिदैवं मां · साधियज्ञं च ये विदुः ।",
+     "प्रयाणकालेऽपि च मां · ते विदुर् युक्तचेतसः ॥ ३० ॥"
     ],
     "te": [
      "సాధిభూతాధిదైవం మాం సాధియజ్ఞం చ యే విదుః ।",
@@ -321489,8 +321489,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "इदं तु ते गुह्यतमं प्रवक्ष्याम्यनसूयवे ।",
-    "ज्ञानं विज्ञानसहितं यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥ १॥"
+    "इदं तु ते गुह्यतमं · प्रवक्ष्याम्यनसूयवे ।",
+    "ज्ञानं विज्ञानसहितं · यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥ १॥"
    ],
    "te": [
     "ఇదం తు తే గుహ్యతమం ప్రవక్ష్యామ్యనసూయవే ।",
@@ -321503,13 +321503,13 @@
    "te_meaning": "శ్రీ భగవానుడు అన్నారు: అసూయ లేని నీకు అనుభవంతో కూడిన ఈ అత్యంత రహస్యమైన జ్ఞానాన్ని చెబుతాను; దీనిని తెలుసుకుంటే నువ్వు అశుభం నుండి విముక్తుడవుతావు.",
    "en_meaning": "However, to you who are not given to cavilling, I shall speak of this highest secret itself, which is knowledge combined with experience, by realizing which you shall be free from evil.",
    "words": "idam (this), tu (but), te (to you), guhya-tamam (the most confidential), pravakṣyāmi (I shall impart), anasūyave (nonenvious), jñānam (knowledge), vijñāna (realized knowledge), sahitam (with), yat (which), jñātvā (knowing), mokṣyase (you will be released), aśubhāt (miseries of material existence)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 0,
    "split": {
     "deva": [
-     "इदं तु ते गुह्यतमं प्रवक्ष्याम्यनसूयवे ।",
-     "ज्ञानं विज्ञान सहितं यज् ज्ञात्वा मोक्ष्यसेऽशुभात् ॥ १ ॥"
+     "इदं तु ते गुह्यतमं · प्रवक्ष्याम्यनसूयवे ।",
+     "ज्ञानं विज्ञान सहितं · यज् ज्ञात्वा मोक्ष्यसेऽशुभात् ॥ १ ॥"
     ],
     "te": [
      "ఇదం తు తే గుహ్యతమం ప్రవక్ష్యామ్యనసూయవే ।",
@@ -321532,8 +321532,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "राजविद्या राजगुह्यं पवित्रमिदमुत्तमम् ।",
-    "प्रत्यक्षावगमं धर्म्यं सुसुखं कर्तुमव्ययम् ॥ २॥"
+    "राजविद्या राजगुह्यं · पवित्रमिदमुत्तमम् ।",
+    "प्रत्यक्षावगमं धर्म्यं · सुसुखं कर्तुमव्ययम् ॥ २॥"
    ],
    "te": [
     "రాజ-విద్యా రాజ-గుహ్యం పవిత్రమిదముత్తమమ్ ।",
@@ -321546,13 +321546,13 @@
    "te_meaning": "ఇది విద్యలలో రాజు, రహస్యాలలో రాజు, అత్యంత పవిత్రమైనది, ప్రత్యక్షంగా అనుభవించగలిగేది, ధర్మబద్ధమైనది, ఆచరించడానికి చాలా సులభమైనది, నాశనం లేనిది.",
    "en_meaning": "This is the sovereign knowledge, the sovereign profundity, the best sanctifier; directly realizable, righteous, very easy to practice, and imperishable.",
    "words": "rāja-vidyā (the king of sciences), rāja-guhyam (the most profound secret), pavitram (pure), idam (this), uttamam (highest), pratyakṣa (directly perceptible), avagamam (directly realizable), dharmyam (virtuous), su-sukham (easy), kartum (to practice), avyayam (everlasting)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 1,
    "split": {
     "deva": [
-     "राजविद्या राजगुह्यं पवित्रम् इदम् उत्तमम् ।",
-     "प्रत्यक्षावगमं धर्म्यं सुसुखं कर्तुम् अव्ययम् ॥ २ ॥"
+     "राजविद्या राजगुह्यं · पवित्रम् इदम् उत्तमम् ।",
+     "प्रत्यक्षावगमं धर्म्यं · सुसुखं कर्तुम् अव्ययम् ॥ २ ॥"
     ],
     "te": [
      "రాజవిద్యా రాజగుహ్యం పవిత్రమ్ ఇదమ్ ఉత్తమమ్ ।",
@@ -321575,8 +321575,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अश्रद्दधानाः पुरुषा धर्मस्यास्य परन्तप ।",
-    "अप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि ॥ ३॥"
+    "अश्रद्दधानाः पुरुषाः · धर्मस्यास्य परन्तप ।",
+    "अप्राप्य मां निवर्तन्ते · मृत्युसंसारवर्त्मनि ॥ ३॥"
    ],
    "te": [
     "అశ్రద్దధానాః పురుషా ధర్మస్యాస్య పరంతప ।",
@@ -321589,13 +321589,13 @@
    "te_meaning": "పరంతపా, ఈ ధర్మంపై శ్రద్ధ లేని మనుషులు నన్ను పొందకుండా మరణంతో నిండిన సంసార మార్గంలో మళ్ళీ మళ్ళీ తిరుగుతూనే ఉంటారు.",
    "en_meaning": "O destroyer of foes, those who are disregarding this Dharma (knowledge of the Self) certainly go round and round, without reaching Me, along the path of transmigration which is fraught with death.",
    "words": "aśraddadhānāḥ (people without faith), puruṣāḥ ((such) persons), dharmasya (of dharma), asya (this), parantapa (Arjun, conqueror the enemies), aprāpya (without attaining), mām (me), nivartante (come back), mṛtyu (death), samsāra (material existence), vartmani (in the path)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 2,
    "split": {
     "deva": [
-     "अश्रद्दधानाः पुरुषा धर्मस्यास्य परन्तप ।",
-     "अप्राप्य मां निवर्तन्ते मृत्यु संसार वर्त्मनि ॥ ३ ॥"
+     "अश्रद्दधानाः पुरुषाः · धर्मस्यास्य परन्तप ।",
+     "अप्राप्य मां निवर्तन्ते · मृत्यु संसार वर्त्मनि ॥ ३ ॥"
     ],
     "te": [
      "అశ్రద్దధానాః పురుషా ధర్మస్యాస్య పరంతప ।",
@@ -321618,8 +321618,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मया ततमिदं सर्वं जगदव्यक्तमूर्तिना ।",
-    "मत्स्थानि सर्वभूतानि न चाहं तेष्ववस्थितः ॥ ४॥"
+    "मया ततमिदं सर्वं · जगदव्यक्तमूर्तिना ।",
+    "मत्स्थानि सर्वभूतानि · न चाहं तेष्ववस्थितः ॥ ४॥"
    ],
    "te": [
     "మయా తతమిదం సర్వం జగదవ్యక్త-మూర్తినా ।",
@@ -321632,13 +321632,13 @@
    "te_meaning": "అవ్యక్తమైన రూపంలో ఉన్న నేను ఈ లోకమంతా వ్యాపించి ఉన్నాను. అన్ని జీవులూ నాలో ఉన్నాయి, కానీ నేను వాటిలో లేను.",
    "en_meaning": "This whole world is pervaded by Me in My unmanifest form. All beings exist in Me, but I am not contained within them!",
    "words": "mayā (by me), tatam (pervaded), idam (this), sarvam (entire), jagat (cosmic manifestation), avyakta-mūrtinā (the unmanifested form), mat-sthāni (in me), sarva-bhūtāni (all living beings), na (not), cha (and), aham (I), teṣu (in them), avasthitaḥ (dwell)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 3,
    "split": {
     "deva": [
-     "मया ततम् इदं सर्वं जगद् अव्यक्त मूर्तिना ।",
-     "मत् स्थानि सर्वभूतानि न चाहं तेष्ववस्थितः ॥ ४ ॥"
+     "मया ततम् इदं सर्वं · जगद् अव्यक्त मूर्तिना ।",
+     "मत् स्थानि सर्वभूतानि · न चाहं तेष्ववस्थितः ॥ ४ ॥"
     ],
     "te": [
      "మయా తతమ్ ఇదం సర్వం జగద్ అవ్యక్త మూర్తినా ।",
@@ -321661,8 +321661,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "न च मत्स्थानि भूतानि पश्य मे योगमैश्वरम् ।",
-    "भूतभृन्न च भूतस्थो ममात्मा भूतभावनः ॥ ५॥"
+    "न च मत्स्थानि भूतानि · पश्य मे योगमैश्वरम् ।",
+    "भूतभृन्न च भूतस्थः · ममात्मा भूतभावनः ॥ ५॥"
    ],
    "te": [
     "న చ మత్స్థాని భూతాని పశ్య మే యోగమైశ్వరమ్ ।",
@@ -321675,13 +321675,13 @@
    "te_meaning": "అయినా జీవులు నాలో లేవు కూడా — నా దివ్యమైన యోగ శక్తిని చూడు! నేను జీవులను సృష్టించి పోషిస్తున్నా, నా ఆత్మ వాటిలో బంధించబడి లేదు.",
    "en_meaning": "Neither do the beings dwell in Me. Behold My divine Yoga! I am the sustainer and originator of beings, but My Self is not contained within the beings.",
    "words": "na (never), cha (and), mat-sthāni (abide in me), bhūtāni (all living beings), paśya (behold), me (my), yogam aiśwaram (divine energy), bhūta-bhṛt (the sustainer of all living beings), na (never), cha (yet), bhūta-sthaḥ (dwelling in), mama (my), ātmā (self), bhūta-bhāvanaḥ (the creator of all beings)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 4,
    "split": {
     "deva": [
-     "न च मत् स्थानि भूतानि पश्य मे योगम् ऐश्वरम् ।",
-     "भूतभृन् न च भूतस्थो ममात्मा भूतभावनः ॥ ५ ॥"
+     "न च मत् स्थानि भूतानि · पश्य मे योगम् ऐश्वरम् ।",
+     "भूतभृन् न च भूतस्थः · ममात्मा भूतभावनः ॥ ५ ॥"
     ],
     "te": [
      "న చ మత్ స్థాని భూతాని పశ్య మే యోగమ్ ఐశ్వరమ్ ।",
@@ -321704,8 +321704,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यथाऽऽकाशस्थितो नित्यं वायुः सर्वत्रगो महान् ।",
-    "तथा सर्वाणि भूतानि मत्स्थानीत्युपधारय ॥ ६॥"
+    "यथाऽऽकाशस्थितो नित्यं · वायुः सर्वत्रगो महान् ।",
+    "तथा सर्वाणि भूतानि · मत्स्थानीत्युपधारय ॥ ६॥"
    ],
    "te": [
     "యథాఽఽకాశ-స్థితో నిత్యం వాయుః సర్వత్ర-గో మహాన్ ।",
@@ -321718,13 +321718,13 @@
    "te_meaning": "అంతటా తిరిగే గొప్ప గాలి ఎల్లప్పుడూ ఆకాశంలో ఉన్నట్లే, అన్ని జీవులూ నాలో ఉన్నాయని తెలుసుకో.",
    "en_meaning": "Understand thus that just as the voluminous wind, moving everywhere, is ever present in space, similarly all beings abide in Me.",
    "words": "yathā (as), ākāśa-sthitaḥ (rests in the sky), nityam (always), vāyuḥ (the wind), sarvatra-gaḥ (blowing everywhere), mahān (mighty), tathā (likewise), sarvāṇi bhūtāni (all living beings), mat-sthāni (rest in me), iti (thus), upadhāraya (know)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 5,
    "split": {
     "deva": [
-     "यथाऽऽकाश स्थितो नित्यं वायुः सर्वत्रगो महान् ।",
-     "तथा सर्वाणि भूतानि मत् स्थानीत्युपधारय ॥ ६ ॥"
+     "यथाऽऽकाश स्थितो नित्यं · वायुः सर्वत्रगो महान् ।",
+     "तथा सर्वाणि भूतानि · मत् स्थानीत्युपधारय ॥ ६ ॥"
     ],
     "te": [
      "యథాఽఽకాశ స్థితో నిత్యం వాయుః సర్వత్రగో మహాన్ ।",
@@ -321747,8 +321747,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम् ।",
-    "कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम् ॥ ७॥"
+    "सर्वभूतानि कौन्तेय · प्रकृतिं यान्ति मामिकाम् ।",
+    "कल्पक्षये पुनस्तानि · कल्पादौ विसृजाम्यहम् ॥ ७॥"
    ],
    "te": [
     "సర్వ-భూతాని కౌంతేయ ప్రకృతిం యాంతి మామికామ్ ।",
@@ -321761,13 +321761,13 @@
    "te_meaning": "కౌంతేయా, కల్పం ముగిసినప్పుడు అన్ని జీవులూ నా ప్రకృతిలో లీనమవుతాయి; కల్పం మొదలైనప్పుడు వాటిని నేను మళ్ళీ సృష్టిస్తాను.",
    "en_meaning": "O son of Kunti, all the beings at the end of a cycle go back to My Prakrti. At the beginning of a cycle, I project them forth again.",
    "words": "sarva-bhūtāni (all living beings), kaunteya (Arjun, the son of Kunti), prakṛtim (primordial material energy), yānti (merge), māmikām (my), kalpa-kṣaye (at the end of a kalpa), punaḥ (again), tāni (them), kalpa-ādau (at the beginning of a kalpa), visṛjāmi (manifest), aham (I)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 6,
    "split": {
     "deva": [
-     "सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम् ।",
-     "कल्पक्षये पुनस् तानि कल्पादौ विसृजाम्यहम् ॥ ७ ॥"
+     "सर्वभूतानि कौन्तेय · प्रकृतिं यान्ति मामिकाम् ।",
+     "कल्पक्षये पुनस् तानि · कल्पादौ विसृजाम्यहम् ॥ ७ ॥"
     ],
     "te": [
      "సర్వభూతాని కౌంతేయ ప్రకృతిం యాంతి మామికామ్ ।",
@@ -321790,8 +321790,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः ।",
-    "भूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात् ॥ ८॥"
+    "प्रकृतिं स्वामवष्टभ्य · विसृजामि पुनः पुनः ।",
+    "भूतग्राममिमं कृत्स्नम् · अवशं प्रकृतेर्वशात् ॥ ८॥"
    ],
    "te": [
     "ప్రకృతిం స్వామవష్టభ్య విసృజామి పునః పునః ।",
@@ -321804,13 +321804,13 @@
    "te_meaning": "నా ప్రకృతిని అదుపులో ఉంచుకుని, ప్రకృతి ప్రభావంతో స్వతంత్రం లేని ఈ జీవుల సమూహాన్నంతటినీ నేను మళ్ళీ మళ్ళీ సృష్టిస్తాను.",
    "en_meaning": "Keeping My own prakṛti under control, I project forth again and again this multitude of beings, which are powerless due to the influence of their own nature.",
    "words": "prakṛtim (the material energy), svām (my own), avaṣṭabhya (presiding over), visṛjāmi (generate), punaḥ punaḥ (again and again), bhūta-grāmam (myriad forms), imam (these), kṛtsnam (all), avaśam (beyond their control), prakṛteḥ (nature), vaśāt (force)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 7,
    "split": {
     "deva": [
-     "प्रकृतिं स्वाम् अवष्टभ्य विसृजामि पुनः पुनः ।",
-     "भूतग्रामम् इमं कृत्स्नम् अवशं प्रकृतेर् वशात् ॥ ८ ॥"
+     "प्रकृतिं स्वाम् अवष्टभ्य · विसृजामि पुनः पुनः ।",
+     "भूतग्रामम् इमं कृत्स्नम् · अवशं प्रकृतेर् वशात् ॥ ८ ॥"
     ],
     "te": [
      "ప్రకృతిం స్వామ్ అవష్టభ్య విసృజామి పునః పునః ।",
@@ -321833,8 +321833,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "न च मां तानि कर्माणि निबध्नन्ति धनञ्जय ।",
-    "उदासीनवदासीनमसक्तं तेषु कर्मसु ॥ ९॥"
+    "न च मां तानि कर्माणि · निबध्नन्ति धनञ्जय ।",
+    "उदासीनवदासीनम् · असक्तं तेषु कर्मसु ॥ ९॥"
    ],
    "te": [
     "న చ మాం తాని కర్మాణి నిబధ్నంతి ధనంజయ ।",
@@ -321847,13 +321847,13 @@
    "te_meaning": "ధనంజయా, ఆ కర్మలు నన్ను బంధించవు; ఎందుకంటే నేను వాటి పట్ల ఆసక్తి లేకుండా, తటస్థుడిలా ఉంటాను.",
    "en_meaning": "O Dhananjaya, those actions do not bind Me, for I remain unconcerned and unattached to them.",
    "words": "na (none), cha (as), mām (me), tāni (those), karmāṇi (actions), nibadhnanti (bind), dhanañjaya (Arjun, conqueror of wealth), udāsīna-vat (as neutral), āsīnam (situated), asaktam (detached), teṣu (those), karmasu (actions)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 8,
    "split": {
     "deva": [
-     "न च मां तानि कर्माणि निबध्नन्ति धनञ्जय ।",
-     "उदासीनवद् आसीनम् असक्तं तेषु कर्मसु ॥ ९ ॥"
+     "न च मां तानि कर्माणि · निबध्नन्ति धनञ्जय ।",
+     "उदासीनवद् आसीनम् · असक्तं तेषु कर्मसु ॥ ९ ॥"
     ],
     "te": [
      "న చ మాం తాని కర్మాణి నిబధ్నంతి ధనంజయ ।",
@@ -321876,8 +321876,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मयाऽध्यक्षेण प्रकृतिः सूयते सचराचरम् ।",
-    "हेतुनाऽनेन कौन्तेय जगद्विपरिवर्तते ॥ १०॥"
+    "मयाऽध्यक्षेण प्रकृतिः · सूयते सचराचरम् ।",
+    "हेतुनाऽनेन कौन्तेय · जगद्विपरिवर्तते ॥ १०॥"
    ],
    "te": [
     "మయాఽధ్యక్షేణ ప్రకృతిః సూయతే స-చరాచరమ్ ।",
@@ -321890,13 +321890,13 @@
    "te_meaning": "కౌంతేయా, నా పర్యవేక్షణలో ప్రకృతి కదిలేవి, కదలనివి అయిన ఈ లోకాన్ని సృష్టిస్తుంది. ఈ కారణం వల్లే ఈ లోకం తిరుగుతూ ఉంటుంది.",
    "en_meaning": "Under Me as the supervisor, the Prakrti produces the world of the moving and the non-moving things. Owing to this, O son of Kunti, the world revolves.",
    "words": "mayā (by me), adhyakṣeṇa (direction), prakṛtiḥ (material energy), sūyate (brings into being), sa (both), chara-acharam (the animate and the inanimate), hetunā (reason), anena (this), kaunteya (Arjun, the son of Kunti), jagat (the material world), viparivartate (undergoes the changes)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 9,
    "split": {
     "deva": [
-     "मयाऽध्यक्षेण प्रकृतिः सूयते सचराचरम् ।",
-     "हेतुनाऽनेन कौन्तेय जगद् विपरिवर्तते ॥ १० ॥"
+     "मयाऽध्यक्षेण प्रकृतिः · सूयते सचराचरम् ।",
+     "हेतुनाऽनेन कौन्तेय · जगद् विपरिवर्तते ॥ १० ॥"
     ],
     "te": [
      "మయాఽధ్యక్షేణ ప్రకృతిః సూయతే సచరాచరమ్ ।",
@@ -321919,8 +321919,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अवजानन्ति मां मूढा मानुषीं तनुमाश्रितम् ।",
-    "परं भावमजानन्तो मम भूतमहेश्वरम् ॥ ११॥"
+    "अवजानन्ति मां मूढाः · मानुषीं तनुमाश्रितम् ।",
+    "परं भावमजानन्तः · मम भूतमहेश्वरम् ॥ ११॥"
    ],
    "te": [
     "అవజానంతి మాం మూఢా మానుషీం తనుమాశ్రితమ్ ।",
@@ -321933,13 +321933,13 @@
    "te_meaning": "అన్ని జీవులకు మహేశ్వరుడిని అనే నా పరమ స్వభావం తెలియని మూఢులు, మనిషి రూపం ధరించిన నన్ను చులకనగా చూస్తారు.",
    "en_meaning": "Not knowing My supreme nature as the Lord of all beings, foolish people disregard Me, who have taken a human form.",
    "words": "avajānanti (disregard), mām (me), mūḍhāḥ (dim-witted), mānuṣīm (human), tanum (form), āśritam (take on), param (divine), bhāvam (personality), ajānantaḥ (not knowing), mama (my), bhūta (all beings), mahā-īśvaram (the Supreme Lord)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 10,
    "split": {
     "deva": [
-     "अवजानन्ति मां मूढा मानुषीं तनुम् आश्रितम् ।",
-     "परं भावम् अजानन्तो मम भूत महेश्वरम् ॥ ११ ॥"
+     "अवजानन्ति मां मूढाः · मानुषीं तनुम् आश्रितम् ।",
+     "परं भावम् अजानन्तः · मम भूत महेश्वरम् ॥ ११ ॥"
     ],
     "te": [
      "అవజానంతి మాం మూఢా మానుషీం తనుమ్ ఆశ్రితమ్ ।",
@@ -321962,8 +321962,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मोघाशा मोघकर्माणो मोघज्ञाना विचेतसः ।",
-    "राक्षसीमासुरीं चैव प्रकृतिं मोहिनीं श्रिताः ॥ १२॥"
+    "मोघाशा मोघकर्माणः · मोघज्ञाना विचेतसः ।",
+    "राक्षसीमासुरीं चैव · प्रकृतिं मोहिनीं श्रिताः ॥ १२॥"
    ],
    "te": [
     "మోఘాశా మోఘ-కర్మాణో మోఘ-జ్ఞానా విచేతసః ।",
@@ -321976,13 +321976,13 @@
    "te_meaning": "వ్యర్థమైన ఆశలు, వ్యర్థమైన కర్మలు, వ్యర్థమైన జ్ఞానం గల ఆ అవివేకులు మోహం కలిగించే రాక్షస, అసుర స్వభావాన్ని ఆశ్రయిస్తారు.",
    "en_meaning": "Possessed of vain hopes, vain actions, vain knowledge, and senselessness, they become verily possessed of the deceptive disposition of fiends and demons.",
    "words": "mogha-āśāḥ (of vain hopes), mogha-karmāṇaḥ (of vain actions), mogha-jñānāḥ (of baffled knowledge), vichetasaḥ (deluded), rākṣasīm (demoniac), āsurīm (atheistic), cha (and), eva (certainly), prakṛtim (material energy), mohinīm (bewildered), śritāḥ (take shelter)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 11,
    "split": {
     "deva": [
-     "मोघाशा मोघकर्माणो मोघज्ञाना विचेतसः ।",
-     "राक्षसीम् आसुरीं चैव प्रकृतिं मोहिनीं श्रिताः ॥ १२ ॥"
+     "मोघाशा मोघकर्माणः · मोघज्ञाना विचेतसः ।",
+     "राक्षसीम् आसुरीं चैव · प्रकृतिं मोहिनीं श्रिताः ॥ १२ ॥"
     ],
     "te": [
      "మోఘాశా మోఘకర్మాణో మోఘజ్ఞానా విచేతసః ।",
@@ -322005,8 +322005,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "महात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिताः ।",
-    "भजन्त्यनन्यमनसो ज्ञात्वा भूतादिमव्ययम् ॥ १३॥"
+    "महात्मानस्तु मां पार्थ · दैवीं प्रकृतिमाश्रिताः ।",
+    "भजन्त्यनन्यमनसः · ज्ञात्वा भूतादिमव्ययम् ॥ १३॥"
    ],
    "te": [
     "మహాత్మానస్-తు మాం పార్థ దైవీం ప్రకృతిమాశ్రితాః ।",
@@ -322019,13 +322019,13 @@
    "te_meaning": "కానీ పార్థా, దైవీ స్వభావాన్ని ఆశ్రయించిన మహాత్ములు నన్ను అన్ని జీవులకు మూలమైనవాడిగా, నాశనం లేనివాడిగా తెలుసుకుని, వేరే ఆలోచన లేని మనసుతో భజిస్తారు.",
    "en_meaning": "O son of Prtha, the noble ones, being possessed of divine nature, surely adore Me with single-mindedness, knowing Me to be the immutable source of all objects.",
    "words": "mahā-ātmānaḥ (the great souls), tu (but), mām (me), pārtha (Arjun, the son of Pritha), daivīm prakṛtim (divine energy), āśritāḥ (take shelter of), bhajanti (engage in devotion), ananya-manasaḥ (with mind fixed exclusively), jñātvā (knowing), bhūta (all creation), ādim (the origin), avyayam (imperishable)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 12,
    "split": {
     "deva": [
-     "महात्मानस् तु मां पार्थ दैवीं प्रकृतिम् आश्रिताः ।",
-     "भजन्त्यनन्य मनसो ज्ञात्वा भूतादिम् अव्ययम् ॥ १३ ॥"
+     "महात्मानस् तु मां पार्थ · दैवीं प्रकृतिम् आश्रिताः ।",
+     "भजन्त्यनन्य मनसः · ज्ञात्वा भूतादिम् अव्ययम् ॥ १३ ॥"
     ],
     "te": [
      "మహాత్మానస్ తు మాం పార్థ దైవీం ప్రకృతిమ్ ఆశ్రితాః ।",
@@ -322048,8 +322048,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सततं कीर्तयन्तो मां यतन्तश्च दृढव्रताः ।",
-    "नमस्यन्तश्च मां भक्त्या नित्ययुक्ता उपासते ॥ १४॥"
+    "सततं कीर्तयन्तो मां · यतन्तश्च दृढव्रताः ।",
+    "नमस्यन्तश्च मां भक्त्या · नित्ययुक्ता उपासते ॥ १४॥"
    ],
    "te": [
     "సతతం కీర్తయంతో మాం యతంతశ్-చ దృఢ-వ్రతాః ।",
@@ -322062,13 +322062,13 @@
    "te_meaning": "దృఢ వ్రతాలు గలవారు ఎల్లప్పుడూ నన్ను కీర్తిస్తూ, ప్రయత్నిస్తూ, నాకు నమస్కరిస్తూ, నిరంతర భక్తితో నన్ను ఉపాసిస్తారు.",
    "en_meaning": "Always glorifying Me and striving, the men of firm vows worship Me by paying obeisance to Me and being ever endowed with devotion.",
    "words": "satatam (always), kīrtayantaḥ (singing divine glories), mām (me), yatantaḥ (striving), cha (and), dṛḍha-vratāḥ (with great determination), namasyantaḥ (humbly bowing down), cha (and), mām (me), bhaktyā (loving devotion), nitya-yuktāḥ (constantly united), upāsate (worship)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 13,
    "split": {
     "deva": [
-     "सततं कीर्तयन्तो मां यतन्तश् च दृढव्रताः ।",
-     "नमस्यन्तश् च मां भक्त्या नित्ययुक्ता उपासते ॥ १४ ॥"
+     "सततं कीर्तयन्तो मां · यतन्तश् च दृढव्रताः ।",
+     "नमस्यन्तश् च मां भक्त्या · नित्ययुक्ता उपासते ॥ १४ ॥"
     ],
     "te": [
      "సతతం కీర్తయంతో మాం యతంతశ్ చ దృఢవ్రతాః ।",
@@ -322091,8 +322091,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ज्ञानयज्ञेन चाप्यन्ये यजन्तो मामुपासते ।",
-    "एकत्वेन पृथक्त्वेन बहुधा विश्वतोमुखम् ॥ १५॥"
+    "ज्ञानयज्ञेन चाप्यन्ये · यजन्तो मामुपासते ।",
+    "एकत्वेन पृथक्त्वेन · बहुधा विश्वतोमुखम् ॥ १५॥"
    ],
    "te": [
     "జ్ఞాన-యజ్ఞేన చాప్యన్యే యజంతో మాముపాసతే ।",
@@ -322105,13 +322105,13 @@
    "te_meaning": "మరికొందరు జ్ఞాన యజ్ఞంతో నన్ను ఏకత్వ భావంతో పూజిస్తారు; కొందరు వేరు భావంతో, కొందరు అనేక రూపాలలో ఉన్న విశ్వరూపుడిగా అనేక విధాలుగా పూజిస్తారు.",
    "en_meaning": "Others indeed worship Me by exclusively adoring through the sacrifice of the knowledge of oneness; (others worship Me) in many ways, and (others) as the multiform existing in various forms.",
    "words": "jñāna-yajñena (yajña of cultivating knowledge), cha (and), api (also), anye (others), yajantaḥ (worship), mām (me), upāsate (worship), ekatvena (undifferentiated oneness), pṛthaktvena (separately), bahudhā (various), viśwataḥ-mukham (the cosmic form)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 14,
    "split": {
     "deva": [
-     "ज्ञान यज्ञेन चाप्यन्ये यजन्तो माम् उपासते ।",
-     "एकत्वेन पृथक्त्वेन बहुधा विश्वतो मुखम् ॥ १५ ॥"
+     "ज्ञान यज्ञेन चाप्यन्ये · यजन्तो माम् उपासते ।",
+     "एकत्वेन पृथक्त्वेन · बहुधा विश्वतो मुखम् ॥ १५ ॥"
     ],
     "te": [
      "జ్ఞాన యజ్ఞేన చాప్యన్యే యజంతో మామ్ ఉపాసతే ।",
@@ -322134,8 +322134,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अहं क्रतुरहं यज्ञः स्वधाऽहमहमौषधम् ।",
-    "मंत्रोऽहमहमेवाज्यमहमग्निरहं हुतम् ॥ १६॥"
+    "अहं क्रतुरहं यज्ञः · स्वधाऽहमहमौषधम् ।",
+    "मंत्रोऽहमहमेवाज्यम् · अहमग्निरहं हुतम् ॥ १६॥"
    ],
    "te": [
     "అహం క్రతురహం యజ్ఞః స్వధాఽహమహమౌషధమ్ ।",
@@ -322148,13 +322148,13 @@
    "te_meaning": "క్రతువును నేను, యజ్ఞాన్ని నేను, పితృదేవతలకు అర్పించే స్వధను నేను, ఔషధాన్ని నేను, మంత్రాన్ని నేను, నెయ్యిని నేను, అగ్నిని నేను, హోమాన్ని నేను.",
    "en_meaning": "I am the ritual, I am the sacrifice, I am the oblation, I am the medicinal herb, I am the mantra, I am the clarified butter, I am the fire, and I am the act of offering.",
    "words": "aham (I), kratuḥ (Vedic ritual), aham (I), yajñaḥ (sacrifice), svadhā (oblation), aham (I), aham (I), auṣadham (medicinal herb), mantraḥ (Vedic mantra), aham (I), aham (I), eva (also), ājyam (clarified butter), aham (I), agniḥ (fire), aham (I), hutam (the act offering)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 15,
    "split": {
     "deva": [
-     "अहं क्रतुर् अहं यज्ञः स्वधाऽहम् अहम् औषधम् ।",
-     "मंत्रोऽहम् अहम् एवाज्यम् अहम् अग्निर् अहं हुतम् ॥ १६ ॥"
+     "अहं क्रतुर् अहं यज्ञः · स्वधाऽहम् अहम् औषधम् ।",
+     "मंत्रोऽहम् अहम् एवाज्यम् · अहम् अग्निर् अहं हुतम् ॥ १६ ॥"
     ],
     "te": [
      "అహం క్రతుర్ అహం యజ్ఞః స్వధాఽహమ్ అహమ్ ఔషధమ్ ।",
@@ -322177,8 +322177,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "पिताऽहमस्य जगतो माता धाता पितामहः ।",
-    "वेद्यं पवित्रमोंकार ऋक् साम यजुरेव च ॥ १७॥"
+    "पिताऽहमस्य जगतः · माता धाता पितामहः ।",
+    "वेद्यं पवित्रमोंकारः · ऋक् साम यजुरेव च ॥ १७॥"
    ],
    "te": [
     "పితాఽహమస్య జగతో మాతా ధాతా పితామహః ।",
@@ -322191,13 +322191,13 @@
    "te_meaning": "ఈ లోకానికి తండ్రిని, తల్లిని, పోషించేవాడిని, తాతను నేను; తెలుసుకోవలసినవాడిని, పవిత్రం చేసేవాడిని, ఓంకారాన్ని, ఋగ్ సామ యజుర్ వేదాలను నేనే.",
    "en_meaning": "Of this world, I am the father, mother, ordainer, and grandfather; I am the knowable, the sanctifier, the syllable Om, as well as the Rk, Sama, and Yajus.",
    "words": "pitā (Father), aham (I), asya (of this), jagataḥ (universe), mātā (Mother), dhātā (Sustainer), pitāmahaḥ (Grandsire), vedyam (the goal of knowledge), pavitram (the purifier), om-kāra (the sacred syllable Om), ṛk (the Rig Veda), sāma (the Sama Veda), yajuḥ (the Yajur Veda), eva (also), cha (and)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 16,
    "split": {
     "deva": [
-     "पिताऽहम् अस्य जगतो माता धाता पितामहः ।",
-     "वेद्यं पवित्रम् ओंकार ऋक् साम यजुर् एव च ॥ १७ ॥"
+     "पिताऽहम् अस्य जगतः · माता धाता पितामहः ।",
+     "वेद्यं पवित्रम् ओंकारः · ऋक् साम यजुर् एव च ॥ १७ ॥"
     ],
     "te": [
      "పితాఽహమ్ అస్య జగతో మాతా ధాతా పితామహః ।",
@@ -322220,8 +322220,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "गतिर्भर्ता प्रभुः साक्षी निवासः शरणं सुहृत् ।",
-    "प्रभवः प्रलयः स्थानं निधानं बीजमव्ययम् ॥ १८॥"
+    "गतिर्भर्ता प्रभुः साक्षी · निवासः शरणं सुहृत् ।",
+    "प्रभवः प्रलयः स्थानं · निधानं बीजमव्ययम् ॥ १८॥"
    ],
    "te": [
     "గతిర్-భర్తా ప్రభుః సాక్షీ నివాసః శరణం సుహృత్ ।",
@@ -322234,13 +322234,13 @@
    "te_meaning": "గతి (లక్ష్యం), పోషించేవాడు, ప్రభువు, సాక్షి, నివాసం, శరణు, స్నేహితుడు, పుట్టుక, లయం, ఆధారం, నిధి, నాశనం లేని బీజం — ఇవన్నీ నేనే.",
    "en_meaning": "I am the fruit of actions, the nourisher, the Lord, witness, abode, refuge, friend, origin, end, foundation, store, and the imperishable seed.",
    "words": "gatiḥ (the supreme goal), bhartā (sustainer), prabhuḥ (master), sākṣī (witness), nivāsaḥ (abode), śaraṇam (shelter), su-hṛt (friend), prabhavaḥ (the origin), pralayaḥ (dissolution), sthānam (store house), nidhānam (resting place), bījam (seed), avyayam (imperishable)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 17,
    "split": {
     "deva": [
-     "गतिर् भर्ता प्रभुः साक्षी निवासः शरणं सुहृत् ।",
-     "प्रभवः प्रलयः स्थानं निधानं बीजम् अव्ययम् ॥ १८ ॥"
+     "गतिर् भर्ता प्रभुः साक्षी · निवासः शरणं सुहृत् ।",
+     "प्रभवः प्रलयः स्थानं · निधानं बीजम् अव्ययम् ॥ १८ ॥"
     ],
     "te": [
      "గతిర్ భర్తా ప్రభుః సాక్షీ నివాసః శరణం సుహృత్ ।",
@@ -322263,8 +322263,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तपाम्यहमहं वर्षं निगृह्णाम्युत्सृजामि च ।",
-    "अमृतं चैव मृत्युश्च सदसच्चाहमर्जुन ॥ १९॥"
+    "तपाम्यहम् अहं वर्षं · निगृह्णाम्युत्सृजामि च ।",
+    "अमृतं चैव मृत्युश्च · सदसच्चाहमर्जुन ॥ १९॥"
    ],
    "te": [
     "తపామ్యహమహం వర్షం నిగృహ్ణామ్యుత్సృజామి చ ।",
@@ -322277,13 +322277,13 @@
    "te_meaning": "అర్జునా, నేను వేడిని ఇస్తాను; వర్షాన్ని ఆపుతాను, కురిపిస్తాను. అమృతమూ నేనే, మృత్యువూ నేనే; ఉన్నది (సత్), లేనిది (అసత్) కూడా నేనే.",
    "en_meaning": "O Arjuna, I give heat, I withhold and pour down rain; I am verily the nectar, and also death, existence, and non-existence.",
    "words": "tapāmi (radiate heat), aham (I), aham (I), varṣam (rain), nigṛhṇāmi (withhold), utsṛjāmi (send forth), cha (and), amṛtam (immortality), cha (and), eva (also), mṛtyuḥ (death), cha (and), sat (eternal spirit), asat (temporary matter), cha (and), aham (I), arjuna (Arjun)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 18,
    "split": {
     "deva": [
-     "तपाम्यहम् अहं वर्षं निगृह्णाम्युत्सृजामि च ।",
-     "अमृतं चैव मृत्युश् च सद् असच् चाहम् अर्जुन ॥ १९ ॥"
+     "तपाम्यहम् अहं वर्षं · निगृह्णाम्युत्सृजामि च ।",
+     "अमृतं चैव मृत्युश् च · सद् असच् चाहम् अर्जुन ॥ १९ ॥"
     ],
     "te": [
      "తపామ్యహమ్ అహం వర్షం నిగృహ్ణామ్యుత్సృజామి చ ।",
@@ -322306,8 +322306,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "त्रैविद्या मां सोमपाः पूतपापा यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते ।",
-    "ते पुण्यमासाद्य सुरेन्द्रलोक मश्नन्ति दिव्यान्दिवि देवभोगान् ॥ २०॥"
+    "त्रैविद्या मां सोमपाः पूतपापाः ·· यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते ।",
+    "ते पुण्यमासाद्य सुरेन्द्रलोकम् ·· अश्नन्ति दिव्यान्दिवि देवभोगान् ॥ २०॥"
    ],
    "te": [
     "త్రై-విద్యా మాం సోమ-పాః పూత-పాపా యజ్ఞైరిష్ట్వా స్వర్-గతిం ప్రార్థయంతే ।",
@@ -322320,13 +322320,13 @@
    "te_meaning": "మూడు వేదాలు తెలిసినవారు, సోమరసం తాగి పాపాల నుండి పవిత్రులైనవారు యజ్ఞాలతో నన్ను పూజించి స్వర్గాన్ని కోరుకుంటారు. వారు పుణ్యఫలమైన ఇంద్రలోకాన్ని పొంది స్వర్గంలో దేవతల దివ్య భోగాలను అనుభవిస్తారు.",
    "en_meaning": "Those who are versed in the Vedas, who drink Soma and are purified of sin, pray for the heavenly goal by worshipping Me through sacrifices. Having reached the place (world) of the king of gods, which is the result of righteousness, they enjoy the divine pleasure of the gods in heaven.",
    "words": "trai-vidyāḥ (the science of karm kāṇḍ (Vedic Rituals)), mām (me), soma-pāḥ (drinkers of the Soma juice), pūta (purified), pāpāḥ (sins), yajñaiḥ (through sacrifices), iṣṭvā (worship), svaḥ-gatim (way to the abode of the king of heaven), prārthayante (seek), te (they), puṇyam (pious), āsādya (attain), sura-indra (of Indra), lokam (abode), aśnanti (enjoy), divyān (celestial), divi (in heaven), deva-bhogān (the pleasures of the celestial gods)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 19,
    "split": {
     "deva": [
-     "त्रैविद्या मां सोमपाः पूतपापा यज्ञैर् इष्ट्वा स्वर् गतिं प्रार्थयन्ते ।",
-     "ते पुण्यम् आसाद्य सुरेन्द्र लोक म् अश्नन्ति दिव्यान् दिवि देवभोगान् ॥ २० ॥"
+     "त्रैविद्या मां सोमपाः पूतपापाः ·· यज्ञैर् इष्ट्वा स्वर् गतिं प्रार्थयन्ते ।",
+     "ते पुण्यम् आसाद्य सुरेन्द्र लोकम् ·· अश्नन्ति दिव्यान् दिवि देवभोगान् ॥ २० ॥"
     ],
     "te": [
      "త్రైవిద్యా మాం సోమపాః పూతపాపా యజ్ఞైర్ ఇష్ట్వా స్వర్ గతిం ప్రార్థయంతే ।",
@@ -322349,8 +322349,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ते तं भुक्त्वा स्वर्गलोकं विशालं क्षीणे पुण्ये मर्त्यलोकं विशन्ति ।",
-    "एव त्रयीधर्ममनुप्रपन्ना गतागतं कामकामा लभन्ते ॥ २१॥"
+    "ते तं भुक्त्वा स्वर्गलोकं विशालं ·· क्षीणे पुण्ये मर्त्यलोकं विशन्ति ।",
+    "एवं त्रयीधर्ममनुप्रपन्नाः ·· गतागतं कामकामा लभन्ते ॥ २१॥"
    ],
    "te": [
     "తే తం భుక్త్వా స్వర్గలోకం విశాలం క్షీణే పుణ్యే మర్త్యలోకం విశంతి ।",
@@ -322363,13 +322363,13 @@
    "te_meaning": "ఆ విశాలమైన స్వర్గ లోకాన్ని అనుభవించిన తర్వాత పుణ్యం తీరిపోగానే మళ్ళీ మనుష్య లోకంలోకి వస్తారు. ఇలా మూడు వేదాల కర్మలను ఆచరిస్తూ భోగాలను కోరేవారు రాకపోకలను పొందుతారు.",
    "en_meaning": "After having enjoyed that vast heavenly world, they enter into the human world upon the exhaustion of their merit. Thus, those who follow the rites and duties prescribed in the three Vedas, and are desirous of pleasures, attain the state of coming and going.",
    "words": "te (they), tam (that), bhuktvā (having enjoyed), swarga-lokam (heaven), viśālam (vast), kṣīṇe (at the exhaustion of), puṇye (stock of merits), martya-lokam (to the earthly plane), viśanti (return), evam (thus), trayī dharmam (the karm-kāṇḍ portion of the three Vedas), anuprapannāḥ (follow), gata-āgatam (repeated coming and going), kāma-kāmāḥ (desiring objects of enjoyments), labhante (attain)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 20,
    "split": {
     "deva": [
-     "ते तं भुक्त्वा स्वर्गलोकं विशालं क्षीणे पुण्ये मर्त्यलोकं विशन्ति ।",
-     "एव त्रयीधर्मम् अनुप्रपन्ना गतागतं कामकामा लभन्ते ॥ २१ ॥"
+     "ते तं भुक्त्वा स्वर्गलोकं विशालं ·· क्षीणे पुण्ये मर्त्यलोकं विशन्ति ।",
+     "एवं त्रयीधर्मम् अनुप्रपन्नाः ·· गतागतं कामकामा लभन्ते ॥ २१ ॥"
     ],
     "te": [
      "తే తం భుక్త్వా స్వర్గలోకం విశాలం క్షీణే పుణ్యే మర్త్యలోకం విశంతి ।",
@@ -322392,8 +322392,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।",
-    "तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥ २२॥"
+    "अनन्याश्चिन्तयन्तो मां · ये जनाः पर्युपासते ।",
+    "तेषां नित्याभियुक्तानां · योगक्षेमं वहाम्यहम् ॥ २२॥"
    ],
    "te": [
     "అనన్యాశ్-చింతయంతో మాం యే జనాః పర్యుపాసతే ।",
@@ -322406,13 +322406,13 @@
    "te_meaning": "వేరే ఆలోచన లేకుండా నన్నే తలచుకుంటూ ఉపాసించే, ఎల్లప్పుడూ నాలో నిలిచి ఉండేవారి యోగక్షేమాలను (లేనిది ఇవ్వడం, ఉన్నది కాపాడటం) నేనే చూసుకుంటాను.",
    "en_meaning": "Those persons who, becoming non-different from Me and meditating, worship Me everywhere, for them, who are ever attached to Me, I arrange for securing what they lack and preserving what they have.",
    "words": "ananyāḥ (always), chintayantaḥ (think of), mām (me), ye (those who), janāḥ (persons), paryupāsate (worship exclusively), teṣām (of them), nitya abhiyuktānām (who are always absorbed), yoga (supply spiritual assets), kṣemam (protect spiritual assets), vahāmi (carry), aham (I)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 21,
    "split": {
     "deva": [
-     "अनन्याश् चिन्तयन्तो मां ये जनाः पर्युपासते ।",
-     "तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥ २२ ॥"
+     "अनन्याश् चिन्तयन्तो मां · ये जनाः पर्युपासते ।",
+     "तेषां नित्याभियुक्तानां · योगक्षेमं वहाम्यहम् ॥ २२ ॥"
     ],
     "te": [
      "అనన్యాశ్ చింతయంతో మాం యే జనాః పర్యుపాసతే ।",
@@ -322435,8 +322435,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "येऽप्यन्यदेवता भक्ता यजन्ते श्रद्धयाऽन्विताः ।",
-    "तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम् ॥ २३॥"
+    "येऽप्यन्यदेवता भक्ताः · यजन्ते श्रद्धयाऽन्विताः ।",
+    "तेऽपि मामेव कौन्तेय · यजन्त्यविधिपूर्वकम् ॥ २३॥"
    ],
    "te": [
     "యేఽప్యన్య-దేవతా భక్తా యజంతే శ్రద్ధయాఽన్వితాః ।",
@@ -322449,13 +322449,13 @@
    "te_meaning": "కౌంతేయా, శ్రద్ధతో ఇతర దేవతలను పూజించే భక్తులు కూడా నన్నే పూజిస్తున్నారు; కానీ సరైన పద్ధతిలో కాదు.",
    "en_meaning": "Even those who, being devoted to other deities and endowed with faith, worship them, they also, O son of Kunti, worship Me alone, though following the wrong method.",
    "words": "ye (those who), api (although), anya (other), devatā (celestial gods), bhaktāḥ (devotees), yajante (worship), śraddhayā anvitāḥ (faithfully), te (they), api (also), mām (me), eva (only), kaunteya (Arjun, the son of Kunti), yajanti (worship), avidhi-pūrvakam (by the wrong method)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 22,
    "split": {
     "deva": [
-     "येऽप्यन्य देवता भक्ता यजन्ते श्रद्धयाऽन्विताः ।",
-     "तेऽपि माम् एव कौन्तेय यजन्त्यविधि पूर्वकम् ॥ २३ ॥"
+     "येऽप्यन्य देवता भक्ताः · यजन्ते श्रद्धयाऽन्विताः ।",
+     "तेऽपि माम् एव कौन्तेय · यजन्त्यविधि पूर्वकम् ॥ २३ ॥"
     ],
     "te": [
      "యేఽప్యన్య దేవతా భక్తా యజంతే శ్రద్ధయాఽన్వితాః ।",
@@ -322478,8 +322478,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च ।",
-    "न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते ॥ २४॥"
+    "अहं हि सर्वयज्ञानां · भोक्ता च प्रभुरेव च ।",
+    "न तु मामभिजानन्ति · तत्त्वेनातश्च्यवन्ति ते ॥ २४॥"
    ],
    "te": [
     "అహం హి సర్వ-యజ్ఞానాం భోక్తా చ ప్రభురేవ చ ।",
@@ -322492,13 +322492,13 @@
    "te_meaning": "అన్ని యజ్ఞాలకు భోక్తను, ప్రభువును నేనే. కానీ వారు నన్ను నిజంగా తెలుసుకోలేదు; అందుకే వారు కిందకు జారిపోతారు.",
    "en_meaning": "Indeed, I am the enjoyer and the Lord of all sacrifices, but they do not know Me truly. Therefore, they fall.",
    "words": "aham (I), hi (verily), sarva (of all), yajñānām (sacrifices), bhoktā (the enjoyer), cha (and), prabhuḥ (the Lord), eva (only), cha (and), na (not), tu (but), mām (me), abhijānanti (realize), tattvena (divine nature), ataḥ (therefore), chyavanti (fall down (wander in samsara)), te (they)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 23,
    "split": {
     "deva": [
-     "अहं हि सर्व यज्ञानां भोक्ता च प्रभुरेव च ।",
-     "न तु माम् अभिजानन्ति तत्त्वेनातश् च्यवन्ति ते ॥ २४ ॥"
+     "अहं हि सर्व यज्ञानां · भोक्ता च प्रभुरेव च ।",
+     "न तु माम् अभिजानन्ति · तत्त्वेनातश् च्यवन्ति ते ॥ २४ ॥"
     ],
     "te": [
      "అహం హి సర్వ యజ్ఞానాం భోక్తా చ ప్రభురేవ చ ।",
@@ -322521,8 +322521,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यान्ति देवव्रता देवान् पितृ़न्यान्ति पितृव्रताः ।",
-    "भूतानि यान्ति भूतेज्या यान्ति मद्याजिनोऽपि माम् ॥ २५॥"
+    "यान्ति देवव्रता देवान् · पितृ़न्यान्ति पितृव्रताः ।",
+    "भूतानि यान्ति भूतेज्याः · यान्ति मद्याजिनोऽपि माम् ॥ २५॥"
    ],
    "te": [
     "యాంతి దేవవ్రతా దేవాన్ పితృ఼న్యాంతి పితృవ్రతాః ।",
@@ -322535,13 +322535,13 @@
    "te_meaning": "దేవతలను పూజించేవారు దేవతలను పొందుతారు; పితృదేవతలను పూజించేవారు పితృదేవతలను పొందుతారు; భూతాలను పూజించేవారు భూతాలను పొందుతారు; నన్ను పూజించేవారు నన్నే పొందుతారు.",
    "en_meaning": "Those who worship the gods reach the gods; the worshippers of the manes go to the manes; the devotees of the Beings reach the Beings; and those who worship Me come to Me.",
    "words": "yānti (go), deva-vratāḥ (worshipers of celestial gods), devān (amongst the celestial gods), pitṝīn (to the ancestors), yānti (go), pitṛ-vratā (worshippers of ancestors), bhūtāni (to the ghosts), yānti (go), bhūta-ijyāḥ (worshippers of ghosts), yānti (go), mat (my), yājinaḥ (devotees), api (and), mām (to me)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 24,
    "split": {
     "deva": [
-     "यान्ति देवव्रता देवान् पितृ़न् यान्ति पितृव्रताः ।",
-     "भूतानि यान्ति भूतेज्या यान्ति मद् याजिनोऽपि माम् ॥ २५ ॥"
+     "यान्ति देवव्रता देवान् · पितृ़न् यान्ति पितृव्रताः ।",
+     "भूतानि यान्ति भूतेज्याः · यान्ति मद् याजिनोऽपि माम् ॥ २५ ॥"
     ],
     "te": [
      "యాంతి దేవవ్రతా దేవాన్ పితృ఼న్ యాంతి పితృవ్రతాః ।",
@@ -322564,8 +322564,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।",
-    "तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥ २६॥"
+    "पत्रं पुष्पं फलं तोयं · यो मे भक्त्या प्रयच्छति ।",
+    "तदहं भक्त्युपहृतम् · अश्नामि प्रयतात्मनः ॥ २६॥"
    ],
    "te": [
     "పత్రం పుష్పం ఫలం తోయం యో మే భక్త్యా ప్రయచ్ఛతి ।",
@@ -322578,13 +322578,13 @@
    "te_meaning": "ఎవరు భక్తితో నాకు ఒక ఆకును, పువ్వును, పండును లేదా నీటిని సమర్పిస్తారో, పవిత్ర మనసు గల వారు భక్తితో అర్పించిన దానిని నేను స్వీకరిస్తాను.",
    "en_meaning": "Whoever offers Me with devotion—a leaf, a flower, a fruit, or water—I accept that gift of the pure-hearted man which has been presented devotionally.",
    "words": "patram (a leaf), puṣpam (a flower), phalam (a fruit), toyam (water), yaḥ (who), me (to me), bhaktyā (with devotion), prayachchhati (offers), tat (that), aham (I), bhakti-upahṛtam (offered with devotion), aśnāmi (partake), prayata-ātmanaḥ (one in pure consciousness)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 25,
    "split": {
     "deva": [
-     "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।",
-     "तदहं भक्त्युपहृतम् अश्नामि प्रयतात्मनः ॥ २६ ॥"
+     "पत्रं पुष्पं फलं तोयं · यो मे भक्त्या प्रयच्छति ।",
+     "तदहं भक्त्युपहृतम् · अश्नामि प्रयतात्मनः ॥ २६ ॥"
     ],
     "te": [
      "పత్రం పుష్పం ఫలం తోయం యో మే భక్త్యా ప్రయచ్ఛతి ।",
@@ -322607,8 +322607,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यत्करोषि यदश्नासि यज्जुहोषि ददासि यत् ।",
-    "यत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम् ॥ २७॥"
+    "यत्करोषि यदश्नासि · यज्जुहोषि ददासि यत् ।",
+    "यत्तपस्यसि कौन्तेय · तत्कुरुष्व मदर्पणम् ॥ २७॥"
    ],
    "te": [
     "యత్-కరోషి యదశ్నాసి యజ్-జుహోషి దదాసి యత్ ।",
@@ -322621,13 +322621,13 @@
    "te_meaning": "కౌంతేయా, నువ్వు ఏది చేసినా, ఏది తిన్నా, ఏది హోమం చేసినా, ఏది దానం చేసినా, ఏ తపస్సు చేసినా — అదంతా నాకే అర్పించు.",
    "en_meaning": "O son of Kunti, whatever you do, whatever you eat, whatever you offer as a sacrifice, whatever you give, and whatever austerities you undertake—all of that you offer to Me.",
    "words": "yat (whatever), karoṣi (you do), yat (whatever), aśnāsi (you eat), yat (whatever), juhoṣi (offer to the sacred fire), dadāsi (bestow as a gift), yat (whatever), yat (whatever), tapasyasi (austerities you perform), kaunteya (Arjun, the son of Kunti), tat (them), kuruṣva (do), mad arpaṇam (as an offering to me)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 26,
    "split": {
     "deva": [
-     "यत् करोषि यद् अश्नासि यज् जुहोषि ददासि यत् ।",
-     "यत् तपस्यसि कौन्तेय तत् कुरुष्व मद् अर्पणम् ॥ २७ ॥"
+     "यत् करोषि यद् अश्नासि · यज् जुहोषि ददासि यत् ।",
+     "यत् तपस्यसि कौन्तेय · तत् कुरुष्व मद् अर्पणम् ॥ २७ ॥"
     ],
     "te": [
      "యత్ కరోషి యద్ అశ్నాసి యజ్ జుహోషి దదాసి యత్ ।",
@@ -322650,8 +322650,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "शुभाशुभफलैरेवं मोक्ष्यसे कर्मबन्धनैः ।",
-    "संन्यासयोगयुक्तात्मा विमुक्तो मामुपैष्यसि ॥ २८॥"
+    "शुभाशुभफलैरेवं · मोक्ष्यसे कर्मबन्धनैः ।",
+    "संन्यासयोगयुक्तात्मा · विमुक्तो मामुपैष्यसि ॥ २८॥"
    ],
    "te": [
     "శుభాశుభ-ఫలైరేవం మోక్ష్యసే కర్మ-బంధనైః ।",
@@ -322664,13 +322664,13 @@
    "te_meaning": "ఇలా చేస్తే మంచి చెడు ఫలాలనిచ్చే కర్మ బంధాల నుండి విముక్తుడవుతావు. సన్యాస యోగంతో కూడిన మనసుతో విముక్తుడవై నన్ను పొందుతావు.",
    "en_meaning": "Thus, you will become free from bondage in the form of actions which are productive of good and bad results. Having your mind imbued with the yoga of renunciation and becoming free, you will attain Me.",
    "words": "śubha aśubha phalaiḥ (from good and bad results), evam (thus), mokṣyase (you shall be freed), karma (work), bandhanaiḥ (from the bondage), sanyāsa-yoga (renunciation of selfishness), yukta-ātmā (having the mind attached to me), vimuktaḥ (liberated), mām (to me), upaiṣyasi (you shall reach)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 27,
    "split": {
     "deva": [
-     "शुभाशुभ फलैर् एवं मोक्ष्यसे कर्म बन्धनैः ।",
-     "संन्यास योग युक्तात्मा विमुक्तो माम् उपैष्यसि ॥ २८ ॥"
+     "शुभाशुभ फलैर् एवं · मोक्ष्यसे कर्म बन्धनैः ।",
+     "संन्यास योग युक्तात्मा · विमुक्तो माम् उपैष्यसि ॥ २८ ॥"
     ],
     "te": [
      "శుభాశుభ ఫలైర్ ఏవం మోక్ష్యసే కర్మ బంధనైః ।",
@@ -322693,8 +322693,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः ।",
-    "ये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम् ॥ २९॥"
+    "समोऽहं सर्वभूतेषु · न मे द्वेष्योऽस्ति न प्रियः ।",
+    "ये भजन्ति तु मां भक्त्या · मयि ते तेषु चाप्यहम् ॥ २९॥"
    ],
    "te": [
     "సమోఽహం సర్వ-భూతేషు న మే ద్వేష్యోఽస్తి న ప్రియః ।",
@@ -322707,13 +322707,13 @@
    "te_meaning": "నేను అన్ని జీవుల పట్ల సమంగా ఉంటాను; నాకు ద్వేషించదగినవాడు గానీ, ప్రత్యేకంగా ప్రియమైనవాడు గానీ లేడు. కానీ భక్తితో నన్ను భజించేవారు నాలో ఉంటారు, నేను కూడా వారిలో ఉంటాను.",
    "en_meaning": "I am impartial towards all beings; to Me there is none detestable or none dear. But those who worship Me with devotion, they exist in Me, and I too exist in them.",
    "words": "samaḥ (equally disposed), aham (I), sarva-bhūteṣu (to all living beings), na (no one), me (to me), dveṣyaḥ (inimical), asti (is), na (not), priyaḥ (dear), ye (who), bhajanti (worship with love), tu (but), mām (me), bhaktyā (with devotion), mayi (reside in me), te (such persons), teṣu (in them), cha (and), api (also), aham (I)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 28,
    "split": {
     "deva": [
-     "समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः ।",
-     "ये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम् ॥ २९ ॥"
+     "समोऽहं सर्वभूतेषु · न मे द्वेष्योऽस्ति न प्रियः ।",
+     "ये भजन्ति तु मां भक्त्या · मयि ते तेषु चाप्यहम् ॥ २९ ॥"
     ],
     "te": [
      "సమోఽహం సర్వభూతేషు న మే ద్వేష్యోఽస్తి న ప్రియః ।",
@@ -322736,8 +322736,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अपि चेत्सुदुराचारो भजते मामनन्यभाक् ।",
-    "साधुरेव स मन्तव्यः सम्यग्व्यवसितो हि सः ॥ ३०॥"
+    "अपि चेत्सुदुराचारः · भजते मामनन्यभाक् ।",
+    "साधुरेव स मन्तव्यः · सम्यग्व्यवसितो हि सः ॥ ३०॥"
    ],
    "te": [
     "అపి చేత్-సు-దురాచారో భజతే మామనన్య-భాక్ ।",
@@ -322750,13 +322750,13 @@
    "te_meaning": "చాలా చెడు నడవడి గలవాడైనా వేరే ఆలోచన లేని భక్తితో నన్ను భజిస్తే అతనిని సాధువుగానే భావించాలి; ఎందుకంటే అతను సరైన నిర్ణయం తీసుకున్నాడు.",
    "en_meaning": "Even if a man of very bad conduct worships Me with single-minded devotion, he is to be considered truly good; for he has rightly resolved.",
    "words": "api (even), chet (if), su-durāchāraḥ (the vilest sinners), bhajate (worship), mām (me), ananya-bhāk (exclusive devotion), sādhuḥ (righteous), eva (certainly), saḥ (that person), mantavyaḥ (is to be considered), samyak (properly), vyavasitaḥ (resolve), hi (certainly), saḥ (that person)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 29,
    "split": {
     "deva": [
-     "अपि चेत् सुदुराचारो भजते माम् अनन्यभाक् ।",
-     "साधुर् एव स मन्तव्यः सम्यग् व्यवसितो हि सः ॥ ३० ॥"
+     "अपि चेत् सुदुराचारः · भजते माम् अनन्यभाक् ।",
+     "साधुर् एव स मन्तव्यः · सम्यग् व्यवसितो हि सः ॥ ३० ॥"
     ],
     "te": [
      "అపి చేత్ సుదురాచారో భజతే మామ్ అనన్యభాక్ ।",
@@ -322779,8 +322779,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "क्षिप्रं भवति धर्मात्मा शश्वच्छान्तिं निगच्छति ।",
-    "कौन्तेय प्रतिजानीहि न मे भक्तः प्रणश्यति ॥ ३१॥"
+    "क्षिप्रं भवति धर्मात्मा · शश्वच्छान्तिं निगच्छति ।",
+    "कौन्तेय प्रतिजानीहि · न मे भक्तः प्रणश्यति ॥ ३१॥"
    ],
    "te": [
     "క్షిప్రం భవతి ధర్మాత్మా శశ్వచ్-ఛాంతిం నిగచ్ఛతి ।",
@@ -322793,13 +322793,13 @@
    "te_meaning": "అతను త్వరలోనే ధర్మాత్ముడవుతాడు; శాశ్వతమైన శాంతిని పొందుతాడు. కౌంతేయా, నా భక్తుడు ఎన్నటికీ నశించడని నిశ్చయంగా ప్రకటించు.",
    "en_meaning": "He soon becomes possessed of a virtuous mind; he attains everlasting peace. Do you proclaim boldly, O son of Kunti, that My devotee will not be ruined.",
    "words": "kṣipram (quickly), bhavati (become), dharma-ātmā (virtuous), śaśvat-śāntim (lasting peace), nigachchhati (attain), kaunteya (Arjun, the son of Kunti), pratijānīhi (declare), na (never), me (my), bhaktaḥ (devotee), praṇaśyati (perishes)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 30,
    "split": {
     "deva": [
-     "क्षिप्रं भवति धर्मात्मा शश्वच् छान्तिं निगच्छति ।",
-     "कौन्तेय प्रतिजानीहि न मे भक्तः प्रणश्यति ॥ ३१ ॥"
+     "क्षिप्रं भवति धर्मात्मा · शश्वच् छान्तिं निगच्छति ।",
+     "कौन्तेय प्रतिजानीहि · न मे भक्तः प्रणश्यति ॥ ३१ ॥"
     ],
     "te": [
      "క్షిప్రం భవతి ధర్మాత్మా శశ్వచ్ ఛాంతిం నిగచ్ఛతి ।",
@@ -322822,8 +322822,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मां हि पार्थ व्यपाश्रित्य येऽपि स्युः पापयोनयः ।",
-    "स्त्रियो वैश्यास्तथा शूद्रास्तेऽपि यान्ति परां गतिम् ॥ ३२॥"
+    "मां हि पार्थ व्यपाश्रित्य · येऽपि स्युः पापयोनयः ।",
+    "स्त्रियो वैश्यास्तथा शूद्राः  · तेऽपि यान्ति परां गतिम् ॥ ३२॥"
    ],
    "te": [
     "మాం హి పార్థ వ్యపాశ్రిత్య యేఽపి స్యుః పాప-యోనయః ।",
@@ -322836,13 +322836,13 @@
    "te_meaning": "పార్థా, పాప జన్మ గలవారైనా, స్త్రీలైనా, వైశ్యులైనా, శూద్రులైనా — నన్ను ఆశ్రయిస్తే వారు కూడా పరమ గతిని పొందుతారు.",
    "en_meaning": "For, O son of Prtha, even those who are born of sin-women, Vaisyas, as well as Sudras——even they reach the highest Goal by taking shelter under Me.",
    "words": "mām (in me), hi (certainly), pārtha (Arjun, the son of Pritha), vyapāśritya (take refuge), ye (who), api (even), syuḥ (may be), pāpa yonayaḥ (of low birth), striyaḥ (women), vaiśyāḥ (mercantile people), tathā (and), śūdrāḥ (manual workers), te api (even they), yānti (go), parām (the supreme), gatim (destination)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 31,
    "split": {
     "deva": [
-     "मां हि पार्थ व्यपाश्रित्य येऽपि स्युः पापयोनयः ।",
-     "स्त्रियो वैश्यास् तथा शूद्रास् तेऽपि यान्ति परां गतिम् ॥ ३२ ॥"
+     "मां हि पार्थ व्यपाश्रित्य · येऽपि स्युः पापयोनयः ।",
+     "स्त्रियो वैश्यास् तथा शूद्राः  · तेऽपि यान्ति परां गतिम् ॥ ३२ ॥"
     ],
     "te": [
      "మాం హి పార్థ వ్యపాశ్రిత్య యేఽపి స్యుః పాపయోనయః ।",
@@ -322865,8 +322865,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "किं पुनर्ब्राह्मणाः पुण्या भक्ता राजर्षयस्तथा ।",
-    "अनित्यमसुखं लोकमिमं प्राप्य भजस्व माम् ॥ ३३॥"
+    "किं पुनर्ब्राह्मणाः पुण्याः · भक्ता राजर्षयस्तथा ।",
+    "अनित्यमसुखं लोकम् · इमं प्राप्य भजस्व माम् ॥ ३३॥"
    ],
    "te": [
     "కిం పునర్-బ్రాహ్మణాః పుణ్యా భక్తా రాజర్షయస్-తథా ।",
@@ -322879,13 +322879,13 @@
    "te_meaning": "ఇక పుణ్యాత్ములైన బ్రాహ్మణుల, భక్తులైన రాజర్షుల సంగతి చెప్పేదేముంది? శాశ్వతం కాని, సుఖం లేని ఈ లోకంలోకి వచ్చిన నువ్వు నన్ను భజించు.",
    "en_meaning": "What of the holy Brahmanas and devoted, wise sages? Having come to this fleeting, miserable world, worship Me.",
    "words": "kim (what), punaḥ (then), brāhmaṇāḥ (sages), puṇyāḥ (meritorius), bhaktāḥ (devotees), rāja-ṛṣayaḥ (saintly kings), tathā (and), anityam (transient), asukham (joyless), lokam (world), imam (this), prāpya (having achieved), bhajasva (engage in devotion), mām (unto me)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 32,
    "split": {
     "deva": [
-     "किं पुनर् ब्राह्मणाः पुण्या भक्ता राजर्षयस् तथा ।",
-     "अनित्यम् असुखं लोकम् इमं प्राप्य भजस्व माम् ॥ ३३ ॥"
+     "किं पुनर् ब्राह्मणाः पुण्याः · भक्ता राजर्षयस् तथा ।",
+     "अनित्यम् असुखं लोकम् · इमं प्राप्य भजस्व माम् ॥ ३३ ॥"
     ],
     "te": [
      "కిం పునర్ బ్రాహ్మణాః పుణ్యా భక్తా రాజర్షయస్ తథా ।",
@@ -322908,8 +322908,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु ।",
-    "मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः ॥ ३४॥"
+    "मन्मना भव मद्भक्तः · मद्याजी मां नमस्कुरु ।",
+    "मामेवैष्यसि युक्त्वैवम् · आत्त्मानं मत्परायणः ॥ ३४॥"
    ],
    "te": [
     "మన్-మనా భవ మద్-భక్తో మద్-యాజీ మాం నమస్కురు ।",
@@ -322922,13 +322922,13 @@
    "te_meaning": "నాపై మనసు నిలుపు, నా భక్తుడివి అవ్వు, నన్ను పూజించు, నాకు నమస్కరించు. ఇలా మనసును నాలో నిలిపి, నన్నే పరమ లక్ష్యంగా భావిస్తే నువ్వు తప్పకుండా నన్నే పొందుతావు.",
    "en_meaning": "Having your mind fixed on Me, be devoted to Me, sacrifice to Me, and bow down to Me. By concentrating your mind and accepting Me as the supreme goal, you shall surely attain Me, who am thus the Self.",
    "words": "mat-manāḥ (always think of me), bhava (be), mat (my), bhaktaḥ (devotee), mat (my), yājī (worshipper), mām (to me), namaskuru (offer obeisances), mām (to me), eva (certainly), eṣyasi (you will come), yuktvā (united with me), evam (thus), ātmānam (your mind and body), mat-parāyaṇaḥ (having dedicated to me)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_09_raja_vidya_raja_guhya_yoga.html",
    "block": 33,
    "split": {
     "deva": [
-     "मन् मना भव मद् भक्तो मद् याजी मां नमस्कुरु ।",
-     "माम् एवैष्यसि युक्त्वैवम् आत्मानं मत् परायणः ॥ ३४ ॥"
+     "मन् मना भव मद् भक्तः · मद् याजी मां नमस्कुरु ।",
+     "माम् एवैष्यसि युक्त्वैवम् · आत्त्मानं मत् परायणः ॥ ३४ ॥"
     ],
     "te": [
      "మన్ మనా భవ మద్ భక్తో మద్ యాజీ మాం నమస్కురు ।",
