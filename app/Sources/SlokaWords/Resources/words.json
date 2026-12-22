@@ -322951,8 +322951,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "भूय एव महाबाहो शृणु मे परमं वचः ।",
-    "यत्तेऽहं प्रीयमाणाय वक्ष्यामि हितकाम्यया ॥ १॥"
+    "भूय एव महाबाहो · शृणु मे परमं वचः ।",
+    "यत्तेऽहं प्रीयमाणाय · वक्ष्यामि हितकाम्यया ॥ १॥"
    ],
    "te": [
     "భూయ ఏవ మహా-బాహో శృణు మే పరమం వచః ।",
@@ -322965,13 +322965,13 @@
    "te_meaning": "శ్రీ భగవానుడు అన్నారు: మహాబాహూ, నా మాటలను విని ఆనందించే నీ మేలు కోరి నేను మళ్ళీ చెప్పబోయే నా పరమ వచనాన్ని విను.",
    "en_meaning": "O mighty-armed one, listen once more to My supreme utterance, which I, wishing for your welfare, shall speak to you who take delight in it.",
    "words": "bhūyaḥ (again), eva (verily), mahā-bāho (mighty armed one), śṛṇu (hear), me (my), paramam (divine), vachaḥ (teachings), yat (which), te (to you), aham (I), prīyamāṇāya (you are my beloved confidant), vakṣyāmi (say), hita-kāmyayā (for desiring your welfare)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 0,
    "split": {
     "deva": [
-     "भूय एव महाबाहो शृणु मे परमं वचः ।",
-     "यत्तेऽहं प्रीयमाणाय वक्ष्यामि हितकाम्यया ॥ १ ॥"
+     "भूय एव महाबाहो · शृणु मे परमं वचः ।",
+     "यत्तेऽहं प्रीयमाणाय · वक्ष्यामि हितकाम्यया ॥ १ ॥"
     ],
     "te": [
      "భూయ ఏవ మహాబాహో శృణు మే పరమం వచః ।",
@@ -322994,8 +322994,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "न मे विदुः सुरगणाः प्रभवं न महर्षयः ।",
-    "अहमादिर्हि देवानां महर्षीणां च सर्वशः ॥ २॥"
+    "न मे विदुः सुरगणाः · प्रभवं न महर्षयः ।",
+    "अहमादिर्हि देवानां · महर्षीणां च सर्वशः ॥ २॥"
    ],
    "te": [
     "న మే విదుః సుర-గణాః ప్రభవం న మహర్షయః ।",
@@ -323008,13 +323008,13 @@
    "te_meaning": "దేవతలు గానీ, మహర్షులు గానీ నా మహిమను (పుట్టుకను) తెలుసుకోలేరు; ఎందుకంటే అన్ని విధాలా వారందరికీ మూలం నేనే.",
    "en_meaning": "Neither the gods nor the great sages know My majesty, for I am the source of them all in all respects.",
    "words": "na (neither), me (my), viduḥ (know), sura-gaṇāḥ (the celestial gods), prabhavam (origin), na (nor), mahā-ṛṣayaḥ (the great sages), aham (I), ādiḥ (the source), hi (certainly), devānām (of the celestial gods), mahā-ṛṣīṇām (of the great seers), cha (also), sarvaśaḥ (in every way)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 1,
    "split": {
     "deva": [
-     "न मे विदुः सुरगणाः प्रभवं न महर्षयः ।",
-     "अहम् आदिर् हि देवानां महर्षीणां च सर्वशः ॥ २ ॥"
+     "न मे विदुः सुरगणाः · प्रभवं न महर्षयः ।",
+     "अहम् आदिर् हि देवानां · महर्षीणां च सर्वशः ॥ २ ॥"
     ],
     "te": [
      "న మే విదుః సురగణాః ప్రభవం న మహర్షయః ।",
@@ -323037,8 +323037,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यो मामजमनादिं च वेत्ति लोकमहेश्वरम् ।",
-    "असम्मूढः स मर्त्येषु सर्वपापैः प्रमुच्यते ॥ ३॥"
+    "यो मामजमनादिं च · वेत्ति लोकमहेश्वरम् ।",
+    "असम्मूढः स मर्त्येषु · सर्वपापैः प्रमुच्यते ॥ ३॥"
    ],
    "te": [
     "యో మామజమనాదిం చ వేత్తి లోక-మహేశ్వరమ్ ।",
@@ -323051,13 +323051,13 @@
    "te_meaning": "నన్ను పుట్టుక లేనివాడిగా, ఆది లేనివాడిగా, లోకాలకు మహేశ్వరుడిగా తెలుసుకున్నవాడు మనుషులలో మోహం లేనివాడై అన్ని పాపాల నుండి విముక్తుడవుతాడు.",
    "en_meaning": "He who knows Me—the birthless, beginningless, and great Lord of the worlds—he, the undeluded one among mortals, becomes freed from all sins.",
    "words": "verseyaḥ (who), mām (me), ajam (unborn), anādim (beginningless), cha (and), vetti (know), loka (of the universe), mahā-īśvaram (the Supreme Lord), asammūḍhaḥ (undeluded), saḥ (they), martyeṣu (among mortals), sarva-pāpaiḥ (from all evils), pramuchyate (are freed from-3)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 2,
    "split": {
     "deva": [
-     "यो मामजम् अनादिं च वेत्ति लोक महेश्वरम् ।",
-     "असम्मूढः स मर्त्येषु सर्वपापैः प्रमुच्यते ॥ ३ ॥"
+     "यो मामजम् अनादिं च · वेत्ति लोक महेश्वरम् ।",
+     "असम्मूढः स मर्त्येषु · सर्वपापैः प्रमुच्यते ॥ ३ ॥"
     ],
     "te": [
      "యో మామజమ్ అనాదిం చ వేత్తి లోక మహేశ్వరమ్ ।",
@@ -323080,8 +323080,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "बुद्धिर्ज्ञानमसंमोहः क्षमा सत्यं दमः शमः ।",
-    "सुखं दुःखं भवोऽभावो भयं चाभयमेव च ॥ ४॥"
+    "बुद्धिर्ज्ञानमसंमोहः · क्षमा सत्यं दमः शमः ।",
+    "सुखं दुःखं भवोऽभावः · भयं चाभयमेव च ॥ ४॥"
    ],
    "te": [
     "బుద్ధిర్-జ్ఞానమసంమోహః క్షమా సత్యం దమః శమః ।",
@@ -323094,13 +323094,13 @@
    "te_meaning": "బుద్ధి, జ్ఞానం, మోహం లేకపోవడం, క్షమ, సత్యం, బాహ్య ఇంద్రియ నిగ్రహం, మనో నిగ్రహం, సుఖం, దుఃఖం, పుట్టుక, మరణం, భయం, నిర్భయం,",
    "en_meaning": "Intelligence, wisdom, non-delusion, forgiveness, truth, control of the external organs, control of the internal organs, happiness, sorrow, birth, death, and fearlessness;",
    "words": "buddhiḥ (intellect), jñānam (knowledge), asammohaḥ (clarity of thought), kṣamā (forgiveness), satyam (truthfulness), damaḥ (control over the senses), śamaḥ (control of the mind), sukham (joy), duḥkham (sorrow), bhavaḥ (birth), abhāvaḥ (death), bhayam (fear), cha (and), abhayam (courage), eva (certainly), cha (and)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 3,
    "split": {
     "deva": [
-     "बुद्धिर् ज्ञानम् असंमोहः क्षमा सत्यं दमः शमः ।",
-     "सुखं दुःखं भवोऽभावो भयं चाभयमेव च ॥ ४ ॥"
+     "बुद्धिर् ज्ञानम् असंमोहः · क्षमा सत्यं दमः शमः ।",
+     "सुखं दुःखं भवोऽभावः · भयं चाभयमेव च ॥ ४ ॥"
     ],
     "te": [
      "బుద్ధిర్ జ్ఞానమ్ అసంమోహః క్షమా సత్యం దమః శమః ।",
@@ -323123,8 +323123,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अहिंसा समता तुष्टिस्तपो दानं यशोऽयशः ।",
-    "भवन्ति भावा भूतानां मत्त एव पृथग्विधाः ॥ ५॥"
+    "अहिंसा समता तुष्टिः · तपो दानं यशोऽयशः ।",
+    "भवन्ति भावा भूतानां · मत्त एव पृथग्विधाः ॥ ५॥"
    ],
    "te": [
     "అహింసా సమతా తుష్టిస్-తపో దానం యశోఽయశః ।",
@@ -323137,13 +323137,13 @@
    "te_meaning": "అహింస, సమత్వం, తృప్తి, తపస్సు, దానం, కీర్తి, అపకీర్తి — జీవులలోని ఈ రకరకాల భావాలన్నీ నా నుండే పుడతాయి.",
    "en_meaning": "Non-injury, equanimity, satisfaction, austerity, charity, fame, and infamy—these different dispositions of beings spring from Me alone.",
    "words": "ahiṁsā (nonviolence), samatā (equilibrium), tuṣṭiḥ (satisfaction), tapaḥ (penance), dānam (charity), yaśaḥ (fame), ayaśaḥ (infamy), bhavanti (become), bhāvāḥ (natures), bhūtānām (of living  entities), mattaḥ (from Me), eva (certainly), pṛthakvidhāḥ (differently    arranged.)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 4,
    "split": {
     "deva": [
-     "अहिंसा समता तुष्टिस् तपो दानं यशोऽयशः ।",
-     "भवन्ति भावा भूतानां मत्त एव पृथग् विधाः ॥ ५ ॥"
+     "अहिंसा समता तुष्टिः · तपो दानं यशोऽयशः ।",
+     "भवन्ति भावा भूतानां · मत्त एव पृथग् विधाः ॥ ५ ॥"
     ],
     "te": [
      "అహింసా సమతా తుష్టిస్ తపో దానం యశోఽయశః ।",
@@ -323166,8 +323166,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "महर्षयः सप्त पूर्वे चत्वारो मनवस्तथा ।",
-    "मद्भावा मानसा जाता येषां लोक इमाः प्रजाः ॥ ६॥"
+    "महर्षयः सप्त पूर्वे · चत्वारो मनवस्तथा ।",
+    "मद्भावा मानसा जाताः · येषां लोक इमाः प्रजाः ॥ ६॥"
    ],
    "te": [
     "మహర్షయః సప్త పూర్వే చత్వారో మనవస్-తథా ।",
@@ -323180,13 +323180,13 @@
    "te_meaning": "సప్త మహర్షులు, వారికంటే ముందున్న నలుగురు (సనకాదులు), మనువులు — వీరంతా నాలో భావం నిలిపినవారు, నా మనసు నుండి పుట్టినవారు; లోకంలోని ఈ ప్రజలంతా వారి నుండే వచ్చారు.",
    "en_meaning": "The seven great sages, as well as the four Manus of ancient days, from whom all these creatures in the world have descended, had their thoughts fixed on Me, and they were born from My mind.",
    "words": "mahā-ṛṣayaḥ (the great Sages), sapta (seven), pūrve (before), chatvāraḥ (four), manavaḥ (Manus), tathā (also), mat bhāvāḥ (are born from me), mānasāḥ (mind), jātāḥ (born), yeṣām (from them), loke (in the world), imāḥ (all these), prajāḥ (people)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 5,
    "split": {
     "deva": [
-     "महर्षयः सप्त पूर्वे चत्वारो मनवस् तथा ।",
-     "मद् भावा मानसा जाता येषां लोक इमाः प्रजाः ॥ ६ ॥"
+     "महर्षयः सप्त पूर्वे · चत्वारो मनवस् तथा ।",
+     "मद् भावा मानसा जाताः · येषां लोक इमाः प्रजाः ॥ ६ ॥"
     ],
     "te": [
      "మహర్షయః సప్త పూర్వే చత్వారో మనవస్ తథా ।",
@@ -323209,8 +323209,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः ।",
-    "सोऽविकम्पेन योगेन युज्यते नात्र संशयः ॥ ७॥"
+    "एतां विभूतिं योगं च · मम यो वेत्ति तत्त्वतः ।",
+    "सोऽविकम्पेन योगेन · युज्यते नात्र संशयः ॥ ७॥"
    ],
    "te": [
     "ఏతాం విభూతిం యోగం చ మమ యో వేత్తి తత్త్వతః ।",
@@ -323223,13 +323223,13 @@
    "te_meaning": "నా ఈ విభూతిని (మహిమను), యోగాన్ని నిజంగా తెలుసుకున్నవాడు చలించని యోగంతో కూడి ఉంటాడు; ఇందులో సందేహం లేదు.",
    "en_meaning": "One who knows truly this majesty and yoga of Mine, he becomes imbued with unwavering yoga. There is no doubt about it.",
    "words": "etām (these), vibhūtim (glories), yogam (divine powers), cha (and), mama (my), yaḥ (those who), vetti (know), tattvataḥ (in truth), saḥ (they), avikalpena (unwavering), yogena (in bhakti yog), yujyate (becomes united), na (never), atra (here), sanśayaḥ (doubt)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 6,
    "split": {
     "deva": [
-     "एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः ।",
-     "सोऽविकम्पेन योगेन युज्यते नात्र संशयः ॥ ७ ॥"
+     "एतां विभूतिं योगं च · मम यो वेत्ति तत्त्वतः ।",
+     "सोऽविकम्पेन योगेन · युज्यते नात्र संशयः ॥ ७ ॥"
     ],
     "te": [
      "ఏతాం విభూతిం యోగం చ మమ యో వేత్తి తత్త్వతః ।",
@@ -323252,8 +323252,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।",
-    "इति मत्वा भजन्ते मां बुधा भावसमन्विताः ॥ ८॥"
+    "अहं सर्वस्य प्रभवः · मत्तः सर्वं प्रवर्तते ।",
+    "इति मत्वा भजन्ते मां · बुधा भावसमन्विताः ॥ ८॥"
    ],
    "te": [
     "అహం సర్వస్య ప్రభవో మత్తః సర్వం ప్రవర్తతే ।",
@@ -323266,13 +323266,13 @@
    "te_meaning": "అన్నింటికీ మూలం నేనే; నా వల్లే అంతా నడుస్తోంది. ఇలా తెలుసుకున్న జ్ఞానులు భక్తి భావంతో నన్ను భజిస్తారు.",
    "en_meaning": "I am the origin of all; everything moves on due to Me. Realizing this, the wise ones, filled with fervor, adore Me.",
    "words": "aham (I), sarvasya (of all creation), prabhavaḥ (the origin of), mattaḥ (from me), sarvam (everything), pravartate (proceeds), iti (thus), matvā (having known), bhajante (worship), mām (me), budhāḥ (the wise), bhāva-samanvitāḥ (endowed with great faith and devotion)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 7,
    "split": {
     "deva": [
-     "अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।",
-     "इति मत्वा भजन्ते मां बुधा भाव समन्विताः ॥ ८ ॥"
+     "अहं सर्वस्य प्रभवः · मत्तः सर्वं प्रवर्तते ।",
+     "इति मत्वा भजन्ते मां · बुधा भाव समन्विताः ॥ ८ ॥"
     ],
     "te": [
      "అహం సర్వస్య ప్రభవో మత్తః సర్వం ప్రవర్తతే ।",
@@ -323295,8 +323295,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम् ।",
-    "कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च ॥ ९॥"
+    "मच्चित्ता मद्गतप्राणाः · बोधयन्तः परस्परम् ।",
+    "कथयन्तश्च मां नित्यं · तुष्यन्ति च रमन्ति च ॥ ९॥"
    ],
    "te": [
     "మచ్-చిత్తా మద్-గత-ప్రాణా బోధయంతః పరస్పరమ్ ।",
@@ -323309,13 +323309,13 @@
    "te_meaning": "నాలోనే మనసు నిలిపి, ప్రాణాలను నాకే అర్పించి, ఒకరికొకరు బోధించుకుంటూ, ఎల్లప్పుడూ నా గురించే మాట్లాడుకుంటూ వారు తృప్తి పొంది ఆనందిస్తారు.",
    "en_meaning": "With their minds fixed on Me, dedicating their lives to Me, enlightening one another, and always speaking of Me, they derive satisfaction and rejoice.",
    "words": "mat-chittāḥ (those with minds fixed on me), mat-gata-prāṇāḥ (those who have surrendered their lives to me), bodhayantaḥ (enlightening (with divine knowledge of God)), parasparam (one another), kathayantaḥ (speaking), cha (and), mām (about me), nityam (continously), tuṣyanti (satisfaction), cha (and), ramanti ((they) delight), cha (also)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 8,
    "split": {
     "deva": [
-     "मच् चित्ता मद् गतप्राणा बोधयन्तः परस्परम् ।",
-     "कथयन्तश् च मां नित्यं तुष्यन्ति च रमन्ति च ॥ ९ ॥"
+     "मच् चित्ता मद् गतप्राणाः · बोधयन्तः परस्परम् ।",
+     "कथयन्तश् च मां नित्यं · तुष्यन्ति च रमन्ति च ॥ ९ ॥"
     ],
     "te": [
      "మచ్ చిత్తా మద్ గతప్రాణా బోధయంతః పరస్పరమ్ ।",
@@ -323338,8 +323338,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम् ।",
-    "ददामि बुद्धियोगं तं येन मामुपयान्ति ते ॥ १०॥"
+    "तेषां सततयुक्तानां · भजतां प्रीतिपूर्वकम् ।",
+    "ददामि बुद्धियोगं तं · येन मामुपयान्ति ते ॥ १०॥"
    ],
    "te": [
     "తేషాం సతత-యుక్తానాం భజతాం ప్రీతి-పూర్వకమ్ ।",
@@ -323352,13 +323352,13 @@
    "te_meaning": "ఎల్లప్పుడూ నాలో నిలిచి ప్రేమతో నన్ను భజించేవారికి, వారు నన్ను చేరుకునేలా చేసే బుద్ధియోగాన్ని నేను ప్రసాదిస్తాను.",
    "en_meaning": "To those who are ever devoted and worship Me with love, I grant the possession of wisdom that leads them to Me.",
    "words": "teṣām (to them), satata-yuktānām (ever steadfast), bhajatām (who engage in devotion), prīti-pūrvakam (with love), dadāmi (I give), buddhi-yogam (divine knowledge), tam (that), yena (by which), mām (to me), upayānti (come), te (they)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 9,
    "split": {
     "deva": [
-     "तेषां सतत युक्तानां भजतां प्रीति पूर्वकम् ।",
-     "ददामि बुद्धियोगं तं येन माम् उपयान्ति ते ॥ १० ॥"
+     "तेषां सतत युक्तानां · भजतां प्रीति पूर्वकम् ।",
+     "ददामि बुद्धियोगं तं · येन माम् उपयान्ति ते ॥ १० ॥"
     ],
     "te": [
      "తేషాం సతత యుక్తానాం భజతాం ప్రీతి పూర్వకమ్ ।",
@@ -323381,8 +323381,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तेषामेवानुकम्पार्थमहमज्ञानजं तमः ।",
-    "नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता ॥ ११॥"
+    "तेषामेवानुकम्पार्थम् · अहमज्ञानजं तमः ।",
+    "नाशयाम्यात्मभावस्थः · ज्ञानदीपेन भास्वता ॥ ११॥"
    ],
    "te": [
     "తేషామేవానుకంపార్థమహమజ్ఞాన-జం తమః ।",
@@ -323395,13 +323395,13 @@
    "te_meaning": "వారిపై దయతోనే నేను వారి హృదయంలో ఉండి, ప్రకాశించే జ్ఞాన దీపంతో అజ్ఞానం నుండి పుట్టిన చీకటిని నాశనం చేస్తాను.",
    "en_meaning": "Out of compassion for them alone, I, residing in their hearts, destroy the darkness born of ignorance with the luminous lamp of knowledge.",
    "words": "teṣām (for them), eva (only), anukampā-artham (out of compassion), aham (I), ajñāna-jam (born of ignorance), tamaḥ (darkness), nāśayāmi (destroy), ātma-bhāva (within their hearts), sthaḥ (dwelling), jñāna (of knowledge), dīpena (with the lamp), bhāsvatā (luminous)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 10,
    "split": {
     "deva": [
-     "तेषाम् एवानुकम्पार्थम् अहम् अज्ञानजं तमः ।",
-     "नाशयाम्यात्म भाव स्थो ज्ञानदीपेन भास्वता ॥ ११ ॥"
+     "तेषाम् एवानुकम्पार्थम् · अहम् अज्ञानजं तमः ।",
+     "नाशयाम्यात्म भाव स्थः · ज्ञानदीपेन भास्वता ॥ ११ ॥"
     ],
     "te": [
      "తేషామ్ ఏవానుకంపార్థమ్ అహమ్ అజ్ఞానజం తమః ।",
@@ -323424,8 +323424,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "परं ब्रह्म परं धाम पवित्रं परमं भवान् ।",
-    "पुरुषं शाश्वतं दिव्यमादिदेवमजं विभुम् ॥ १२॥"
+    "परं ब्रह्म परं धाम · पवित्रं परमं भवान् ।",
+    "पुरुषं शाश्वतं दिव्यम् · आदिदेवमजं विभुम् ॥ १२॥"
    ],
    "te": [
     "పరం బ్రహ్మ పరం ధామ పవిత్రం పరమం భవాన్ ।",
@@ -323438,13 +323438,13 @@
    "te_meaning": "అర్జునుడు అన్నాడు: నువ్వే పరబ్రహ్మం, పరమ ధామం, పరమ పవిత్రం. నువ్వు శాశ్వతుడవు, దివ్య పురుషుడవు, ఆది దేవుడవు, పుట్టుక లేనివాడవు, సర్వవ్యాపివి —",
    "en_meaning": "You are the supreme Brahman, the supreme Light, the supreme Sanctifier. All the sages, as well as the divine sage Narada, Asita, Devala, and Vyasa call You the eternal divine Person, the Primal God, the Birthless, the Omnipresent; and You Yourself indeed tell me this.\"",
    "words": "param (Supreme), brahma (Brahman), param (Supreme), dhāma (Abode), pavitram (purifier), paramam (Supreme), bhavān (you), puruṣam (personality), śāśvatam (Eternal), divyam (Divine), ādi-devam (the Primal Being), ajam (the Unborn), vibhum (the Great)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 11,
    "split": {
     "deva": [
-     "परं ब्रह्म परं धाम पवित्रं परमं भवान् ।",
-     "पुरुषं शाश्वतं दिव्यम् आदिदेवम् अजं विभुम् ॥ १२ ॥"
+     "परं ब्रह्म परं धाम · पवित्रं परमं भवान् ।",
+     "पुरुषं शाश्वतं दिव्यम् · आदिदेवम् अजं विभुम् ॥ १२ ॥"
     ],
     "te": [
      "పరం బ్రహ్మ పరం ధామ పవిత్రం పరమం భవాన్ ।",
@@ -323467,8 +323467,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "आहुस्त्वामृषयः सर्वे देवर्षिर्नारदस्तथा ।",
-    "असितो देवलो व्यासः स्वयं चैव ब्रवीषि मे ॥ १३॥"
+    "आहुस्त्वामृषयः सर्वे · देवर्षिर्नारदस्तथा ।",
+    "असितो देवलो व्यासः · स्वयं चैव ब्रवीषि मे ॥ १३॥"
    ],
    "te": [
     "ఆహుస్-త్వామృషయః సర్వే దేవర్షిర్-నారదస్-తథా ।",
@@ -323481,13 +323481,13 @@
    "te_meaning": "అని ఋషులందరూ, దేవర్షి నారదుడు, అసితుడు, దేవలుడు, వ్యాసుడు చెబుతున్నారు; నువ్వు కూడా స్వయంగా నాకు అదే చెబుతున్నావు.",
    "en_meaning": "Arjuna said, \"You are the supreme Brahman, the supreme Light, the supreme Sanctifier. All the sages, as well as the divine sage Narada, Asita, Devala, and Vyasa call You the eternal divine Person, the Primal God, the Birthless, the Omnipresent; and You Yourself indeed tell me this.\"",
    "words": "āhuḥ ((they) declare), tvām (you), ṛṣayaḥ (sages), sarve (all), deva-ṛṣiḥ-nāradaḥ (devarṣhi Narad), tathā (also), asitaḥ (Asit), devalaḥ (Deval), vyāsaḥ (Vyās), svayam (personally), cha (and), eva (even), bravīṣī (you are declaring), me (to me)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 12,
    "split": {
     "deva": [
-     "आहुस् त्वाम् ऋषयः सर्वे देवर्षिर् नारदस् तथा ।",
-     "असितो देवलो व्यासः स्वयं चैव ब्रवीषि मे ॥ १३ ॥"
+     "आहुस् त्वाम् ऋषयः सर्वे · देवर्षिर् नारदस् तथा ।",
+     "असितो देवलो व्यासः · स्वयं चैव ब्रवीषि मे ॥ १३ ॥"
     ],
     "te": [
      "ఆహుస్ త్వామ్ ఋషయః సర్వే దేవర్షిర్ నారదస్ తథా ।",
@@ -323510,8 +323510,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "सर्वमेतदृतं मन्ये यन्मां वदसि केशव ।",
-    "न हि ते भगवन् व्यक्तिं विदुर्देवा न दानवाः ॥ १४॥"
+    "सर्वमेतदृतं मन्ये · यन्मां वदसि केशव ।",
+    "न हि ते भगवन् व्यक्तिं · विदुर्देवा न दानवाः ॥ १४॥"
    ],
    "te": [
     "సర్వమేతదృతం మన్యే యన్-మాం వదసి కేశవ ।",
@@ -323524,13 +323524,13 @@
    "te_meaning": "కేశవా, నువ్వు నాకు చెప్పినదంతా సత్యమని నమ్ముతున్నాను. భగవాన్, నీ స్వరూపాన్ని దేవతలు గానీ, దానవులు గానీ తెలుసుకోలేరు.",
    "en_meaning": "O Kesava, I accept as true all that You have told me. Certainly, O Lord, neither the gods nor the demons can comprehend Your glory.",
    "words": "sarvam (everything), etat (this), ṛtam (truth), manye (I accept), yat (which), mām (me), vadasi (you tell), keśava (Shree Krishna, the killer of the demon named Keshi), na (neither), hi (verily), te (your), bhagavan (the Supreme Lord), vyaktim (personality), viduḥ (can understand), devāḥ (the celestial gods), na (nor), dānavāḥ (the demons)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 13,
    "split": {
     "deva": [
-     "सर्वम् एतद् ऋतं मन्ये यन् मां वदसि केशव ।",
-     "न हि ते भगवन् व्यक्तिं विदुर् देवा न दानवाः ॥ १४ ॥"
+     "सर्वम् एतद् ऋतं मन्ये · यन् मां वदसि केशव ।",
+     "न हि ते भगवन् व्यक्तिं · विदुर् देवा न दानवाः ॥ १४ ॥"
     ],
     "te": [
      "సర్వమ్ ఏతద్ ఋతం మన్యే యన్ మాం వదసి కేశవ ।",
@@ -323553,8 +323553,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "स्वयमेवात्मनाऽत्मानं वेत्थ त्वं पुरुषोत्तम ।",
-    "भूतभावन भूतेश देवदेव जगत्पते ॥ १५॥"
+    "स्वयमेवात्मनाऽत्मानं · वेत्थ त्वं पुरुषोत्तम ।",
+    "भूतभावन भूतेश · देवदेव जगत्पते ॥ १५॥"
    ],
    "te": [
     "స్వయమేవాత్మనాఽత్మానం వేత్థ త్వం పురుషోత్తమ ।",
@@ -323567,13 +323567,13 @@
    "te_meaning": "పురుషోత్తమా, జీవులను సృష్టించినవాడా, జీవులకు ప్రభువా, దేవదేవా, జగత్పతీ, నిన్ను నువ్వే నీ ద్వారా తెలుసుకుంటావు.",
    "en_meaning": "O Supreme Person, Creator of beings, Lord of beings, God of gods, Lord of the worlds, You alone know Yourself by Yourself.",
    "words": "swayam (yourself), eva (indeed), ātmanā (by yourself), ātmānam (yourself), vettha (know), tvam (you), puruṣa-uttama (the Supreme Personality), bhūta-bhāvana (the Creator of all beings), bhūta-īśa (the Lord of everything), deva-deva (the God of gods), jagat-pate (the Lord of the universe)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 14,
    "split": {
     "deva": [
-     "स्वयम् एवात्मनाऽत्मानं वेत्थ त्वं पुरुषोत्तम ।",
-     "भूतभावन भूतेश देवदेव जगत् पते ॥ १५ ॥"
+     "स्वयम् एवात्मनाऽत्मानं · वेत्थ त्वं पुरुषोत्तम ।",
+     "भूतभावन भूतेश · देवदेव जगत् पते ॥ १५ ॥"
     ],
     "te": [
      "స్వయమ్ ఏవాత్మనాఽత్మానం వేత్థ త్వం పురుషోత్తమ ।",
@@ -323596,8 +323596,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "वक्तुमर्हस्यशेषेण दिव्या ह्यात्मविभूतयः ।",
-    "याभिर्विभूतिभिर्लोकानिमांस्त्वं व्याप्य तिष्ठसि ॥ १६॥"
+    "वक्तुमर्हस्यशेषेण · दिव्या ह्यात्मविभूतयः ।",
+    "याभिर्विभूतिभिर्लोकान् · इमांस्त्वं व्याप्य तिष्ठसि ॥ १६॥"
    ],
    "te": [
     "వక్తుమర్హస్యశేషేణ దివ్యా హ్యాత్మ-విభూతయః ।",
@@ -323610,13 +323610,13 @@
    "te_meaning": "ఏ విభూతుల ద్వారా నువ్వు ఈ లోకాలన్నింటిలో వ్యాపించి ఉన్నావో, నీ ఆ దివ్యమైన విభూతులన్నింటినీ పూర్తిగా చెప్పడానికి నువ్వే తగినవాడివి.",
    "en_meaning": "Be pleased to speak in full of Your own divine manifestations, through which You exist pervading these worlds.",
    "words": "vaktum (to describe), arhasi (please do), aśeṣeṇa (completely), divyāḥ (divine), hi (indeed), ātma (your own), vibhūtayaḥ (opulences), yābhiḥ (by which), vibhūtibhiḥ (opulences), lokān (all worlds), imān (these), tvam (you), vyāpya (pervade), tiṣṭhasi (reside)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 15,
    "split": {
     "deva": [
-     "वक्तुम् अर्हस्यशेषेण दिव्या ह्यात्म विभूतयः ।",
-     "याभिर् विभूतिभिर् लोकान् इमांस् त्वं व्याप्य तिष्ठसि ॥ १६ ॥"
+     "वक्तुम् अर्हस्यशेषेण · दिव्या ह्यात्म विभूतयः ।",
+     "याभिर् विभूतिभिर् लोकान् · इमांस् त्वं व्याप्य तिष्ठसि ॥ १६ ॥"
     ],
     "te": [
      "వక్తుమ్ అర్హస్యశేషేణ దివ్యా హ్యాత్మ విభూతయః ।",
@@ -323639,8 +323639,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "कथं विद्यामहं योगिंस्त्वां सदा परिचिन्तयन् ।",
-    "केषु केषु च भावेषु चिन्त्योऽसि भगवन्मया ॥ १७॥"
+    "कथं विद्यामहं योगिन् · त्वां सदा परिचिन्तयन् ।",
+    "केषु केषु च भावेषु · चिन्त्योऽसि भगवन्मया ॥ १७॥"
    ],
    "te": [
     "కథం విద్యామహం యోగింస్-త్వాం సదా పరిచింతయన్ ।",
@@ -323653,13 +323653,13 @@
    "te_meaning": "యోగీ, ఎల్లప్పుడూ ధ్యానిస్తూ నిన్ను నేను ఎలా తెలుసుకోవాలి? భగవాన్, ఏ ఏ రూపాలలో నిన్ను నేను ధ్యానించాలి?",
    "en_meaning": "O Yogi, how shall I know You by remaining ever-engaged in meditation? And through what objects, O Lord, should I meditate on You?",
    "words": "katham (how), vidyām aham (shall I know), yogin (the Supreme Master of Yogmaya), tvām (you), sadā (always), parichintayan (meditating), keṣu (in what), keṣu (in what), cha (and), bhāveṣu (forms), chintyaḥ asi (to be thought of), bhagavan (the Supreme Divine Personality), mayā (by me)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 16,
    "split": {
     "deva": [
-     "कथं विद्याम् अहं योगिंस् त्वां सदा परिचिन्तयन् ।",
-     "केषु केषु च भावेषु चिन्त्योऽसि भगवन् मया ॥ १७ ॥"
+     "कथं विद्याम् अहं योगिन् · त्वां सदा परिचिन्तयन् ।",
+     "केषु केषु च भावेषु · चिन्त्योऽसि भगवन् मया ॥ १७ ॥"
     ],
     "te": [
      "కథం విద్యామ్ అహం యోగింస్ త్వాం సదా పరిచింతయన్ ।",
@@ -323682,8 +323682,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "विस्तरेणात्मनो योगं विभूतिं च जनार्दन ।",
-    "भूयः कथय तृप्तिर्हि शृण्वतो नास्ति मेऽमृतम् ॥ १८॥"
+    "विस्तरेणात्मनो योगं · विभूतिं च जनार्दन ।",
+    "भूयः कथय तृप्तिर्हि · शृण्वतो नास्ति मेऽमृतम् ॥ १८॥"
    ],
    "te": [
     "విస్తరేణాత్మనో యోగం విభూతిం చ జనార్దన ।",
@@ -323696,13 +323696,13 @@
    "te_meaning": "జనార్దనా, నీ యోగాన్ని, విభూతిని మళ్ళీ వివరంగా చెప్పు; ఎందుకంటే నీ అమృతం వంటి మాటలు వింటుంటే నాకు తృప్తి కలగడం లేదు.",
    "en_meaning": "O Janardana, please narrate to me again in detail Your own yoga and divine manifestations. For, while hearing Your nectar-like words, I am not satiated.",
    "words": "vistareṇa (in detail), ātmanaḥ (your), yogam (divine glories), vibhūtim (opulences), cha (also), janaārdana (Shree Krishna, he who looks after the public), bhūyaḥ (again), kathaya (describe), tṛptiḥ (satisfaction), hi (because), śṛṇvataḥ (hearing), na (not), asti (is), me (my), amṛtam (nectar)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 17,
    "split": {
     "deva": [
-     "विस्तरेणात्मनो योगं विभूतिं च जनार्दन ।",
-     "भूयः कथय तृप्तिर् हि शृण्वतो नास्ति मेऽमृतम् ॥ १८ ॥"
+     "विस्तरेणात्मनो योगं · विभूतिं च जनार्दन ।",
+     "भूयः कथय तृप्तिर् हि · शृण्वतो नास्ति मेऽमृतम् ॥ १८ ॥"
     ],
     "te": [
      "విస్తరేణాత్మనో యోగం విభూతిం చ జనార్దన ।",
@@ -323725,8 +323725,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "हन्त ते कथयिष्यामि दिव्या ह्यात्मविभूतयः ।",
-    "प्राधान्यतः कुरुश्रेष्ठ नास्त्यन्तो विस्तरस्य मे ॥ १९॥"
+    "हन्त ते कथयिष्यामि · दिव्या ह्यात्मविभूतयः ।",
+    "प्राधान्यतः कुरुश्रेष्ठ · नास्त्यन्तो विस्तरस्य मे ॥ १९॥"
    ],
    "te": [
     "హంత తే కథయిష్యామి దివ్యా హ్యాత్మ-విభూతయః ।",
@@ -323739,13 +323739,13 @@
    "te_meaning": "శ్రీ భగవానుడు అన్నారు: కురుశ్రేష్ఠా, సరే, నా దివ్యమైన విభూతులలో ముఖ్యమైనవాటిని నీకు చెబుతాను; నా విస్తారానికి అంతం లేదు.",
    "en_meaning": "O best of the Kurus, now, according to their importance, I shall describe to you My own glories, which are indeed divine. There is no end to My manifestations.",
    "words": "hanta (yes), te (to you), kathayiṣyāmi (I shall describe), divyāḥ (divine), hi (certainly), ātma-vibhūtayaḥ (my divine glories), prādhānyataḥ (salient), kuru-śreṣṭha (best of the Kurus), na (not), asti (is), antaḥ (limit), vistarasya (extensive glories), me (my)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 18,
    "split": {
     "deva": [
-     "हन्त ते कथयिष्यामि दिव्या ह्यात्म विभूतयः ।",
-     "प्राधान्यतः कुरुश्रेष्ठ नास्त्यन्तो विस्तरस्य मे ॥ १९ ॥"
+     "हन्त ते कथयिष्यामि · दिव्या ह्यात्म विभूतयः ।",
+     "प्राधान्यतः कुरुश्रेष्ठ · नास्त्यन्तो विस्तरस्य मे ॥ १९ ॥"
     ],
     "te": [
      "హంత తే కథయిష్యామి దివ్యా హ్యాత్మ విభూతయః ।",
@@ -323768,8 +323768,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अहमात्मा गुडाकेश सर्वभूताशयस्थितः ।",
-    "अहमादिश्च मध्यं च भूतानामन्त एव च ॥ २०॥"
+    "अहमात्मा गुडाकेश · सर्वभूताशयस्थितः ।",
+    "अहमादिश्च मध्यं च · भूतानामन्त एव च ॥ २०॥"
    ],
    "te": [
     "అహమాత్మా గుడాకేశ సర్వ-భూతాశయ-స్థితః ।",
@@ -323782,13 +323782,13 @@
    "te_meaning": "గుడాకేశా, అన్ని జీవుల హృదయంలో ఉన్న ఆత్మను నేనే; అన్ని జీవుల ఆది, మధ్య, అంతం కూడా నేనే.",
    "en_meaning": "O Gudakesa, I am the Self residing in the hearts of all beings, and I am the beginning, middle, and end of all beings.",
    "words": "aham (I), ātmā (soul), guḍākeśa (Arjun, the conqueror of sleep), sarva-bhūta (of all living entities), āśaya-sthitaḥ (seated in the heart), aham (I), ādiḥ (the beginning), cha (and), madhyam (middle), cha (and), bhūtānām (of all beings), antaḥ (end), eva (even), cha (also)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 19,
    "split": {
     "deva": [
-     "अहम् आत्मा गुडाकेश सर्व भूताशय स्थितः ।",
-     "अहम् आदिश् च मध्यं च भूतानाम् अन्त एव च ॥ २० ॥"
+     "अहम् आत्मा गुडाकेश · सर्व भूताशय स्थितः ।",
+     "अहम् आदिश् च मध्यं च · भूतानाम् अन्त एव च ॥ २० ॥"
     ],
     "te": [
      "అహమ్ ఆత్మా గుడాకేశ సర్వ భూతాశయ స్థితః ।",
@@ -323811,8 +323811,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "आदित्यानामहं विष्णुर्ज्योतिषां रविरंशुमान् ।",
-    "मरीचिर्मरुतामस्मि नक्षत्राणामहं शशी ॥ २१॥"
+    "आदित्यानामहं विष्णुः · ज्योतिषां रविरंशुमान् ।",
+    "मरीचिर्मरुतामस्मि · नक्षत्राणामहं शशी ॥ २१॥"
    ],
    "te": [
     "ఆదిత్యానామహం విష్ణుర్-జ్యోతిషాం రవిరంశుమాన్ ।",
@@ -323825,13 +323825,13 @@
    "te_meaning": "ఆదిత్యులలో విష్ణువును, వెలుగులలో ప్రకాశించే సూర్యుడిని, మరుత్తులలో మరీచిని, నక్షత్రాలలో చంద్రుడిని నేనే.",
    "en_meaning": "Among the Adityas, I am Visnu; among the luminaries, the radiant sun; among the (forty-nine) Maruts, I am Marici; among the stars, I am the moon.",
    "words": "ādityānām (amongst the twelve sons of Aditi), aham (I), viṣṇuḥ (Lord Vishnu), jyotiṣām (amongst luminous objects), raviḥ (the sun), anśu-mān (radiant), marīchiḥ (Marichi), marutām (of the Maruts), asmi ((I) am), nakṣatrāṇām (amongst the stars), aham (I), śaśī (the moon)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 20,
    "split": {
     "deva": [
-     "आदित्यानाम् अहं विष्णुर् ज्योतिषां रविर् अंशुमान् ।",
-     "मरीचिर् मरुताम् अस्मि नक्षत्राणाम् अहं शशी ॥ २१ ॥"
+     "आदित्यानाम् अहं विष्णुः · ज्योतिषां रविर् अंशुमान् ।",
+     "मरीचिर् मरुताम् अस्मि · नक्षत्राणाम् अहं शशी ॥ २१ ॥"
     ],
     "te": [
      "ఆదిత్యానామ్ అహం విష్ణుర్ జ్యోతిషాం రవిర్ అంశుమాన్ ।",
@@ -323854,8 +323854,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "वेदानां सामवेदोऽस्मि देवानामस्मि वासवः ।",
-    "इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥ २२॥"
+    "वेदानां सामवेदोऽस्मि · देवानामस्मि वासवः ।",
+    "इन्द्रियाणां मनश्चास्मि · भूतानामस्मि चेतना ॥ २२॥"
    ],
    "te": [
     "వేదానాం సామ-వేదోఽస్మి దేవానామస్మి వాసవః ।",
@@ -323868,13 +323868,13 @@
    "te_meaning": "వేదాలలో సామవేదాన్ని, దేవతలలో ఇంద్రుడిని, ఇంద్రియాలలో మనసును, జీవులలో చైతన్యాన్ని నేనే.",
    "en_meaning": "Among the Vedas, I am the Sama-Veda; among the gods, I am Indra. Among the organs, I am the mind, and I am the intelligence in creatures.",
    "words": "vedānām (amongst the Vedas), sāma-vedaḥ (the Sāma Veda), asmi (I am), devānām (of all the celestial gods), asmi (I am), vāsavaḥ̣ (Indra), indriyāṇām (of amongst the senses), manaḥ (the mind), ca (and), asmi (I am), bhūtānām (amongst the living beings), asmi (I am), chetanā (consciousness)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 21,
    "split": {
     "deva": [
-     "वेदानां सामवेदोऽस्मि देवानाम् अस्मि वासवः ।",
-     "इन्द्रियाणां मनश् चास्मि भूतानाम् अस्मि चेतना ॥ २२ ॥"
+     "वेदानां सामवेदोऽस्मि · देवानाम् अस्मि वासवः ।",
+     "इन्द्रियाणां मनश् चास्मि · भूतानाम् अस्मि चेतना ॥ २२ ॥"
     ],
     "te": [
      "వేదానాం సామవేదోఽస్మి దేవానామ్ అస్మి వాసవః ।",
@@ -323897,8 +323897,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम् ।",
-    "वसूनां पावकश्चास्मि मेरुः शिखरिणामहम् ॥ २३॥"
+    "रुद्राणां शङ्करश्चास्मि · वित्तेशो यक्षरक्षसाम् ।",
+    "वसूनां पावकश्चास्मि · मेरुः शिखरिणामहम् ॥ २३॥"
    ],
    "te": [
     "రుద్రాణాం శంకరశ్-చాస్మి విత్తేశో యక్ష-రక్షసామ్ ।",
@@ -323911,13 +323911,13 @@
    "te_meaning": "రుద్రులలో శంకరుడిని, యక్ష రాక్షసులలో కుబేరుడిని, వసువులలో అగ్నిని, పర్వతాలలో మేరువును నేనే.",
    "en_meaning": "Among the Rudras, I am Aja, Ekapada, Ahirbudhnya, Pinaki, Aparajita, Tryam-baka, Mahesvara, Vrsakapi, Sambhu, Harana, and Isvara; among the Yaksas and goblins, I am Kubera; among the Vasus, I am Fire; and among the mountains, I am Meru.",
    "words": "rudrāṇām (amongst the Rudras), śaṅkaraḥ (Lord Shiv), cha (and), asmi (I am), vitta-īśaḥ (the god of wealth and the treasurer of the celestial gods), yakṣa (amongst the semi-divine demons), rakṣasām (amongst the demons), vasūnām (amongst the Vasus), pāvakaḥ (Agni (fire)), cha (and), asmi (I am), meruḥ (Mount Meru), śikhariṇām (amongst the mountains), aham (I am)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 22,
    "split": {
     "deva": [
-     "रुद्राणां शङ्करश् चास्मि वित्तेशो यक्ष रक्षसाम् ।",
-     "वसूनां पावकश् चास्मि मेरुः शिखरिणाम् अहम् ॥ २३ ॥"
+     "रुद्राणां शङ्करश् चास्मि · वित्तेशो यक्ष रक्षसाम् ।",
+     "वसूनां पावकश् चास्मि · मेरुः शिखरिणाम् अहम् ॥ २३ ॥"
     ],
     "te": [
      "రుద్రాణాం శంకరశ్ చాస్మి విత్తేశో యక్ష రక్షసామ్ ।",
@@ -323940,8 +323940,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम् ।",
-    "सेनानीनामहं स्कन्दः सरसामस्मि सागरः ॥ २४॥"
+    "पुरोधसां च मुख्यं मां · विद्धि पार्थ बृहस्पतिम् ।",
+    "सेनानीनामहं स्कन्दः · सरसामस्मि सागरः ॥ २४॥"
    ],
    "te": [
     "పురోధసాం చ ముఖ్యం మాం విద్ధి పార్థ బృహస్పతిమ్ ।",
@@ -323954,13 +323954,13 @@
    "te_meaning": "పార్థా, పురోహితులలో ముఖ్యుడైన బృహస్పతిని నేనే అని తెలుసుకో. సేనాపతులలో స్కందుడిని (కుమారస్వామిని), జలాశయాలలో సముద్రాన్ని నేనే.",
    "en_meaning": "O son of Prtha, know me to be Brhaspati, the foremost among the priests of kings. Among commanders of armies, I am Skanda; among large expanses of water, I am the sea.",
    "words": "purodhasām (amongst priests), cha (and), mukhyam (the chiefs), mām (me), viddhi (know), pārtha (Arjun, the son of Pritha), bṛhaspatim (Brihaspati), senānīnām (warrior chief), aham (I), skandaḥ (Kartikeya), sarasām (amongst reservoirs of water), asmi (I am), sāgaraḥ (the ocean)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 23,
    "split": {
     "deva": [
-     "पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम् ।",
-     "सेनानीनाम् अहं स्कन्दः सरसाम् अस्मि सागरः ॥ २४ ॥"
+     "पुरोधसां च मुख्यं मां · विद्धि पार्थ बृहस्पतिम् ।",
+     "सेनानीनाम् अहं स्कन्दः · सरसाम् अस्मि सागरः ॥ २४ ॥"
     ],
     "te": [
      "పురోధసాం చ ముఖ్యం మాం విద్ధి పార్థ బృహస్పతిమ్ ।",
@@ -323983,8 +323983,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "महर्षीणां भृगुरहं गिरामस्म्येकमक्षरम् ।",
-    "यज्ञानां जपयज्ञोऽस्मि स्थावराणां हिमालयः ॥ २५॥"
+    "महर्षीणां भृगुरहं · गिरामस्म्येकमक्षरम् ।",
+    "यज्ञानां जपयज्ञोऽस्मि · स्थावराणां हिमालयः ॥ २५॥"
    ],
    "te": [
     "మహర్షీణాం భృగురహం గిరామస్మ్యేకమక్షరమ్ ।",
@@ -323997,13 +323997,13 @@
    "te_meaning": "మహర్షులలో భృగువును, మాటలలో ఏకాక్షరమైన ఓంకారాన్ని, యజ్ఞాలలో జప యజ్ఞాన్ని, కదలనివాటిలో హిమాలయాన్ని నేనే.",
    "en_meaning": "Among the great sages, I am Bhrgu; of words, I am the single syllable (Om). Among rituals, I am the ritual of Japa of the immovables, the Himalayas.",
    "words": "mahā-ṛṣīṇām (among the great seers), bhṛguḥ (Bhrigu), aham (I), girām (amongst chants), asmi (I am), ekam akṣaram (the syllable Om), yajñānām (of sacrifices), japa-yajñaḥ (sacrifice of the devotional repetition of the divine names of God), asmi (I am), sthāvarāṇām (amongst immovable things), himālayaḥ (the Himalayas)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 24,
    "split": {
     "deva": [
-     "महर्षीणां भृगुर् अहं गिराम् अस्म्येकम् अक्षरम् ।",
-     "यज्ञानां जपयज्ञोऽस्मि स्थावराणां हिमालयः ॥ २५ ॥"
+     "महर्षीणां भृगुर् अहं · गिराम् अस्म्येकम् अक्षरम् ।",
+     "यज्ञानां जपयज्ञोऽस्मि · स्थावराणां हिमालयः ॥ २५ ॥"
     ],
     "te": [
      "మహర్షీణాం భృగుర్ అహం గిరామ్ అస్మ్యేకమ్ అక్షరమ్ ।",
@@ -324026,8 +324026,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अश्वत्थः सर्ववृक्षाणां देवर्षीणां च नारदः ।",
-    "गन्धर्वाणां चित्ररथः सिद्धानां कपिलो मुनिः ॥ २६॥"
+    "अश्वत्थः सर्ववृक्षाणां · देवर्षीणां च नारदः ।",
+    "गन्धर्वाणां चित्ररथः · सिद्धानां कपिलो मुनिः ॥ २६॥"
    ],
    "te": [
     "అశ్వత్థః సర్వ-వృక్షాణాం దేవర్షీణాం చ నారదః ।",
@@ -324040,13 +324040,13 @@
    "te_meaning": "అన్ని చెట్లలో అశ్వత్థ (రావి) వృక్షాన్ని, దేవర్షులలో నారదుడిని, గంధర్వులలో చిత్రరథుడిని, సిద్ధులలో కపిల మునిని నేనే.",
    "en_meaning": "Among all trees, I am the Ashvattha tree, and among divine sages, Narada. Among the Gandharvas, I am Citraratha; among the perfected ones, I am the sage Kapila.",
    "words": "aśvatthaḥ (the banyan tree), sarva-vṛkṣāṇām (amongst all trees), deva-ṛṣīṇām (amongst celestial sages), cha (and), nāradaḥ (Narad), gandharvāṇām (amongst the gandharvas), chitrarathaḥ (Chitrarath), siddhānām (of all those who are perfected), kapilaḥ muniḥ (sage Kapil)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 25,
    "split": {
     "deva": [
-     "अश्वत्थः सर्व वृक्षाणां देवर्षीणां च नारदः ।",
-     "गन्धर्वाणां चित्ररथः सिद्धानां कपिलो मुनिः ॥ २६ ॥"
+     "अश्वत्थः सर्व वृक्षाणां · देवर्षीणां च नारदः ।",
+     "गन्धर्वाणां चित्ररथः · सिद्धानां कपिलो मुनिः ॥ २६ ॥"
     ],
     "te": [
      "అశ్వత్థః సర్వ వృక్షాణాం దేవర్షీణాం చ నారదః ।",
@@ -324069,8 +324069,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "उच्चैःश्रवसमश्वानां विद्धि माममृतोद्भवम् ।",
-    "ऐरावतं गजेन्द्राणां नराणां च नराधिपम् ॥ २७॥"
+    "उच्चैःश्रवसमश्वानां · विद्धि माममृतोद्भवम् ।",
+    "ऐरावतं गजेन्द्राणां · नराणां च नराधिपम् ॥ २७॥"
    ],
    "te": [
     "ఉచ్చైఃశ్రవసమశ్వానాం విద్ధి మామమృతోద్భవమ్ ।",
@@ -324083,13 +324083,13 @@
    "te_meaning": "గుర్రాలలో అమృతంతో పాటు పుట్టిన ఉచ్చైఃశ్రవాన్ని, గజరాజులలో ఐరావతాన్ని, మనుషులలో రాజును నేనే అని తెలుసుకో.",
    "en_meaning": "Among horses, know Me to be Uccaihsravas, born from nectar; Airavata among the lordly elephants; and among men, the King of men.",
    "words": "uchchaiḥśravasam (Uchchaihshrava), aśvānām (amongst horses), viddhi (know), mām (me), amṛta-udbhavam (begotten from the churning of the ocean of nectar), airāvatam (Airavata), gaja-indrāṇām (amongst all lordly elephants), narāṇām (amongst humans), cha (and), nara-adhipam (the king)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 26,
    "split": {
     "deva": [
-     "उच्चैःश्रवसम् अश्वानां विद्धि माम् अमृतोद्भवम् ।",
-     "ऐरावतं गजेन्द्राणां नराणां च नराधिपम् ॥ २७ ॥"
+     "उच्चैःश्रवसम् अश्वानां · विद्धि माम् अमृतोद्भवम् ।",
+     "ऐरावतं गजेन्द्राणां · नराणां च नराधिपम् ॥ २७ ॥"
     ],
     "te": [
      "ఉచ్చైఃశ్రవసమ్ అశ్వానాం విద్ధి మామ్ అమృతోద్భవమ్ ।",
@@ -324112,8 +324112,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "आयुधानामहं वज्रं धेनूनामस्मि कामधुक् ।",
-    "प्रजनश्चास्मि कन्दर्पः सर्पाणामस्मि वासुकिः ॥ २८॥"
+    "आयुधानामहं वज्रं · धेनूनामस्मि कामधुक् ।",
+    "प्रजनश्चास्मि कन्दर्पः · सर्पाणामस्मि वासुकिः ॥ २८॥"
    ],
    "te": [
     "ఆయుధానామహం వజ్రం ధేనూనామస్మి కామధుక్ ।",
@@ -324126,13 +324126,13 @@
    "te_meaning": "ఆయుధాలలో వజ్రాయుధాన్ని, ఆవులలో కామధేనువును, సంతానాన్ని కలిగించే మన్మథుడిని, సర్పాలలో వాసుకిని నేనే.",
    "en_meaning": "Among weapons I am the thunderbolt; among cows I am Kamadhenu. I am Kandarpa, the Progenitor, and among serpents I am Vasuki.",
    "words": "āyudhānām (amongst weapons), aham (I), vajram (the Vajra (thunderbolt)), dhenūnām (amongst cows), asmi (I am), kāma-dhuk (Kamdhenu), prajanaḥ (amongst causes for procreation), cha (and), asmi (I am), kandarpaḥ (Kaamdev, the god of love), sarpāṇām (amongst serpents), asmi (I am), vāsukiḥ (serpent Vasuki)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 27,
    "split": {
     "deva": [
-     "आयुधानाम् अहं वज्रं धेनूनाम् अस्मि कामधुक् ।",
-     "प्रजनश् चास्मि कन्दर्पः सर्पाणाम् अस्मि वासुकिः ॥ २८ ॥"
+     "आयुधानाम् अहं वज्रं · धेनूनाम् अस्मि कामधुक् ।",
+     "प्रजनश् चास्मि कन्दर्पः · सर्पाणाम् अस्मि वासुकिः ॥ २८ ॥"
     ],
     "te": [
      "ఆయుధానామ్ అహం వజ్రం ధేనూనామ్ అస్మి కామధుక్ ।",
@@ -324155,8 +324155,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अनन्तश्चास्मि नागानां वरुणो यादसामहम् ।",
-    "पितृ़णामर्यमा चास्मि यमः संयमतामहम् ॥ २९॥"
+    "अनन्तश्चास्मि नागानां · वरुणो यादसामहम् ।",
+    "पितृ़णामर्यमा चास्मि · यमः संयमतामहम् ॥ २९॥"
    ],
    "te": [
     "అనంతశ్చాస్మి నాగానాం వరుణో యాదసామహమ్ ।",
@@ -324169,13 +324169,13 @@
    "te_meaning": "నాగులలో అనంతుడిని (ఆదిశేషుడిని), జల దేవతలలో వరుణుడిని, పితృదేవతలలో అర్యముడిని, శాసించేవారిలో యముడిని నేనే.",
    "en_meaning": "Among snakes, I am Ananta; among gods of the waters, Varuna; among the manes, Aryama; and among the maintainers of law and order, I am Yama (King of death).",
    "words": "anantaḥ (Anant), cha (and), asmi (I am), nāgānām (amongst snakes), varuṇaḥ (the celestial god of the ocean), yādasām (amongst aquatics), aham (I), pitṝīṇām (amongst the departed ancestors), aryamā (Aryama), cha (and), asmi (am), yamaḥ (the celestial god of death), sanyamatām (amongst dispensers of law), aham (I)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 28,
    "split": {
     "deva": [
-     "अनन्तश्चास्मि नागानां वरुणो यादसाम् अहम् ।",
-     "पितृ़णाम् अर्यमा चास्मि यमः संयमताम् अहम् ॥ २९ ॥"
+     "अनन्तश्चास्मि नागानां · वरुणो यादसाम् अहम् ।",
+     "पितृ़णाम् अर्यमा चास्मि · यमः संयमताम् अहम् ॥ २९ ॥"
     ],
     "te": [
      "అనంతశ్చాస్మి నాగానాం వరుణో యాదసామ్ అహమ్ ।",
@@ -324198,8 +324198,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "प्रह्लादश्चास्मि दैत्यानां कालः कलयतामहम् ।",
-    "मृगाणां च मृगेन्द्रोऽहं वैनतेयश्च पक्षिणाम् ॥ ३०॥"
+    "प्रह्लादश्चास्मि दैत्यानां · कालः कलयतामहम् ।",
+    "मृगाणां च मृगेन्द्रोऽहं · वैनतेयश्च पक्षिणाम् ॥ ३०॥"
    ],
    "te": [
     "ప్రహ్లాదశ్-చాస్మి దైత్యానాం కాలః కలయతామహమ్ ।",
@@ -324212,13 +324212,13 @@
    "te_meaning": "దైత్యులలో ప్రహ్లాదుడిని, లెక్కించేవారిలో కాలాన్ని, మృగాలలో సింహాన్ని, పక్షులలో గరుత్మంతుడిని నేనే.",
    "en_meaning": "Among demons, I am Prahlada, and among reckoners of time, I am Time. Among animals, I am the lion, and among birds, I am Garuda.",
    "words": "prahlādaḥ (Prahlad), cha (and), asmi (I am), daityānām (of the demons), kālaḥ (time), kalayatām (of all that controls), aham (I), mṛgāṇām (amongst animals), cha (and), mṛga-indraḥ (the lion), aham (I), vainateyaḥ (Garud), cha (and), pakṣiṇām (amongst birds)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 29,
    "split": {
     "deva": [
-     "प्रह्लादश् चास्मि दैत्यानां कालः कलयताम् अहम् ।",
-     "मृगाणां च मृगेन्द्रोऽहं वैनतेयश् च पक्षिणाम् ॥ ३० ॥"
+     "प्रह्लादश् चास्मि दैत्यानां · कालः कलयताम् अहम् ।",
+     "मृगाणां च मृगेन्द्रोऽहं · वैनतेयश् च पक्षिणाम् ॥ ३० ॥"
     ],
     "te": [
      "ప్రహ్లాదశ్ చాస్మి దైత్యానాం కాలః కలయతామ్ అహమ్ ।",
@@ -324241,8 +324241,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "पवनः पवतामस्मि रामः शस्त्रभृतामहम् ।",
-    "झषाणां मकरश्चास्मि स्रोतसामस्मि जाह्नवी ॥ ३१॥"
+    "पवनः पवतामस्मि · रामः शस्त्रभृतामहम् ।",
+    "झषाणां मकरश्चास्मि · स्रोतसामस्मि जाह्नवी ॥ ३१॥"
    ],
    "te": [
     "పవనః పవతామస్మి రామః శస్త్ర-భృతామహమ్ ।",
@@ -324255,13 +324255,13 @@
    "te_meaning": "పవిత్రం చేసేవాటిలో వాయువును, ఆయుధధారులలో శ్రీరాముడిని, చేపలలో మొసలిని, నదులలో గంగను నేనే.",
    "en_meaning": "Of the purifiers, I am the air; among the wielders of weapons, I am Rama. Among fishes, I am the shark; among rivers, I am Ganga.",
    "words": "pavanaḥ (the wind), pavatām (of all that purifies), asmi (I am), rāmaḥ (Ram), śastra-bhṛtām (of the carriers of weapons), aham (I am), jhaṣāṇām (of all acquatics), makaraḥ (crocodile), cha (also), asmi (I am), srotasām (of flowing rivers), asmi (I am), jāhnavī (the Ganges)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 30,
    "split": {
     "deva": [
-     "पवनः पवताम् अस्मि रामः शस्त्रभृताम् अहम् ।",
-     "झषाणां मकरश् चास्मि स्रोतसाम् अस्मि जाह्नवी ॥ ३१ ॥"
+     "पवनः पवताम् अस्मि · रामः शस्त्रभृताम् अहम् ।",
+     "झषाणां मकरश् चास्मि · स्रोतसाम् अस्मि जाह्नवी ॥ ३१ ॥"
     ],
     "te": [
      "పవనః పవతామ్ అస్మి రామః శస్త్రభృతామ్ అహమ్ ।",
@@ -324284,8 +324284,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सर्गाणामादिरन्तश्च मध्यं चैवाहमर्जुन ।",
-    "अध्यात्मविद्या विद्यानां वादः प्रवदतामहम् ॥ ३२॥"
+    "सर्गाणामादिरन्तश्च · मध्यं चैवाहमर्जुन ।",
+    "अध्यात्मविद्या विद्यानां · वादः प्रवदतामहम् ॥ ३२॥"
    ],
    "te": [
     "సర్గాణామాదిరంతశ్-చ మధ్యం చైవాహమర్జున ।",
@@ -324298,13 +324298,13 @@
    "te_meaning": "అర్జునా, సృష్టికి ఆది, మధ్య, అంతం నేనే; విద్యలలో ఆధ్యాత్మ విద్యను, వాదించేవారిలో (సత్యం కోసం చేసే) వాదాన్ని నేనే.",
    "en_meaning": "O Arjuna, of creations I am the beginning, the middle, and the end; I am the knowledge of the Self among knowledge; of those who debate, I am vada.",
    "words": "sargāṇām (of all creations), ādiḥ (the beginning), antaḥ (end), cha (and), madhyam (middle), cha (and), eva (indeed), aham (I), arjuna (Arjun), adhyātma-vidyā (science of spirituality), vidyānām (amongst sciences), vādaḥ (the logical conclusion), pravadatām (of debates), aham (I)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 31,
    "split": {
     "deva": [
-     "सर्गाणाम् आदिर् अन्तश् च मध्यं चैवाहम् अर्जुन ।",
-     "अध्यात्म विद्या विद्यानां वादः प्रवदताम् अहम् ॥ ३२ ॥"
+     "सर्गाणाम् आदिर् अन्तश् च · मध्यं चैवाहम् अर्जुन ।",
+     "अध्यात्म विद्या विद्यानां · वादः प्रवदताम् अहम् ॥ ३२ ॥"
     ],
     "te": [
      "సర్గాణామ్ ఆదిర్ అంతశ్ చ మధ్యం చైవాహమ్ అర్జున ।",
@@ -324327,8 +324327,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अक्षराणामकारोऽस्मि द्वन्द्वः सामासिकस्य च ।",
-    "अहमेवाक्षयः कालो धाताऽहं विश्वतोमुखः ॥ ३३॥"
+    "अक्षराणामकारोऽस्मि · द्वन्द्वः सामासिकस्य च ।",
+    "अहमेवाक्षयः कालः · धाताऽहं विश्वतोमुखः ॥ ३३॥"
    ],
    "te": [
     "అక్షరాణామ-కారోఽస్మి ద్వంద్వః సామాసికస్య చ ।",
@@ -324341,13 +324341,13 @@
    "te_meaning": "అక్షరాలలో “అ” కారాన్ని, సమాసాలలో ద్వంద్వ సమాసాన్ని నేనే. అంతం లేని కాలాన్ని నేనే; అన్ని వైపులా ముఖాలు గల విధాతను (కర్మఫల దాతను) నేనే.",
    "en_meaning": "Of the letters, I am the letter A, and of the group of compound words, I am the compound called Dvandva. I am Myself the infinite time; I am the Dispenser with faces everywhere.",
    "words": "akṣarāṇām (amongst all letters), a-kāraḥ (the beginning letter “A”), asmi (I am), dvandvaḥ (the dual), sāmāsikasya (amongst grammatical compounds), cha (and), aham (I), eva (only), akṣayaḥ (endless), kālaḥ (time), dhātā (amongst the creators), aham (I), viśwataḥ-mukhaḥ (Brahma)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 32,
    "split": {
     "deva": [
-     "अक्षराणाम् अकारोऽस्मि द्वन्द्वः सामासिकस्य च ।",
-     "अहम् एवाक्षयः कालो धाताऽहं विश्वतो मुखः ॥ ३३ ॥"
+     "अक्षराणाम् अकारोऽस्मि · द्वन्द्वः सामासिकस्य च ।",
+     "अहम् एवाक्षयः कालः · धाताऽहं विश्वतो मुखः ॥ ३३ ॥"
     ],
     "te": [
      "అక్షరాణామ్ అకారోఽస్మి ద్వంద్వః సామాసికస్య చ ।",
@@ -324370,8 +324370,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मृत्युः सर्वहरश्चाहमुद्भवश्च भविष्यताम् ।",
-    "कीर्तिः श्रीर्वाक्च नारीणां स्मृतिर्मेधा धृतिः क्षमा ॥ ३४॥"
+    "मृत्युः सर्वहरश्चाहम् · उद्भवश्च भविष्यताम् ।",
+    "कीर्तिः श्रीर्वाक्च नारीणां · स्मृतिर्मेधा धृतिः क्षमा ॥ ३४॥"
    ],
    "te": [
     "మృత్యుః సర్వ-హరశ్-చాహముద్భవశ్-చ భవిష్యతామ్ ।",
@@ -324384,13 +324384,13 @@
    "te_meaning": "అన్నింటినీ హరించే మృత్యువును, రాబోయేవాటి పుట్టుకను నేనే. స్త్రీ గుణాలలో కీర్తి, సంపద, వాక్కు, జ్ఞాపకశక్తి, మేధ, ధైర్యం, క్షమ నేనే.",
    "en_meaning": "And I am Death, the destroyer of all; and the bestower of prosperity to those destined to be prosperous. Of the feminine (I am) fame, beauty, speech, memory, intelligence, fortitude, and forbearance.",
    "words": "mṛtyuḥ (death), sarva-haraḥ (all-devouring), cha (and), aham (I), udbhavaḥ (the origin), cha (and), bhaviṣyatām (those things that are yet to be), kīrtiḥ (fame), śrīḥ (prospective), vāk (fine speech), cha (and), nārīṇām (amongst feminine qualities), smṛtiḥ (memory), medhā (intelligence), dhṛtiḥ (courage), kṣamā (forgiveness)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 33,
    "split": {
     "deva": [
-     "मृत्युः सर्वहरश् चाहम् उद्भवश् च भविष्यताम् ।",
-     "कीर्तिः श्रीर् वाक् च नारीणां स्मृतिर् मेधा धृतिः क्षमा ॥ ३४ ॥"
+     "मृत्युः सर्वहरश् चाहम् · उद्भवश् च भविष्यताम् ।",
+     "कीर्तिः श्रीर् वाक् च नारीणां · स्मृतिर् मेधा धृतिः क्षमा ॥ ३४ ॥"
     ],
     "te": [
      "మృత్యుః సర్వహరశ్ చాహమ్ ఉద్భవశ్ చ భవిష్యతామ్ ।",
@@ -324413,8 +324413,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "बृहत्साम तथा साम्नां गायत्री छन्दसामहम् ।",
-    "मासानां मार्गशीर्षोऽहमृतूनां कुसुमाकरः ॥ ३५॥"
+    "बृहत्साम तथा साम्नां · गायत्री छन्दसामहम् ।",
+    "मासानां मार्गशीर्षोऽहम् · ऋतूनां कुसुमाकरः ॥ ३५॥"
    ],
    "te": [
     "బృహత్-సామ తథా సామ్నాం గాయత్రీ ఛందసామహమ్ ।",
@@ -324427,13 +324427,13 @@
    "te_meaning": "సామ గానాలలో బృహత్సామాన్ని, ఛందస్సులలో గాయత్రిని, నెలలలో మార్గశిర మాసాన్ని, ఋతువులలో వసంతాన్ని నేనే.",
    "en_meaning": "I am also the Brhat-sama of the Sama-mantras; of the meters, Gayatri. Of the months, I am Marga-sirsa, and of the seasons, spring.",
    "words": "bṛhat-sāma (the Brihatsama), tathā (also), sāmnām (amongst the hymns in the Sama Veda), gāyatrī (the Gayatri mantra), chhandasām (amongst poetic meters), aham (I), māsānām (of the twelve months), mārga-śīrṣaḥ (the month of November-December), aham (I), ṛtūnām (of all seasons), kusuma-ākaraḥ (spring)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 34,
    "split": {
     "deva": [
-     "बृहत् साम तथा साम्नां गायत्री छन्दसाम् अहम् ।",
-     "मासानां मार्गशीर्षोऽहम् ऋतूनां कुसुमाकरः ॥ ३५ ॥"
+     "बृहत् साम तथा साम्नां · गायत्री छन्दसाम् अहम् ।",
+     "मासानां मार्गशीर्षोऽहम् · ऋतूनां कुसुमाकरः ॥ ३५ ॥"
     ],
     "te": [
      "బృహత్ సామ తథా సామ్నాం గాయత్రీ ఛందసామ్ అహమ్ ।",
@@ -324456,8 +324456,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम् ।",
-    "जयोऽस्मि व्यवसायोऽस्मि सत्त्वं सत्त्ववतामहम् ॥ ३६॥"
+    "द्यूतं छलयतामस्मि · तेजस्तेजस्विनामहम् ।",
+    "जयोऽस्मि व्यवसायोऽस्मि · सत्त्वं सत्त्ववतामहम् ॥ ३६॥"
    ],
    "te": [
     "ద్యూతం ఛలయతామస్మి తేజస్-తేజస్వినామహమ్ ।",
@@ -324470,13 +324470,13 @@
    "te_meaning": "మోసగాళ్ళలో జూదాన్ని, తేజస్వులలో తేజస్సును నేనే. విజయాన్ని, ప్రయత్నాన్ని (నిశ్చయాన్ని), సత్త్వగుణం గలవారిలో సత్త్వాన్ని నేనే.",
    "en_meaning": "Of the fraudulent, I am the gambling; I am the irresistible end of the mighty. I am excellence, I am effort, I am the sattva quality of those possessed of sattva.",
    "words": "dyūtam (gambling), chhalayatām (of all cheats), asmi (I am), tejaḥ (the splendor), tejasvinām (of the splendid), aham (I), jayaḥ (victory), asmi (I am), vyavasāyaḥ (firm resolve), asmi (I am), sattvam (virtue), sattva-vatām (of the virtuous), aham (I)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 35,
    "split": {
     "deva": [
-     "द्यूतं छलयताम् अस्मि तेजस् तेजस्विनाम् अहम् ।",
-     "जयोऽस्मि व्यवसायोऽस्मि सत्त्वं सत्त्ववताम् अहम् ॥ ३६ ॥"
+     "द्यूतं छलयताम् अस्मि · तेजस् तेजस्विनाम् अहम् ।",
+     "जयोऽस्मि व्यवसायोऽस्मि · सत्त्वं सत्त्ववताम् अहम् ॥ ३६ ॥"
     ],
     "te": [
      "ద్యూతం ఛలయతామ్ అస్మి తేజస్ తేజస్వినామ్ అహమ్ ।",
@@ -324499,8 +324499,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनंजयः ।",
-    "मुनीनामप्यहं व्यासः कवीनामुशना कविः ॥ ३७॥"
+    "वृष्णीनां वासुदेवोऽस्मि · पाण्डवानां धनंजयः ।",
+    "मुनीनामप्यहं व्यासः · कवीनामुशना कविः ॥ ३७॥"
    ],
    "te": [
     "వృష్ణీనాం వాసుదేవోఽస్మి పాండవానాం ధనంజయః ।",
@@ -324513,13 +324513,13 @@
    "te_meaning": "వృష్ణి వంశీయులలో వాసుదేవుడిని, పాండవులలో ధనంజయుడిని (అర్జునుడిని), మునులలో వ్యాసుడిని, కవులలో శుక్రాచార్యుడిని నేనే.",
    "en_meaning": "Of the Vrsnis, I am Vasudeva; of the Pandavas, Dhananjaya (Arjuna). Of the wise, I am Vyasa; of the omniscient, the omniscient Usanas.",
    "words": "vṛṣṇīnām (amongst the descendants of Vrishni), vāsudevaḥ (Krishna, the son of Vasudev), asmi (I am), pāṇḍavānām (amongst the Pandavas), dhanañjayaḥ (Arjun, the conqueror of wealth), munīnām (amongst the sages), api (also), aham (I), vyāsaḥ (Ved Vyas), kavīnām (amongst the great thinkers), uśanā (Shukracharya), kaviḥ (the thinker)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 36,
    "split": {
     "deva": [
-     "वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनंजयः ।",
-     "मुनीनाम् अप्यहं व्यासः कवीनाम् उशना कविः ॥ ३७ ॥"
+     "वृष्णीनां वासुदेवोऽस्मि · पाण्डवानां धनंजयः ।",
+     "मुनीनाम् अप्यहं व्यासः · कवीनाम् उशना कविः ॥ ३७ ॥"
     ],
     "te": [
      "వృష్ణీనాం వాసుదేవోఽస్మి పాండవానాం ధనంజయః ।",
@@ -324542,8 +324542,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम् ।",
-    "मौनं चैवास्मि गुह्यानां ज्ञानं ज्ञानवतामहम् ॥ ३८॥"
+    "दण्डो दमयतामस्मि · नीतिरस्मि जिगीषताम् ।",
+    "मौनं चैवास्मि गुह्यानां · ज्ञानं ज्ञानवतामहम् ॥ ३८॥"
    ],
    "te": [
     "దండో దమయతామస్మి నీతిరస్మి జిగీషతామ్ ।",
@@ -324556,13 +324556,13 @@
    "te_meaning": "శిక్షించేవారిలో దండాన్ని, జయించాలనుకునేవారిలో నీతిని, రహస్యాలలో మౌనాన్ని, జ్ఞానులలో జ్ఞానాన్ని నేనే.",
    "en_meaning": "Of the punishers, I am the rod; I am the righteous policy of those who desire to conquer. And of things secret, I am verily silence; I am the knowledge of the wise.",
    "words": "daṇḍaḥ (punishment), damayatām (amongst means of preventing lawlessness), asmi (I am), nītiḥ (proper conduct), asmi (I am), jigīṣatām (amongst those who seek victory), maunam (silence), cha (and), eva (also), asmi (I am), guhyānām (amongst secrets), jñānam (wisdom), jñāna-vatām (in the wise), aham (I)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 37,
    "split": {
     "deva": [
-     "दण्डो दमयताम् अस्मि नीतिर् अस्मि जिगीषताम् ।",
-     "मौनं चैवास्मि गुह्यानां ज्ञानं ज्ञानवताम् अहम् ॥ ३८ ॥"
+     "दण्डो दमयताम् अस्मि · नीतिर् अस्मि जिगीषताम् ।",
+     "मौनं चैवास्मि गुह्यानां · ज्ञानं ज्ञानवताम् अहम् ॥ ३८ ॥"
     ],
     "te": [
      "దండో దమయతామ్ అస్మి నీతిర్ అస్మి జిగీషతామ్ ।",
@@ -324585,8 +324585,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यच्चापि सर्वभूतानां बीजं तदहमर्जुन ।",
-    "न तदस्ति विना यत्स्यान्मया भूतं चराचरम् ॥ ३९॥"
+    "यच्चापि सर्वभूतानां · बीजं तदहमर्जुन ।",
+    "न तदस्ति विना यत्स्यात् · मया भूतं चराचरम् ॥ ३९॥"
    ],
    "te": [
     "యచ్-చాపి సర్వ-భూతానాం బీజం తదహమర్జున ।",
@@ -324599,13 +324599,13 @@
    "te_meaning": "అర్జునా, అన్ని జీవులకూ బీజం నేనే. కదిలేవి గానీ, కదలనివి గానీ, నేను లేకుండా ఉండగలిగేది ఏదీ లేదు.",
    "en_meaning": "Moreover, O Arjuna, I am the seed of all beings. There is nothing, moving or non-moving, that can exist without Me.",
    "words": "yat (which), cha (and), api (also), sarva-bhūtānām (of all living beings), bījam (generating seed), tat (that), aham (I), arjuna (Arjun), na (not), tat (that), asti (is), vinā (without), yat (which), syāt (may exist), mayā (me), bhūtam (creature), chara-acharam (moving and nonmoving)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 38,
    "split": {
     "deva": [
-     "यच् चापि सर्व भूतानां बीजं तद् अहम् अर्जुन ।",
-     "न तद् अस्ति विना यत् स्यान् मया भूतं चराचरम् ॥ ३९ ॥"
+     "यच् चापि सर्व भूतानां · बीजं तद् अहम् अर्जुन ।",
+     "न तद् अस्ति विना यत् स्यात् · मया भूतं चराचरम् ॥ ३९ ॥"
     ],
     "te": [
      "యచ్ చాపి సర్వ భూతానాం బీజం తద్ అహమ్ అర్జున ।",
@@ -324628,8 +324628,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "नान्तोऽस्ति मम दिव्यानां विभूतीनां परंतप ।",
-    "एष तूद्देशतः प्रोक्तो विभूतेर्विस्तरो मया ॥ ४०॥"
+    "नान्तोऽस्ति मम दिव्यानां · विभूतीनां परंतप ।",
+    "एष तूद्देशतः प्रोक्तः · विभूतेर्विस्तरो मया ॥ ४०॥"
    ],
    "te": [
     "నాంతోఽస్తి మమ దివ్యానాం విభూతీనాం పరంతప ।",
@@ -324642,13 +324642,13 @@
    "te_meaning": "పరంతపా, నా దివ్య విభూతులకు అంతం లేదు. నా విభూతుల విస్తారాన్ని ఇక్కడ నేను కేవలం ఉదాహరణగా మాత్రమే చెప్పాను.",
    "en_meaning": "O destroyer of enemies, there is no limit to My divine manifestations. This description of My manifestations, however, has been stated by Me as an illustration.",
    "words": "na (not), antaḥ (end), asti (is), mama (my), divyānām (divine), vibhūtīnām (manifestations), parantapa (Arjun, the conqueror of the enemies), eṣaḥ (this), tu (but), uddeśataḥ (just one portion), proktaḥ (declared), vibhūteḥ (of (my) glories), vistaraḥ (the breath of the topic), mayā (by me)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 39,
    "split": {
     "deva": [
-     "नान्तोऽस्ति मम दिव्यानां विभूतीनां परंतप ।",
-     "एष तूद्देशतः प्रोक्तो विभूतेर् विस्तरो मया ॥ ४० ॥"
+     "नान्तोऽस्ति मम दिव्यानां · विभूतीनां परंतप ।",
+     "एष तूद्देशतः प्रोक्तः · विभूतेर् विस्तरो मया ॥ ४० ॥"
     ],
     "te": [
      "నాంతోఽస్తి మమ దివ్యానాం విభూతీనాం పరంతప ।",
@@ -324671,8 +324671,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यद्यद्विभूतिमत्सत्त्वं श्रीमदूर्जितमेव वा ।",
-    "तत्तदेवावगच्छ त्वं मम तेजोंऽशसंभवम् ॥ ४१॥"
+    "यद्यद्विभूतिमत्सत्त्वं · श्रीमदूर्जितमेव वा ।",
+    "तत्तदेवावगच्छ त्वं · मम तेजोंऽशसंभवम् ॥ ४१॥"
    ],
    "te": [
     "యద్-యద్-విభూతిమత్-సత్త్వం శ్రీమదూర్జితమేవ వా ।",
@@ -324685,13 +324685,13 @@
    "te_meaning": "ఏది మహిమ గలదో, సంపద గలదో, తేజస్సు గలదో, అదంతా నా తేజస్సులోని ఒక అంశం నుండే పుట్టిందని తెలుసుకో.",
    "en_meaning": "Whatever object is verily endowed with majesty, possessed of prosperity, or is energetic, you know for certain each of them as having a part of My power as its source.",
    "words": "yat yat (whatever), vibhūtimat (opulent), sattvam (being), śrī-mat (beautiful), ūrjitam (glorious), eva (also), vā (or), tat tat (all that), eva (only), avagachchha (know), tvam (you), mama (my), tejaḥ-anśa-sambhavam (splendor), anśa (a part), sambhavam (born of)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 40,
    "split": {
     "deva": [
-     "यद् यद् विभूतिमत् सत्त्वं श्रीमद् ऊर्जितम् एव वा ।",
-     "तत् तद् एवावगच्छ त्वं मम तेजोंऽश संभवम् ॥ ४१ ॥"
+     "यद् यद् विभूतिमत् सत्त्वं · श्रीमद् ऊर्जितम् एव वा ।",
+     "तत् तद् एवावगच्छ त्वं · मम तेजोंऽश संभवम् ॥ ४१ ॥"
     ],
     "te": [
      "యద్ యద్ విభూతిమత్ సత్త్వం శ్రీమద్ ఊర్జితమ్ ఏవ వా ।",
@@ -324714,8 +324714,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अथवा बहुनैतेन किं ज्ञातेन तवार्जुन ।",
-    "विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत् ॥ ४२॥"
+    "अथवा बहुनैतेन · किं ज्ञातेन तवार्जुन ।",
+    "विष्टभ्याहमिदं कृत्स्नम् · एकांशेन स्थितो जगत् ॥ ४२॥"
    ],
    "te": [
     "అథ-వా బహునైతేన కిం జ్ఞాతేన తవార్జున ।",
@@ -324728,13 +324728,13 @@
    "te_meaning": "అయినా అర్జునా, ఇవన్నీ వివరంగా తెలుసుకోవడం వల్ల నీకు ఏం ప్రయోజనం? నేను నా ఒక్క అంశంతోనే ఈ జగత్తు మొత్తాన్ని నిలబెట్టి ఉన్నాను.",
    "en_meaning": "Or, on the other hand, what is the need for you to know this extensively, O Arjuna? I remain sustaining this whole creation in a special way with a part of Myself.",
    "words": "athavā (or), bahunā (detailed), etena (by this), kim (what), jñātena tava (can be known by you), arjuna (Arjun), viṣṭabhya (pervade and support), aham (I), idam (this), kṛtsnam (entire), eka (by one), anśena (fraction), sthitaḥ (am situated), jagat (creation)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_10_vibhuti_yoga.html",
    "block": 41,
    "split": {
     "deva": [
-     "अथ वा बहुनैतेन किं ज्ञातेन तवार्जुन ।",
-     "विष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगत् ॥ ४२ ॥"
+     "अथ वा बहुनैतेन · किं ज्ञातेन तवार्जुन ।",
+     "विष्टभ्याहम् इदं कृत्स्नम् · एकांशेन स्थितो जगत् ॥ ४२ ॥"
     ],
     "te": [
      "అథ వా బహునైతేన కిం జ్ఞాతేన తవార్జున ।",
