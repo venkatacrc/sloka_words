@@ -34,7 +34,12 @@ enum GitaColophon {
         return n
     }
 
-    static func opening(_ chapter: Int) -> String { "अथ \(ordinals[chapter - 1])ोऽध्यायः" }
+    static func opening(_ chapter: Int) -> String { 
+    	// The yoga names are stored in their closing form (…योगो); the opening needs the visarga (…योगः).
+    	var yoga = yogas[chapter - 1].unicodeScalars
+    	if yoga.last == "ो" { yoga.removeLast() }
+    	return "ॐ श्रीपरमात्मने नमः अथ \(ordinals[chapter - 1])ोऽध्यायः \(String(yoga))ः"
+    }
 
     static func closing(_ chapter: Int) -> String {
         "इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे "
