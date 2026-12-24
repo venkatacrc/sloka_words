@@ -327982,8 +327982,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "प्रकृतिं पुरुषं चैव क्षेत्रं क्षेत्रज्ञमेव च ।",
-    "एतद्वेदितुमिच्छामि ज्ञानं ज्ञेयं च केशव ॥ १॥"
+    "प्रकृतिं पुरुषं चैव · क्षेत्रं क्षेत्रज्ञमेव च ।",
+    "एतद्वेदितुमिच्छामि · ज्ञानं ज्ञेयं च केशव ॥ १॥"
    ],
    "te": [
     "ప్రకృతిం పురుషం చైవ క్షేత్రం క్షేత్ర-జ్ఞమేవ చ ।",
@@ -327996,13 +327996,13 @@
    "te_meaning": "అర్జునుడు అడిగాడు: కేశవా, ప్రకృతి, పురుషుడు, క్షేత్రం, క్షేత్రజ్ఞుడు, జ్ఞానం, తెలుసుకోవలసినది (జ్ఞేయం) — వీటి గురించి తెలుసుకోవాలనుకుంటున్నాను.",
    "en_meaning": "I wish to learn about Nature and the Spirit, the field and the knower of the field, knowledge and that which ought to be known, O Keśava.",
    "words": "prakṛtim (material nature), puruṣam (the enjoyer), cha (and), eva (indeed), kṣetram (the field of activities), kṣetra-jñam (the knower of the field), eva (even), cha (also), etat (this), veditum (to know), ichchhāmi (I wish), jñānam (knowledge), jñeyam (the goal of knowledge), cha (and), keśava (Krishna, the killer of the demon named Keshi)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 0,
    "split": {
     "deva": [
-     "प्रकृतिं पुरुषं चैव क्षेत्रं क्षेत्रज्ञम् एव च ।",
-     "एतद् वेदितुम् इच्छामि ज्ञानं ज्ञेयं च केशव ॥ १ ॥"
+     "प्रकृतिं पुरुषं चैव · क्षेत्रं क्षेत्रज्ञम् एव च ।",
+     "एतद् वेदितुम् इच्छामि · ज्ञानं ज्ञेयं च केशव ॥ १ ॥"
     ],
     "te": [
      "ప్రకృతిం పురుషం చైవ క్షేత్రం క్షేత్రజ్ఞమ్ ఏవ చ ।",
@@ -328025,8 +328025,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते ।",
-    "एतद्यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद्विदः ॥ २॥"
+    "इदं शरीरं कौन्तेय · क्षेत्रमित्यभिधीयते ।",
+    "एतद्यो वेत्ति तं प्राहुः · क्षेत्रज्ञ इति तद्विदः ॥ २॥"
    ],
    "te": [
     "ఇదం శరీరం కౌంతేయ క్షేత్రమిత్యభిధీయతే ।",
@@ -328039,13 +328039,13 @@
    "te_meaning": "శ్రీ భగవానుడు అన్నారు: కౌంతేయా, ఈ శరీరాన్ని క్షేత్రం (పొలం) అంటారు. దీనిని తెలుసుకునేవానిని, తత్త్వం తెలిసినవారు క్షేత్రజ్ఞుడు అంటారు.",
    "en_meaning": "O son of Kunti, this body is referred to as the 'field'. Those who are versed in this call him who is conscious of it the 'knower of the field'.\"",
    "words": "idam (this), śarīram (body), kaunteya (Arjun, the son of Kunti), kṣetram (the field of activities), iti (thus), abhidhīyate (is termed as), etat (this), yaḥ (one who), vetti (knows), tam (that person), prāhuḥ (is called), kṣetra-jñaḥ (the knower of the field), iti (thus), tat-vidaḥ (those who discern the truth)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 1,
    "split": {
     "deva": [
-     "इदं शरीरं कौन्तेय क्षेत्रम् इत्य् अभिधीयते ।",
-     "एतद् यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद् विदः ॥ २ ॥"
+     "इदं शरीरं कौन्तेय · क्षेत्रम् इत्य् अभिधीयते ।",
+     "एतद् यो वेत्ति तं प्राहुः · क्षेत्रज्ञ इति तद् विदः ॥ २ ॥"
     ],
     "te": [
      "ఇదం శరీరం కౌంతేయ క్షేత్రమ్ ఇత్య్ అభిధీయతే ।",
@@ -328068,8 +328068,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत ।",
-    "क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम ॥ ३॥"
+    "क्षेत्रज्ञं चापि मां विद्धि · सर्वक्षेत्रेषु भारत ।",
+    "क्षेत्रक्षेत्रज्ञयोर्ज्ञानं · यत्तज्ज्ञानं मतं मम ॥ ३॥"
    ],
    "te": [
     "క్షేత్ర-జ్ఞం చాపి మాం విద్ధి సర్వ-క్షేత్రేషు భారత ।",
@@ -328082,13 +328082,13 @@
    "te_meaning": "భారతా, అన్ని క్షేత్రాలలోనూ క్షేత్రజ్ఞుడను నేనే అని తెలుసుకో. క్షేత్రం, క్షేత్రజ్ఞుల గురించిన జ్ఞానమే నిజమైన జ్ఞానం అని నా అభిప్రాయం.",
    "en_meaning": "And, O scion of the Bharata dynasty, understand Me to be the 'Knower of the field' in all the fields. In My opinion, that is Knowledge which is the knowledge of the field and the knower of the field.",
    "words": "kṣetra-jñam (the knower of the field), cha (also), api (only), mām (me), viddhi (know), sarva (all), kṣetreṣu (in individual fields of activities), bhārata (scion of Bharat), kṣetra (the field of activities), kṣetra-jñayoḥ (of the knower of the field), jñānam (understanding of), yat (which), tat (that), jñānam (knowledge), matam (opinion), mama (my)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 2,
    "split": {
     "deva": [
-     "क्षेत्रज्ञं चापि मां विद्धि सर्व क्षेत्रेषु भारत ।",
-     "क्षेत्र क्षेत्र ज्ञयोर् ज्ञानं यत् तज् ज्ञानं मतं मम ॥ ३ ॥"
+     "क्षेत्रज्ञं चापि मां विद्धि · सर्व क्षेत्रेषु भारत ।",
+     "क्षेत्र क्षेत्र ज्ञयोर् ज्ञानं · यत् तज् ज्ञानं मतं मम ॥ ३ ॥"
     ],
     "te": [
      "క్షేత్రజ్ఞం చాపి మాం విద్ధి సర్వ క్షేత్రేషు భారత ।",
@@ -328111,8 +328111,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तत्क्षेत्रं यच्च यादृक् च यद्विकारि यतश्च यत् ।",
-    "स च यो यत्प्रभावश्च तत्समासेन मे शृणु ॥ ४॥"
+    "तत्क्षेत्रं यच्च यादृक् च · यद्विकारि यतश्च यत् ।",
+    "स च यो यत्प्रभावश्च · तत्समासेन मे शृणु ॥ ४॥"
    ],
    "te": [
     "తత్-క్షేత్రం యచ్-చ యాదృక్ చ యద్-వికారి యతశ్-చ యత్ ।",
@@ -328125,13 +328125,13 @@
    "te_meaning": "ఆ క్షేత్రం ఏమిటి, ఎలాంటిది, దాని మార్పులు ఏమిటి, దేని నుండి ఏది పుడుతుంది, ఆ క్షేత్రజ్ఞుడు ఎవరు, అతని ప్రభావం ఏమిటి — వీటన్నింటినీ నా నుండి క్లుప్తంగా విను.",
    "en_meaning": "Hear from Me in brief about all that, what that field is and how it is; what its changes are, and what causes what effect; and who He is, and what His powers are.",
    "words": "tat (that), kṣetram (field of activities), yat (what), cha (and), yādṛk (its nature), cha (and), yat-vikāri (how change takes place in it), yataḥ (from what), cha (also), yat (what), saḥ (he), cha (also), yaḥ (who), yat-prabhāvaḥ (what his powers are), cha (and), tat (that), samāsena (in summary), me (from me), śṛṇu (listen)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 3,
    "split": {
     "deva": [
-     "तत् क्षेत्रं यच् च यादृक् च यद् विकारि यतश् च यत् ।",
-     "स च यो यत् प्रभावश् च तत् समासेन मे शृणु ॥ ४ ॥"
+     "तत् क्षेत्रं यच् च यादृक् च · यद् विकारि यतश् च यत् ।",
+     "स च यो यत् प्रभावश् च · तत् समासेन मे शृणु ॥ ४ ॥"
     ],
     "te": [
      "తత్ క్షేత్రం యచ్ చ యాదృక్ చ యద్ వికారి యతశ్ చ యత్ ।",
@@ -328154,8 +328154,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक् ।",
-    "ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः ॥ ५॥"
+    "ऋषिभिर्बहुधा गीतं · छन्दोभिर्विविधैः पृथक् ।",
+    "ब्रह्मसूत्रपदैश्चैव · हेतुमद्भिर्विनिश्चितैः ॥ ५॥"
    ],
    "te": [
     "ఋషిభిర్-బహుధా గీతం ఛందోభిర్-వివిధైః పృథక్ ।",
@@ -328168,13 +328168,13 @@
    "te_meaning": "ఋషులు దీనిని అనేక విధాలుగా గానం చేశారు; వేరువేరు వేద ఛందస్సులలో, హేతుబద్ధమైన, నిశ్చయమైన బ్రహ్మసూత్ర పదాలలో కూడా ఇది చెప్పబడింది.",
    "en_meaning": "It has been sung of in various ways by the Rsis, separately by the different branches of Vedic texts, and also by the rational and convincing sentences themselves which are indicative of and lead to Brahman.",
    "words": "ṛṣibhiḥ (by great sages), bahudhā (in manifold ways), gītam (sung), chhandobhiḥ (in Vedic hymns), vividhaiḥ (various), pṛthak (variously), brahma-sūtra (the Brahma Sūtra), padaiḥ (by the hymns), cha (and), eva (especially), hetu-madbhiḥ (with logic), viniśchitaiḥ (conclusive evidence)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 4,
    "split": {
     "deva": [
-     "ऋषिभिर् बहुधा गीतं छन्दोभिर् विविधैः पृथक् ।",
-     "ब्रह्म सूत्र पदैश् चैव हेतुमद्भिर् विनिश्चितैः ॥ ५ ॥"
+     "ऋषिभिर् बहुधा गीतं · छन्दोभिर् विविधैः पृथक् ।",
+     "ब्रह्म सूत्र पदैश् चैव · हेतुमद्भिर् विनिश्चितैः ॥ ५ ॥"
     ],
     "te": [
      "ఋషిభిర్ బహుధా గీతం ఛందోభిర్ వివిధైః పృథక్ ।",
@@ -328197,8 +328197,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "महाभूतान्यहङ्कारो बुद्धिरव्यक्तमेव च ।",
-    "इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः ॥ ६॥"
+    "महाभूतान्यहङ्कारः · बुद्धिरव्यक्तमेव च ।",
+    "इन्द्रियाणि दशैकं च · पञ्च चेन्द्रियगोचराः ॥ ६॥"
    ],
    "te": [
     "మహా-భూతాన్యహంకారో బుద్ధిరవ్యక్తమేవ చ ।",
@@ -328211,13 +328211,13 @@
    "te_meaning": "పంచ మహాభూతాలు, అహంకారం, బుద్ధి, అవ్యక్తం (మూల ప్రకృతి), పది ఇంద్రియాలు, మనసు, ఐదు ఇంద్రియ విషయాలు,",
    "en_meaning": "The great elements, egoism, intellect, and the Unmanifest itself; the ten organs and the one, and the five objects of the senses;",
    "words": "mahā-bhūtāni (the (five) great elements), ahankāraḥ (the ego), buddhiḥ (the intellect), avyaktam (the unmanifested primordial matter), eva (indeed), cha (and), indriyāṇi (the senses), daśa-ekam (eleven), cha (and), pañcha (five), cha (and), indriya-go-charāḥ (the (five) objects of the senses)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 5,
    "split": {
     "deva": [
-     "महाभूतान्य् अहङ्कारो बुद्धिर् अव्यक्तम् एव च ।",
-     "इन्द्रियाणि दशैकं च पञ्च चेन्द्रिय गोचराः ॥ ६ ॥"
+     "महाभूतान्य् अहङ्कारः · बुद्धिर् अव्यक्तम् एव च ।",
+     "इन्द्रियाणि दशैकं च · पञ्च चेन्द्रिय गोचराः ॥ ६ ॥"
     ],
     "te": [
      "మహాభూతాన్య్ అహంకారో బుద్ధిర్ అవ్యక్తమ్ ఏవ చ ।",
@@ -328240,8 +328240,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "इच्छा द्वेषः सुखं दुःखं सङ्घातश्चेतनाधृतिः ।",
-    "एतत्क्षेत्रं समासेन सविकारमुदाहृतम् ॥ ७॥"
+    "इच्छा द्वेषः सुखं दुःखं · सङ्घातश्चेतनाधृतिः ।",
+    "एतत्क्षेत्रं समासेन · सविकारमुदाहृतम् ॥ ७॥"
    ],
    "te": [
     "ఇచ్ఛా ద్వేషః సుఖం దుఃఖం సంఘాతశ్-చేతనా-ధృతిః ।",
@@ -328254,13 +328254,13 @@
    "te_meaning": "కోరిక, ద్వేషం, సుఖం, దుఃఖం, శరీరం, చైతన్యం, ధైర్యం — మార్పులతో కూడిన ఈ క్షేత్రం క్లుప్తంగా చెప్పబడింది.",
    "en_meaning": "Desire, repulsion, happiness, sorrow, the aggregate (of body and organs), sentience, fortitude—this field, together with its modifications, has been spoken of briefly.",
    "words": "ichchhā (desire), dveṣaḥ (aversion), sukham (happiness), duḥkham (misery), saṅghātaḥ (the aggregate), chetanā (the consciousness), dhṛtiḥ (the will), etat (all these), kṣetram (the field of activities), samāsena (comprise of), sa-vikāram (with modifications), udāhṛtam (are said)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 6,
    "split": {
     "deva": [
-     "इच्छा द्वेषः सुखं दुःखं सङ्घातश् चेतना धृतिः ।",
-     "एतत् क्षेत्रं समासेन सविकारम् उदाहृतम् ॥ ७ ॥"
+     "इच्छा द्वेषः सुखं दुःखं · सङ्घातश् चेतना धृतिः ।",
+     "एतत् क्षेत्रं समासेन · सविकारम् उदाहृतम् ॥ ७ ॥"
     ],
     "te": [
      "ఇచ్ఛా ద్వేషః సుఖం దుఃఖం సంఘాతశ్ చేతనా ధృతిః ।",
@@ -328283,8 +328283,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अमानित्वमदम्भित्वमहिंसा क्षान्तिरार्जवम् ।",
-    "आचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः ॥ ८॥"
+    "अमानित्वमदम्भित्वम् · अहिंसा क्षान्तिरार्जवम् ।",
+    "आचार्योपासनं शौचं · स्थैर्यमात्मविनिग्रहः ॥ ८॥"
    ],
    "te": [
     "అమానిత్వమదంభిత్వమహింసా క్షాంతిరార్జవమ్ ।",
@@ -328297,13 +328297,13 @@
    "te_meaning": "గర్వం లేకపోవడం, డంబం లేకపోవడం, అహింస, సహనం, నిజాయితీ, గురుసేవ, శుచిత్వం, స్థిరత్వం, మనో నిగ్రహం,",
    "en_meaning": "Humility, unpretentiousness, non-injury, forbearance, sincerity, service to the teacher, cleanliness, steadiness, and control of the body and its organs;",
    "words": "amānitvam (humbleness), adambhitvam (freedom from hypocrisy), ahinsā (non-violence), kṣāntiḥ (forgiveness), ārjavam (simplicity), āchārya-upāsanam (service of the Guru), śaucham (cleanliness of body and mind), sthairyam (steadfastness), ātma-vinigrahaḥ (self-control)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 7,
    "split": {
     "deva": [
-     "अमानित्वम् अदम्भित्वम् अहिंसा क्षान्तिर् आर्जवम् ।",
-     "आचार्योपासनं शौचं स्थैर्यम् आत्म विनिग्रहः ॥ ८ ॥"
+     "अमानित्वम् अदम्भित्वम् · अहिंसा क्षान्तिर् आर्जवम् ।",
+     "आचार्योपासनं शौचं · स्थैर्यम् आत्म विनिग्रहः ॥ ८ ॥"
     ],
     "te": [
      "అమానిత్వమ్ అదంభిత్వమ్ అహింసా క్షాంతిర్ ఆర్జవమ్ ।",
@@ -328326,8 +328326,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "इन्द्रियार्थेषु वैराग्यमनहङ्कार एव च ।",
-    "जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम् ॥ ९॥"
+    "इन्द्रियार्थेषु वैराग्यम् · अनहङ्कार एव च ।",
+    "जन्ममृत्युजराव्याधि-दुःखदोषानुदर्शनम् ॥ ९॥"
    ],
    "te": [
     "ఇంద్రియార్థేషు వైరాగ్యమనహంకార ఏవ చ ।",
@@ -328340,13 +328340,13 @@
    "te_meaning": "ఇంద్రియ విషయాలపై వైరాగ్యం, అహంకారం లేకపోవడం, పుట్టుక, మరణం, ముసలితనం, రోగాలు, దుఃఖాలలోని దోషాన్ని గమనించడం,",
    "en_meaning": "Non-attachment to objects of the senses, and also the absence of egotism; seeing the evil in birth, death, aging, diseases, and miseries;",
    "words": "indriya-artheṣu (toward objects of the senses), vairāgyam (dispassion), anahankāraḥ (absence of egotism), eva cha (and also), janma (of birth), mṛtyu (death), jarā (old age), vyādhi (disease), duḥkha (evils), doṣa (faults), anudarśanam (perception)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 8,
    "split": {
     "deva": [
-     "इन्द्रियार्थेषु वैराग्यम् अनहङ्कार एव च ।",
-     "जन्म मृत्यु जरा व्याधि दुःख दोषानुदर्शनम् ॥ ९ ॥"
+     "इन्द्रियार्थेषु वैराग्यम् · अनहङ्कार एव च ।",
+     "जन्म मृत्यु जरा व्याधि-दुःख दोषानुदर्शनम् ॥ ९ ॥"
     ],
     "te": [
      "ఇంద్రియార్థేషు వైరాగ్యమ్ అనహంకార ఏవ చ ।",
@@ -328369,8 +328369,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "असक्तिरनभिष्वङ्गः पुत्रदारगृहादिषु ।",
-    "नित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु ॥ १०॥"
+    "असक्तिरनभिष्वङ्गः · पुत्रदारगृहादिषु ।",
+    "नित्यं च समचित्तत्व · इष्टानिष्टोपपत्तिषु ॥ १०॥"
    ],
    "te": [
     "అసక్తిరనభిష్వంగః పుత్ర-దార-గృహాదిషు ।",
@@ -328383,13 +328383,13 @@
    "te_meaning": "కొడుకులు, భార్య, ఇల్లు మొదలైనవాటిపై ఆసక్తి, మమకారం లేకపోవడం, ఇష్టమైనవి ఇష్టం లేనివి జరిగినప్పుడు ఎల్లప్పుడూ మనసు సమంగా ఉండటం,",
    "en_meaning": "Non-attachment and absence of fondness with regard to sons, wives, homes, etc., and constant equanimity of the mind with regard to the attainment of both the desirable and the undesirable;",
    "words": "asaktiḥ (non-attachment), anabhiṣvaṅgaḥ (absence of craving), putra (children), dāra (spouse), gṛha-ādiṣu (home, etc), nityam (constant), cha (and), sama-chittatvam (even-mindedness), iṣṭa (the desirable), aniṣṭa (undesirable), upapattiṣu (having obtained)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 9,
    "split": {
     "deva": [
-     "असक्तिर् अनभिष्वङ्गः पुत्र दार गृहादिषु ।",
-     "नित्यं च समचित्तत्वम् इष्टानिष्टोपपत्तिषु ॥ १० ॥"
+     "असक्तिर् अनभिष्वङ्गः · पुत्र दार गृहादिषु ।",
+     "नित्यं च समचित्तत्व · इष्टानिष्टोपपत्तिषु ॥ १० ॥"
     ],
     "te": [
      "అసక్తిర్ అనభిష్వంగః పుత్ర దార గృహాదిషు ।",
@@ -328412,8 +328412,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मयि चानन्ययोगेन भक्तिरव्यभिचारिणी ।",
-    "विविक्तदेशसेवित्वमरतिर्जनसंसदि ॥ ११॥"
+    "मयि चानन्ययोगेन · भक्तिरव्यभिचारिणी ।",
+    "विविक्तदेशसेवित्वम् · अरतिर्जनसंसदि ॥ ११॥"
    ],
    "te": [
     "మయి చానన్య-యోగేన భక్తిరవ్యభిచారిణీ ।",
@@ -328426,13 +328426,13 @@
    "te_meaning": "వేరే ఆలోచన లేని ఏకాగ్రతతో నాపై చలించని భక్తి, ఏకాంత ప్రదేశాన్ని ఇష్టపడటం, జన సమూహాలలో ఆసక్తి లేకపోవడం,",
    "en_meaning": "And unwavering devotion to Me with single-minded concentration; inclination to retreat to a clean place; lack of delight in a crowd of people;",
    "words": "mayi (toward me), cha (also), ananya-yogena (exclusively united), bhaktiḥ (devotion), avyabhichāriṇī (constant), vivikta (solitary), deśa (places), sevitvam (inclination for), aratiḥ (aversion), jana-sansadi (for mundane society)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 10,
    "split": {
     "deva": [
-     "मयि चानन्य योगेन भक्तिर् अव्यभिचारिणी ।",
-     "विविक्त देश सेवित्वम् अरतिर् जनसंसदि ॥ ११ ॥"
+     "मयि चानन्य योगेन · भक्तिर् अव्यभिचारिणी ।",
+     "विविक्त देश सेवित्वम् · अरतिर् जनसंसदि ॥ ११ ॥"
     ],
     "te": [
      "మయి చానన్య యోగేన భక్తిర్ అవ్యభిచారిణీ ।",
@@ -328455,8 +328455,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् ।",
-    "एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोन्यथा ॥ १२॥"
+    "अध्यात्मज्ञाननित्यत्वं · तत्त्वज्ञानार्थदर्शनम् ।",
+    "एतज्ज्ञानमिति प्रोक्तम् · अज्ञानं यदतोन्यथा ॥ १२॥"
    ],
    "te": [
     "అధ్యాత్మ-జ్ఞాన-నిత్యత్వం తత్త్వ-జ్ఞానార్థ-దర్శనమ్ ।",
@@ -328469,13 +328469,13 @@
    "te_meaning": "ఆత్మ జ్ఞానంలో నిలకడ, తత్త్వ జ్ఞానం యొక్క లక్ష్యాన్ని దర్శించడం — ఇదే జ్ఞానం అని చెప్పబడింది. దీనికి భిన్నమైనది అజ్ఞానం.",
    "en_meaning": "Steadfastness in the knowledge of the Self, contemplation on the Goal of the knowledge of Reality—this is spoken of as Knowledge. Ignorance is that which is other than this.",
    "words": "adhyātma (spiritual), jñāna (knowledge), nityatvam (constancy), tattva-jñāna (knowledge of spiritual principles), artha (for), darśanam (philosophy), etat (all this), jñānam (knowledge), iti (thus), proktam (declared), ajñānam (ignorance), yat (what), ataḥ (to this), anyathā (contrary)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 11,
    "split": {
     "deva": [
-     "अध्यात्म ज्ञान नित्यत्वं तत्त्व ज्ञानार्थ दर्शनम् ।",
-     "एतज् ज्ञानम् इति प्रोक्तम् अज्ञानं यद् अतोन्यथा ॥ १२ ॥"
+     "अध्यात्म ज्ञान नित्यत्वं · तत्त्व ज्ञानार्थ दर्शनम् ।",
+     "एतज् ज्ञानम् इति प्रोक्तम् · अज्ञानं यद् अतोन्यथा ॥ १२ ॥"
     ],
     "te": [
      "అధ్యాత్మ జ్ఞాన నిత్యత్వం తత్త్వ జ్ఞానార్థ దర్శనమ్ ।",
@@ -328498,8 +328498,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ज्ञेयं यत्तत्प्रवक्ष्यामि यज्ज्ञात्वाऽमृतमश्नुते ।",
-    "अनादिमत्परं ब्रह्म न सत्तन्नासदुच्यते ॥ १३॥"
+    "ज्ञेयं यत्तत्प्रवक्ष्यामि · यज्ज्ञात्वाऽमृतमश्नुते ।",
+    "अनादिमत्परं ब्रह्म · न सत्तन्नासदुच्यते ॥ १३॥"
    ],
    "te": [
     "జ్ఞేయం యత్-తత్-ప్రవక్ష్యామి యజ్-జ్ఞాత్వాఽమృతమశ్నుతే ।",
@@ -328512,13 +328512,13 @@
    "te_meaning": "దేనిని తెలుసుకుంటే మనిషి అమృతత్వాన్ని (మోక్షాన్ని) పొందుతాడో, ఆ తెలుసుకోవలసిన దానిని చెబుతాను. అది ఆది లేని పరబ్రహ్మం; దానిని సత్ అని గానీ, అసత్ అని గానీ చెప్పలేము.",
    "en_meaning": "I shall speak of that which is to be known, by realizing which one attains immortality. The supreme Brahman is without any beginning; that is called neither being nor non-being.",
    "words": "jñeyam (ought to be known), yat (which), tat (that), pravakṣyāmi (I shall now reveal), yat (which), jñātvā (knowing), amṛtam (immortality), aśnute (one achieves), anādi (beginningless), mat-param (subordinate to me), brahma (Brahman), na (not), sat (existent), tat (that), na (not), asat (non-existent), uchyate (is called)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 12,
    "split": {
     "deva": [
-     "ज्ञेयं यत् तत् प्रवक्ष्यामि यज् ज्ञात्वाऽमृतम् अश्नुते ।",
-     "अनादि मत् परं ब्रह्म न सत् तन् नासद् उच्यते ॥ १३ ॥"
+     "ज्ञेयं यत् तत् प्रवक्ष्यामि · यज् ज्ञात्वाऽमृतम् अश्नुते ।",
+     "अनादि मत् परं ब्रह्म · न सत् तन् नासद् उच्यते ॥ १३ ॥"
     ],
     "te": [
      "జ్ఞేయం యత్ తత్ ప్రవక్ష్యామి యజ్ జ్ఞాత్వాఽమృతమ్ అశ్నుతే ।",
@@ -328541,8 +328541,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सर्वतः पाणिपादं तत्सर्वतोऽक्षिशिरोमुखम् ।",
-    "सर्वतः श्रुतिमल्लोके सर्वमावृत्य तिष्ठति ॥ १४॥"
+    "सर्वतः पाणिपादं तत् · सर्वतोऽक्षिशिरोमुखम् ।",
+    "सर्वतः श्रुतिमल्लोके · सर्वमावृत्य तिष्ठति ॥ १४॥"
    ],
    "te": [
     "సర్వతః పాణి-పాదం తత్-సర్వతోఽక్షి-శిరో-ముఖమ్ ।",
@@ -328555,13 +328555,13 @@
    "te_meaning": "అంతటా చేతులు, కాళ్ళు గలది, అంతటా కళ్ళు, తలలు, ముఖాలు గలది, అంతటా చెవులు గలది అయిన ఆ తత్త్వం లోకంలో అన్నింటినీ వ్యాపించి ఉంటుంది.",
    "en_meaning": "That Knowable, which has hands and feet everywhere, which has eyes, heads, and mouths everywhere, which has ears everywhere, exists in creatures by pervading them all.",
    "words": "sarvataḥ (everywhere), pāṇi (hands), pādam (feet), tat (that), sarvataḥ (everywhere), akṣi (eyes), śiraḥ (heads), mukham (faces), sarvataḥ (everywhere), śruti-mat (having ears), loke (in the universe), sarvam (everything), āvṛtya (pervades), tiṣṭhati (exists)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 13,
    "split": {
     "deva": [
-     "सर्वतः पाणिपादं तत् सर्वतोऽक्षि शिरो मुखम् ।",
-     "सर्वतः श्रुतिमल् लोके सर्वम् आवृत्य तिष्ठति ॥ १४ ॥"
+     "सर्वतः पाणिपादं तत् · सर्वतोऽक्षि शिरो मुखम् ।",
+     "सर्वतः श्रुतिमल् लोके · सर्वम् आवृत्य तिष्ठति ॥ १४ ॥"
     ],
     "te": [
      "సర్వతః పాణిపాదం తత్ సర్వతోఽక్షి శిరో ముఖమ్ ।",
@@ -328584,8 +328584,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सर्वेन्द्रियगुणाभासं सर्वेन्द्रियविवर्जितम् ।",
-    "असक्तं सर्वभृच्चैव निर्गुणं गुणभोक्तृ च ॥ १५॥"
+    "सर्वेन्द्रियगुणाभासं · सर्वेन्द्रियविवर्जितम् ।",
+    "असक्तं सर्वभृच्चैव · निर्गुणं गुणभोक्तृ च ॥ १५॥"
    ],
    "te": [
     "సర్వేంద్రియ-గుణాభాసం సర్వేంద్రియ-వివర్జితమ్ ।",
@@ -328598,13 +328598,13 @@
    "te_meaning": "అన్ని ఇంద్రియాల గుణాల ద్వారా ప్రకాశిస్తుంది, కానీ అన్ని ఇంద్రియాలూ లేనిది; ఆసక్తి లేనిది, అయినా అన్నింటినీ నిలబెట్టేది; గుణాలు లేనిది, అయినా గుణాలను అనుభవించేది.",
    "en_meaning": "Shining through the functions of all the organs, yet devoid of all the organs; unattached, and verily the supporter of all; without quality, and the perceiver of qualities.",
    "words": "sarva (all), indriya (senses), guṇa (sense-objects), ābhāsam (the perciever), sarva (all), indriya (senses), vivarjitam (devoid of), asaktam (unattached), sarva-bhṛt (the sustainer of all), cha (yet), eva (indeed), nirguṇam (beyond the three modes of material nature), guṇa-bhoktṛ (the enjoyer of the three modes of material nature), cha (although)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 14,
    "split": {
     "deva": [
-     "सर्वेन्द्रिय गुणाभासं सर्वेन्द्रिय विवर्जितम् ।",
-     "असक्तं सर्वभृच् चैव निर्गुणं गुणभोक्तृ च ॥ १५ ॥"
+     "सर्वेन्द्रिय गुणाभासं · सर्वेन्द्रिय विवर्जितम् ।",
+     "असक्तं सर्वभृच् चैव · निर्गुणं गुणभोक्तृ च ॥ १५ ॥"
     ],
     "te": [
      "సర్వేంద్రియ గుణాభాసం సర్వేంద్రియ వివర్జితమ్ ।",
@@ -328627,8 +328627,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "बहिरन्तश्च भूतानामचरं चरमेव च ।",
-    "सूक्ष्मत्वात्तदविज्ञेयं दूरस्थं चान्तिके च तत् ॥ १६॥"
+    "बहिरन्तश्च भूतानाम् · अचरं चरमेव च ।",
+    "सूक्ष्मत्वात्तदविज्ञेयं · दूरस्थं चान्तिके च तत् ॥ १६॥"
    ],
    "te": [
     "బహిరంతశ్-చ భూతానామచరం చరమేవ చ ।",
@@ -328641,13 +328641,13 @@
    "te_meaning": "అది కదిలే కదలని అన్ని జీవుల లోపలా బయటా ఉంది. సూక్ష్మమైనది కాబట్టి దానిని తెలుసుకోవడం కష్టం. అది దూరంగానూ ఉంది, దగ్గరగానూ ఉంది.",
    "en_meaning": "Existing both outside and inside all beings, moving and non-moving, It is incomprehensible due to Its subtlety. It is far away, yet near.",
    "words": "bahiḥ (outside), antaḥ (inside), cha (and), bhūtānām (all living beings), acharam (not moving), charam (moving), eva (indeed), cha (and), sūkṣmatvāt (due to subtlety), tat (he), avijñeyam (incomprehensible), dūra-stham (very far away), cha (and), antike (very near), cha (also), tat (he)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 15,
    "split": {
     "deva": [
-     "बहिर् अन्तश् च भूतानाम् अचरं चरम् एव च ।",
-     "सूक्ष्मत्वात् तद् अविज्ञेयं दूरस्थं चान्तिके च तत् ॥ १६ ॥"
+     "बहिर् अन्तश् च भूतानाम् · अचरं चरम् एव च ।",
+     "सूक्ष्मत्वात् तद् अविज्ञेयं · दूरस्थं चान्तिके च तत् ॥ १६ ॥"
     ],
     "te": [
      "బహిర్ అంతశ్ చ భూతానామ్ అచరం చరమ్ ఏవ చ ।",
@@ -328670,8 +328670,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अविभक्तं च भूतेषु विभक्तमिव च स्थितम् ।",
-    "भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च ॥ १७॥"
+    "अविभक्तं च भूतेषु · विभक्तमिव च स्थितम् ।",
+    "भूतभर्तृ च तज्ज्ञेयं · ग्रसिष्णु प्रभविष्णु च ॥ १७॥"
    ],
    "te": [
     "అవిభక్తం చ భూతేషు విభక్తమివ చ స్థితమ్ ।",
@@ -328684,13 +328684,13 @@
    "te_meaning": "అది విభజించబడనిదైనా జీవులలో విభజించబడినట్లు కనిపిస్తుంది. తెలుసుకోవలసిన ఆ తత్త్వమే జీవులను పోషిస్తుంది, లయం చేస్తుంది, సృష్టిస్తుంది.",
    "en_meaning": "The Knowable, though undivided, appears to exist as divided in all beings, and It is the sustainer, devourer, and originator of all beings.",
    "words": "avibhaktam (indivisible), cha (although), bhūteṣu (amongst living beings), vibhaktam (divided), iva (apparently), cha (yet), sthitam (situated), bhūta-bhartṛ (the sustainer of all beings), cha (also), tat (that), jñeyam (to be known), grasiṣṇu (the annihilator), prabhaviṣṇu (the creator), cha (and)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 16,
    "split": {
     "deva": [
-     "अविभक्तं च भूतेषु विभक्तम् इव च स्थितम् ।",
-     "भूतभर्तृ च तज् ज्ञेयं ग्रसिष्णु प्रभविष्णु च ॥ १७ ॥"
+     "अविभक्तं च भूतेषु · विभक्तम् इव च स्थितम् ।",
+     "भूतभर्तृ च तज् ज्ञेयं · ग्रसिष्णु प्रभविष्णु च ॥ १७ ॥"
     ],
     "te": [
      "అవిభక్తం చ భూతేషు విభక్తమ్ ఇవ చ స్థితమ్ ।",
@@ -328713,8 +328713,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ज्योतिषामपि तज्ज्योतिस्तमसः परमुच्यते ।",
-    "ज्ञानं ज्ञेयं ज्ञानगम्यं हृदि सर्वस्य विष्ठितम् ॥ १८॥"
+    "ज्योतिषामपि तज्ज्योतिः · तमसः परमुच्यते ।",
+    "ज्ञानं ज्ञेयं ज्ञानगम्यं · हृदि सर्वस्य विष्ठितम् ॥ १८॥"
    ],
    "te": [
     "జ్యోతిషామపి తజ్-జ్యోతిస్-తమసః పరముచ్యతే ।",
@@ -328727,13 +328727,13 @@
    "te_meaning": "అది వెలుగులకే వెలుగు; చీకటికి అతీతమైనదని చెప్పబడింది. అదే జ్ఞానం, తెలుసుకోవలసినది, జ్ఞానంతో పొందవలసినది; అందరి హృదయాలలో అది ప్రత్యేకంగా నిలిచి ఉంది.",
    "en_meaning": "That is the Light of all lights; It is spoken of as beyond darkness. It is Knowledge, the Knowable, and the Known. It is specially situated in the hearts of all.",
    "words": "jyotiṣām (in all luminarie), api (and), tat (that), jyotiḥ (the source of light), tamasaḥ (the darkness), param (beyond), uchyate (is said (to be)), jñānam (knowledge), jñeyam (the object of knowledge), jñāna-gamyam (the goal of knowledge), hṛdi (within the heart), sarvasya (of all living beings), viṣṭhitam (dwells)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 17,
    "split": {
     "deva": [
-     "ज्योतिषाम् अपि तज् ज्योतिस् तमसः परम् उच्यते ।",
-     "ज्ञानं ज्ञेयं ज्ञानगम्यं हृदि सर्वस्य विष्ठितम् ॥ १८ ॥"
+     "ज्योतिषाम् अपि तज् ज्योतिः · तमसः परम् उच्यते ।",
+     "ज्ञानं ज्ञेयं ज्ञानगम्यं · हृदि सर्वस्य विष्ठितम् ॥ १८ ॥"
     ],
     "te": [
      "జ్యోతిషామ్ అపి తజ్ జ్యోతిస్ తమసః పరమ్ ఉచ్యతే ।",
@@ -328756,8 +328756,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतः ।",
-    "मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यते ॥ १९॥"
+    "इति क्षेत्रं तथा ज्ञानं · ज्ञेयं चोक्तं समासतः ।",
+    "मद्भक्त एतद्विज्ञाय · मद्भावायोपपद्यते ॥ १९॥"
    ],
    "te": [
     "ఇతి క్షేత్రం తథా జ్ఞానం జ్ఞేయం చోక్తం సమాసతః ।",
@@ -328770,13 +328770,13 @@
    "te_meaning": "ఇలా క్షేత్రం, జ్ఞానం, తెలుసుకోవలసినది క్లుప్తంగా చెప్పబడ్డాయి. దీనిని తెలుసుకున్న నా భక్తుడు నా స్వరూపాన్ని పొందడానికి అర్హుడవుతాడు.",
    "en_meaning": "Thus, in brief, the field, Knowledge, and the Knowable have been spoken of. By understanding this, My devotee becomes qualified for My state.",
    "words": "iti (thus), kṣetram (the nature of the field), tathā (and), jñānam (the meaning of knowledge), jñeyam (the object of knowledge), cha (and), uktam (revealed), samāsataḥ (in summary), mat-bhaktaḥ (my devotee), etat (this), vijñāya (having understood), mat-bhāvāya (my divine nature), upapadyate (attain)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 18,
    "split": {
     "deva": [
-     "इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतः ।",
-     "मद् भक्त एतद् विज्ञाय मद् भावायोपपद्यते ॥ १९ ॥"
+     "इति क्षेत्रं तथा ज्ञानं · ज्ञेयं चोक्तं समासतः ।",
+     "मद् भक्त एतद् विज्ञाय · मद् भावायोपपद्यते ॥ १९ ॥"
     ],
     "te": [
      "ఇతి క్షేత్రం తథా జ్ఞానం జ్ఞేయం చోక్తం సమాసతః ।",
@@ -328799,8 +328799,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि ।",
-    "विकारांश्च गुणांश्चैव विद्धि प्रकृतिसंभवान् ॥ २०॥"
+    "प्रकृतिं पुरुषं चैव · विद्ध्यनादी उभावपि ।",
+    "विकारांश्च गुणांश्चैव · विद्धि प्रकृतिसंभवान् ॥ २०॥"
    ],
    "te": [
     "ప్రకృతిం పురుషం చైవ విద్ధ్యనాదీ ఉభావపి ।",
@@ -328813,13 +328813,13 @@
    "te_meaning": "ప్రకృతి, పురుషుడు రెండూ ఆది లేనివని తెలుసుకో. మార్పులు, గుణాలు ప్రకృతి నుండి పుట్టినవని కూడా తెలుసుకో.",
    "en_meaning": "Know both Nature and the individual soul to be verily without beginning; know the modifications as well as the qualities to be born of Nature.",
    "words": "prakṛtim (material nature), puruṣam (the individual souls), cha (and), eva (indeed), viddhi (know), anādī (beginningless), ubhau (both), api (and), vikārān (transformations (of the body)), cha (also), guṇān (the three modes of nature), cha (and), eva (indeed), viddhi (know), prakṛti (material energy), sambhavān (produced by)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 19,
    "split": {
     "deva": [
-     "प्रकृतिं पुरुषं चैव विद्ध्य् अनादी उभाव् अपि ।",
-     "विकारांश् च गुणांश् चैव विद्धि प्रकृति संभवान् ॥ २० ॥"
+     "प्रकृतिं पुरुषं चैव · विद्ध्य् अनादी उभाव् अपि ।",
+     "विकारांश् च गुणांश् चैव · विद्धि प्रकृति संभवान् ॥ २० ॥"
     ],
     "te": [
      "ప్రకృతిం పురుషం చైవ విద్ధ్య్ అనాదీ ఉభావ్ అపి ।",
@@ -328842,8 +328842,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "कार्यकारणकर्तृत्वे हेतुः प्रकृतिरुच्यते ।",
-    "पुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते ॥ २१॥"
+    "कार्यकारणकर्तृत्वे · हेतुः प्रकृतिरुच्यते ।",
+    "पुरुषः सुखदुःखानां · भोक्तृत्वे हेतुरुच्यते ॥ २१॥"
    ],
    "te": [
     "కార్య-కారణ-కర్తృత్వే హేతుః ప్రకృతిరుచ్యతే ।",
@@ -328856,13 +328856,13 @@
    "te_meaning": "శరీరం, ఇంద్రియాల పుట్టుకకు ప్రకృతి కారణమని చెప్పబడింది. సుఖ దుఃఖాలను అనుభవించడానికి పురుషుడు (జీవుడు) కారణమని చెప్పబడింది.",
    "en_meaning": "With regard to the source of the body and its organs, Nature is said to be the cause; the soul is the cause so far as the enjoyment of happiness and sorrow is concerned.",
    "words": "kārya (effect), kāraṇa (cause), kartṛtve (in the matter of creation), hetuḥ (the medium), prakṛtiḥ (the material energy), uchyate (is said to be), puruṣaḥ (the individual soul), sukha-duḥkhānām (of happiness and distress), bhoktṛtve (in experiencing), hetuḥ (is responsible), uchyate (is said to be)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 20,
    "split": {
     "deva": [
-     "कार्य कारण कर्तृत्वे हेतुः प्रकृतिर् उच्यते ।",
-     "पुरुषः सुख दुःखानां भोक्तृत्वे हेतुर् उच्यते ॥ २१ ॥"
+     "कार्य कारण कर्तृत्वे · हेतुः प्रकृतिर् उच्यते ।",
+     "पुरुषः सुख दुःखानां · भोक्तृत्वे हेतुर् उच्यते ॥ २१ ॥"
     ],
     "te": [
      "కార్య కారణ కర్తృత్వే హేతుః ప్రకృతిర్ ఉచ్యతే ।",
@@ -328885,8 +328885,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान्गुणान् ।",
-    "कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु ॥ २२॥"
+    "पुरुषः प्रकृतिस्थो हि · भुङ्क्ते प्रकृतिजान्गुणान् ।",
+    "कारणं गुणसङ्गोऽस्य · सदसद्योनिजन्मसु ॥ २२॥"
    ],
    "te": [
     "పురుషః ప్రకృతి-స్థో హి భుంక్తే ప్రకృతి-జాన్-గుణాన్ ।",
@@ -328899,13 +328899,13 @@
    "te_meaning": "ప్రకృతిలో ఉన్న పురుషుడు ప్రకృతి నుండి పుట్టిన గుణాలను అనుభవిస్తాడు. గుణాలపై ఆసక్తే మంచి, చెడు జన్మలకు కారణం.",
    "en_meaning": "Since the soul is seated in Nature, therefore it experiences the qualities born of Nature. Contact with the qualities is the cause of its births in good and evil wombs.",
    "words": "puruṣaḥ (the individual soul), prakṛti-sthaḥ (seated in the material energy), hi (indeed), bhuṅkte (desires to enjoy), prakṛti-jān (produced by the material energy), guṇān (the three modes of nature), kāraṇam (the cause), guṇa-saṅgaḥ (the attachment (to three guṇas)), asya (of its), sat-asat-yoni (in superior and inferior wombs), janmasu (of birth)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 21,
    "split": {
     "deva": [
-     "पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान् गुणान् ।",
-     "कारणं गुणसङ्गोऽस्य सद् असद् योनिजन्मसु ॥ २२ ॥"
+     "पुरुषः प्रकृतिस्थो हि · भुङ्क्ते प्रकृतिजान् गुणान् ।",
+     "कारणं गुणसङ्गोऽस्य · सद् असद् योनिजन्मसु ॥ २२ ॥"
     ],
     "te": [
      "పురుషః ప్రకృతిస్థో హి భుంక్తే ప్రకృతిజాన్ గుణాన్ ।",
@@ -328928,8 +328928,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "उपद्रष्टाऽनुमन्ता च भर्ता भोक्ता महेश्वरः ।",
-    "परमात्मेति चाप्युक्तो देहेऽस्मिन्पुरुषः परः ॥ २३॥"
+    "उपद्रष्टाऽनुमन्ता च · भर्ता भोक्ता महेश्वरः ।",
+    "परमात्मेति चाप्युक्तः · देहेऽस्मिन्पुरुषः परः ॥ २३॥"
    ],
    "te": [
     "ఉపద్రష్టాఽనుమంతా చ భర్తా భోక్తా మహేశ్వరః ।",
@@ -328942,13 +328942,13 @@
    "te_meaning": "ఈ శరీరంలో సాక్షిగా, అనుమతించేవాడిగా, పోషించేవాడిగా, అనుభవించేవాడిగా, మహేశ్వరుడిగా, పరమాత్మగా చెప్పబడే పరమ పురుషుడు ఉన్నాడు.",
    "en_meaning": "He who is the Witness, the Permitter, the Sustainer, the Experiencer, the great Lord, and who is also spoken of as the transcendental Self, is the supreme Person in this body.",
    "words": "upadraṣṭā (the witness), anumantā (the permitter), cha (and), bhartā (the supporter), bhoktā (the transcendental enjoyer), mahā-īśvaraḥ (the ultimate controller), parama-ātmā (Superme Soul), iti (that), cha api (and also), uktaḥ (is said), dehe (within the body), asmin (this), puruṣaḥ paraḥ (the Supreme Lord)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 22,
    "split": {
     "deva": [
-     "उपद्रष्टाऽनुमन्ता च भर्ता भोक्ता महेश्वरः ।",
-     "परमात्मेति चाप्य् उक्तो देहेऽस्मिन् पुरुषः परः ॥ २३ ॥"
+     "उपद्रष्टाऽनुमन्ता च · भर्ता भोक्ता महेश्वरः ।",
+     "परमात्मेति चाप्य् उक्तः · देहेऽस्मिन् पुरुषः परः ॥ २३ ॥"
     ],
     "te": [
      "ఉపద్రష్టాఽనుమంతా చ భర్తా భోక్తా మహేశ్వరః ।",
@@ -328971,8 +328971,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "य एवं वेत्ति पुरुषं प्रकृतिं च गुणैःसह ।",
-    "सर्वथा वर्तमानोऽपि न स भूयोऽभिजायते ॥ २४॥"
+    "य एवं वेत्ति पुरुषं · प्रकृतिं च गुणैःसह ।",
+    "सर्वथा वर्तमानोऽपि · न स भूयोऽभिजायते ॥ २४॥"
    ],
    "te": [
     "య ఏవం వేత్తి పురుషం ప్రకృతిం చ గుణైః-సహ ।",
@@ -328985,13 +328985,13 @@
    "te_meaning": "ఇలా పురుషుడిని, గుణాలతో కూడిన ప్రకృతిని తెలుసుకున్నవాడు ఏ విధంగా జీవించినా మళ్ళీ జన్మించడు.",
    "en_meaning": "He who knows thus the Person, Nature, and Qualities will not be born again, no matter how he may live.",
    "words": "yaḥ (who), evam (thus), vetti (understand), puruṣam (Puruṣh), prakṛtim (the material nature), cha (and), guṇaiḥ (the three modes of nature), saha (with), sarvathā (in every way), vartamānaḥ (situated), api (although), na (not), saḥ (they), bhūyaḥ (again), abhijāyate (take birth)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 23,
    "split": {
     "deva": [
-     "य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह ।",
-     "सर्वथा वर्तमानोऽपि न स भूयोऽभिजायते ॥ २४ ॥"
+     "य एवं वेत्ति पुरुषं · प्रकृतिं च गुणैः सह ।",
+     "सर्वथा वर्तमानोऽपि · न स भूयोऽभिजायते ॥ २४ ॥"
     ],
     "te": [
      "య ఏవం వేత్తి పురుషం ప్రకృతిం చ గుణైః సహ ।",
@@ -329014,8 +329014,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ध्यानेनात्मनि पश्यन्ति केचिदात्मानमात्मना ।",
-    "अन्ये सांख्येन योगेन कर्मयोगेन चापरे ॥ २५॥"
+    "ध्यानेनात्मनि पश्यन्ति · केचिदात्मानमात्मना ।",
+    "अन्ये सांख्येन योगेन · कर्मयोगेन चापरे ॥ २५॥"
    ],
    "te": [
     "ధ్యానేనాత్మని పశ్యంతి కేచిదాత్మానమాత్మనా ।",
@@ -329028,13 +329028,13 @@
    "te_meaning": "కొందరు ధ్యానం ద్వారా తమలో తామే ఆత్మను దర్శిస్తారు; కొందరు సాంఖ్య యోగం (జ్ఞాన యోగం) ద్వారా, మరికొందరు కర్మయోగం ద్వారా దర్శిస్తారు.",
    "en_meaning": "Some realize the Self in their intellect through meditation, others through Sankhya-Yoga, and still others through Karma-Yoga, with the help of the internal organ.",
    "words": "dhyānena (through meditation), ātmani (within one’s heart), paśyanti (percieve), kechit (some), ātmānam (the Supreme soul), ātmanā (by the mind), anye (others), sānkhyena (through cultivation of knowledge), yogena (the yog system), karma-yogena (union with God with through path of action), cha (and), apare (others)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 24,
    "split": {
     "deva": [
-     "ध्यानेनात्मनि पश्यन्ति केचिद् आत्मानम् आत्मना ।",
-     "अन्ये सांख्येन योगेन कर्मयोगेन चापरे ॥ २५ ॥"
+     "ध्यानेनात्मनि पश्यन्ति · केचिद् आत्मानम् आत्मना ।",
+     "अन्ये सांख्येन योगेन · कर्मयोगेन चापरे ॥ २५ ॥"
     ],
     "te": [
      "ధ్యానేనాత్మని పశ్యంతి కేచిద్ ఆత్మానమ్ ఆత్మనా ।",
@@ -329057,8 +329057,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अन्ये त्वेवमजानन्तः श्रुत्वाऽन्येभ्य उपासते ।",
-    "तेऽपि चातितरन्त्येव मृत्युं श्रुतिपरायणाः ॥ २६॥"
+    "अन्ये त्वेवमजानन्तः · श्रुत्वाऽन्येभ्य उपासते ।",
+    "तेऽपि चातितरन्त्येव · मृत्युं श्रुतिपरायणाः ॥ २६॥"
    ],
    "te": [
     "అన్యే త్వేవమజానంతః శ్రుత్వాఽన్యేభ్య ఉపాసతే ।",
@@ -329071,13 +329071,13 @@
    "te_meaning": "ఇలా తెలియని మరికొందరు ఇతరుల నుండి విని ఉపాసిస్తారు. విన్నదానిపై శ్రద్ధ గల వారు కూడా మృత్యువును తప్పకుండా దాటుతారు.",
    "en_meaning": "Others, again, who do not know thus, take to thinking after hearing from others; they too, who are devoted to hearing, certainly overcome death.",
    "words": "anye (others), tu (still), evam (thus), ajānantaḥ (those who are unaware (of spiritual paths)), śrutvā (by hearing), anyebhyaḥ (from others), upāsate (begin to worship), te (they), api (also), cha (and), atitaranti (cross over), eva (even), mṛtyum (death), śruti-parāyaṇāḥ (devotion to hearing (from saints))",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 25,
    "split": {
     "deva": [
-     "अन्ये त्व् एवम् अजानन्तः श्रुत्वाऽन्येभ्य उपासते ।",
-     "तेऽपि चातितरन्त्य् एव मृत्युं श्रुति परायणाः ॥ २६ ॥"
+     "अन्ये त्व् एवम् अजानन्तः · श्रुत्वाऽन्येभ्य उपासते ।",
+     "तेऽपि चातितरन्त्य् एव · मृत्युं श्रुति परायणाः ॥ २६ ॥"
     ],
     "te": [
      "అన్యే త్వ్ ఏవమ్ అజానంతః శ్రుత్వాఽన్యేభ్య ఉపాసతే ।",
@@ -329100,8 +329100,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यावत्सञ्जायते किञ्चित्सत्त्वं स्थावरजङ्गमम् ।",
-    "क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि भरतर्षभ ॥ २७॥"
+    "यावत्सञ्जायते किञ्चित् · स​त्त्वं स्थावरजङ्गमम् ।",
+    "क्षेत्रक्षेत्रज्ञसंयोगात् · त​द्विद्धि भरतर्षभ ॥ २७॥"
    ],
    "te": [
     "యావత్-సంజాయతే కించిత్-సత్త్వం స్థావర-జంగమమ్ ।",
@@ -329114,13 +329114,13 @@
    "te_meaning": "భరతశ్రేష్ఠా, కదిలేది గానీ కదలనిది గానీ ఏ జీవి పుట్టినా, అది క్షేత్ర క్షేత్రజ్ఞుల కలయిక వల్లే పుడుతుందని తెలుసుకో.",
    "en_meaning": "O scion of the Bharata dynasty, whatever object, moving or non-moving, comes into existence, know that to be from the combination of the field and the Knower of the field!",
    "words": "yāvat (whatever), sañjāyate (manifesting), kiñchit (anything), sattvam (being), sthāvara (unmoving), jaṅgamam (moving), kṣetra (field of activities), kṣetra-jña (knower of the field), sanyogāt (combination of), tat (that), viddhi (know), bharata-ṛṣabha (best of the Bharatas)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 26,
    "split": {
     "deva": [
-     "यावत् सञ्जायते किञ्चित् सत्त्वं स्थावर जङ्गमम् ।",
-     "क्षेत्र क्षेत्र ज्ञ संयोगात् तद् विद्धि भरतर्षभ ॥ २७ ॥"
+     "यावत् सञ्जायते किञ्चित् · स​त्त्वं स्थावर जङ्गमम् ।",
+     "क्षेत्र क्षेत्र ज्ञ संयोगात् · त​द् विद्धि भरतर्षभ ॥ २७ ॥"
     ],
     "te": [
      "యావత్ సంజాయతే కించిత్ సత్త్వం స్థావర జంగమమ్ ।",
@@ -329143,8 +329143,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम् ।",
-    "विनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति ॥ २८॥"
+    "समं सर्वेषु भूतेषु · तिष्ठन्तं परमेश्वरम् ।",
+    "विनश्यत्स्वविनश्यन्तं · यः पश्यति स पश्यति ॥ २८॥"
    ],
    "te": [
     "సమం సర్వేషు భూతేషు తిష్ఠంతం పరమేశ్వరమ్ ।",
@@ -329157,13 +329157,13 @@
    "te_meaning": "నశించే అన్ని జీవులలో నశించకుండా, సమంగా నిలిచి ఉన్న పరమేశ్వరుడిని చూసేవాడే నిజంగా చూస్తున్నాడు.",
    "en_meaning": "He who sees the Supreme Lord existing truly in all beings, and the Imperishable among the perishable, sees indeed.",
    "words": "samam (equally), sarveṣu (in all), bhūteṣu (beings), tiṣṭhan-tam (accompanying), parama-īśvaram (Supreme Soul), vinaśyatsu (amongst the perishable), avinaśyantam (the imperishable), yaḥ (who), paśyati (see), saḥ (they), paśyati (perceive)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 27,
    "split": {
     "deva": [
-     "समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम् ।",
-     "विनश्यत्स्व् अविनश्यन्तं यः पश्यति स पश्यति ॥ २८ ॥"
+     "समं सर्वेषु भूतेषु · तिष्ठन्तं परमेश्वरम् ।",
+     "विनश्यत्स्व् अविनश्यन्तं · यः पश्यति स पश्यति ॥ २८ ॥"
     ],
     "te": [
      "సమం సర్వేషు భూతేషు తిష్ఠంతం పరమేశ్వరమ్ ।",
@@ -329186,8 +329186,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "समं पश्यन्हि सर्वत्र समवस्थितमीश्वरम् ।",
-    "न हिनस्त्यात्मनाऽऽत्मानं ततो याति परां गतिम् ॥ २९॥"
+    "समं पश्यन्हि सर्वत्र · समवस्थितमीश्वरम् ।",
+    "न हिनस्त्यात्मनाऽऽत्मानं · ततो याति परां गतिम् ॥ २९॥"
    ],
    "te": [
     "సమం పశ్యన్-హి సర్వత్ర సమవస్థితమీశ్వరమ్ ।",
@@ -329200,13 +329200,13 @@
    "te_meaning": "అంతటా సమంగా ఉన్న ఈశ్వరుడిని సమంగా చూసేవాడు తనను తానే హింసించుకోడు (దిగజార్చుకోడు); అందువల్ల అతను పరమ గతిని పొందుతాడు.",
    "en_meaning": "Since, by truly seeing God, who is present everywhere alike, he does not injure the Self by the Self, he therefore attains the supreme Goal.",
    "words": "samam (equally), paśyan (see), hi (indeed), sarvatra (everywhere), samavasthitam (equally present), īśvaram (God as the Supreme soul), na (do not), hinasti (degrade), ātmanā (by one’s mind), ātmānam (the self), tataḥ (thereby), yāti (reach), parām (the supreme), gatim (destination)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 28,
    "split": {
     "deva": [
-     "समं पश्यन् हि सर्वत्र समवस्थितम् ईश्वरम् ।",
-     "न हिनस्त्य् आत्मनाऽऽत्मानं ततो याति परां गतिम् ॥ २९ ॥"
+     "समं पश्यन् हि सर्वत्र · समवस्थितम् ईश्वरम् ।",
+     "न हिनस्त्य् आत्मनाऽऽत्मानं · ततो याति परां गतिम् ॥ २९ ॥"
     ],
     "te": [
      "సమం పశ్యన్ హి సర్వత్ర సమవస్థితమ్ ఈశ్వరమ్ ।",
@@ -329229,8 +329229,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "प्रकृत्यैव च कर्माणि क्रियमाणानि सर्वशः ।",
-    "यः पश्यति तथाऽऽत्मानमकर्तारं स पश्यति ॥ ३०॥"
+    "प्रकृत्यैव च कर्माणि · क्रियमाणानि सर्वशः ।",
+    "यः पश्यति तथाऽऽत्मानम् · अकर्तारं स पश्यति ॥ ३०॥"
    ],
    "te": [
     "ప్రకృత్యైవ చ కర్మాణి క్రియమాణాని సర్వశః ।",
@@ -329243,13 +329243,13 @@
    "te_meaning": "కర్మలన్నీ అన్ని విధాలా ప్రకృతి వల్లే జరుగుతున్నాయని, ఆత్మ కర్త కాదని చూసేవాడే నిజంగా చూస్తున్నాడు.",
    "en_meaning": "And he who sees actions being done in various ways by Nature itself, and also the Self as the non-agent, he sees.",
    "words": "prakṛtyā (by material nature), eva (truly), cha (also), karmāṇi (actions), kriyamāṇāni (are performed), sarvaśaḥ (all), yaḥ (who), paśyati (see), tathā (also), ātmānam ((embodied) soul), akartāram (actionless), saḥ (they), paśyati (see)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 29,
    "split": {
     "deva": [
-     "प्रकृत्यैव च कर्माणि क्रियमाणानि सर्वशः ।",
-     "यः पश्यति तथाऽऽत्मानम् अकर्तारं स पश्यति ॥ ३० ॥"
+     "प्रकृत्यैव च कर्माणि · क्रियमाणानि सर्वशः ।",
+     "यः पश्यति तथाऽऽत्मानम् · अकर्तारं स पश्यति ॥ ३० ॥"
     ],
     "te": [
      "ప్రకృత్యైవ చ కర్మాణి క్రియమాణాని సర్వశః ।",
@@ -329272,8 +329272,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यदा भूतपृथग्भावमेकस्थमनुपश्यति ।",
-    "तत एव च विस्तारं ब्रह्म सम्पद्यते तदा ॥ ३१॥"
+    "यदा भूतपृथग्भावम् · एकस्थमनुपश्यति ।",
+    "तत एव च विस्तारं · ब्रह्म सम्पद्यते तदा ॥ ३१॥"
    ],
    "te": [
     "యదా భూత-పృథగ్-భావమేక-స్థమనుపశ్యతి ।",
@@ -329286,13 +329286,13 @@
    "te_meaning": "జీవుల వేరువేరు రూపాలన్నీ ఒక్కదానిలోనే నిలిచి ఉన్నాయని, దాని నుండే విస్తరిస్తున్నాయని ఎప్పుడు చూస్తాడో, అప్పుడు అతను బ్రహ్మాన్ని పొందుతాడు.",
    "en_meaning": "When one realizes that the state of diversity of living things is rooted in the One, and that their manifestation also comes from That, then one becomes identified with Brahman.",
    "words": "yadā (when), bhūta (living entities), pṛthak-bhāvam (diverse variety), eka-stham (situated in the same place), anupaśyati (see), tataḥ (thereafter), eva (indeed), cha (and), vistāram (born from), brahma (Brahman), sampadyate ((they) attain), tadā (then)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 30,
    "split": {
     "deva": [
-     "यदा भूतपृथग् भावम् एकस्थम् अनुपश्यति ।",
-     "तत एव च विस्तारं ब्रह्म सम्पद्यते तदा ॥ ३१ ॥"
+     "यदा भूतपृथग् भावम् · एकस्थम् अनुपश्यति ।",
+     "तत एव च विस्तारं · ब्रह्म सम्पद्यते तदा ॥ ३१ ॥"
     ],
     "te": [
      "యదా భూతపృథగ్ భావమ్ ఏకస్థమ్ అనుపశ్యతి ।",
@@ -329315,8 +329315,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अनादित्वान्निर्गुणत्वात्परमात्मायमव्ययः ।",
-    "शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते ॥ ३२॥"
+    "अनादित्वान्निर्गुणत्वात् · परमात्मायमव्ययः ।",
+    "शरीरस्थोऽपि कौन्तेय · न करोति न लिप्यते ॥ ३२॥"
    ],
    "te": [
     "అనాదిత్వాన్-నిర్గుణత్వాత్-పరమాత్మాయమవ్యయః ।",
@@ -329329,13 +329329,13 @@
    "te_meaning": "కౌంతేయా, ఆది లేనిది, గుణాలు లేనిది కాబట్టి, ఈ నాశనం లేని పరమాత్మ శరీరంలో ఉన్నా ఏమీ చేయదు, దేనికీ అంటబడదు.",
    "en_meaning": "Being without beginning and without end, O son of Kunti, this immutable, supreme Self does not act, nor is It affected, although It exists in the body.",
    "words": "anāditvāt (being without beginning), nirguṇatvāt (being devoid of any material qualities), parama (the Supreme), ātmā (soul), ayam (this), avyayaḥ (imperishable), śarīra-sthaḥ (dwelling in the body), api (although), kaunteya (Arjun, the the son of Kunti), na (neither), karoti (acts), na (nor), lipyate (is tainted)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 31,
    "split": {
     "deva": [
-     "अनादित्वान् निर्गुणत्वात् परमात्मायम् अव्ययः ।",
-     "शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते ॥ ३२ ॥"
+     "अनादित्वान् निर्गुणत्वात् · परमात्मायम् अव्ययः ।",
+     "शरीरस्थोऽपि कौन्तेय · न करोति न लिप्यते ॥ ३२ ॥"
     ],
     "te": [
      "అనాదిత్వాన్ నిర్గుణత్వాత్ పరమాత్మాయమ్ అవ్యయః ।",
@@ -329358,8 +329358,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यथा सर्वगतं सौक्ष्म्यादाकाशं नोपलिप्यते ।",
-    "सर्वत्रावस्थितो देहे तथाऽऽत्मा नोपलिप्यते ॥ ३३॥"
+    "यथा सर्वगतं सौक्ष्म्यात् · आकाशं नोपलिप्यते ।",
+    "सर्वत्रावस्थितो देहे · तथाऽऽत्मा नोपलिप्यते ॥ ३३॥"
    ],
    "te": [
     "యథా సర్వ-గతం సౌక్ష్మ్యాదాకాశం నోపలిప్యతే ।",
@@ -329372,13 +329372,13 @@
    "te_meaning": "అంతటా వ్యాపించిన ఆకాశం సూక్ష్మమైనది కాబట్టి దేనికీ అంటనట్లు, శరీరమంతటా ఉన్న ఆత్మ కూడా దేనికీ అంటబడదు.",
    "en_meaning": "As the all-pervading space is not defiled, due to its subtlety, similarly the Self, present everywhere in bodies, is not defiled.",
    "words": "yathā (as), sarva-gatam (all-pervading), saukṣmyāt (due to subtlety), ākāśam (the space), na (not), upalipyate (is contaminated), sarvatra (everywhere), avasthitaḥ (situated), dehe (the body), tathā (similarly), ātmā (the soul), na (not), upalipyate (is contaminated)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 32,
    "split": {
     "deva": [
-     "यथा सर्वगतं सौक्ष्म्याद् आकाशं नोपलिप्यते ।",
-     "सर्वत्रावस्थितो देहे तथाऽऽत्मा नोपलिप्यते ॥ ३३ ॥"
+     "यथा सर्वगतं सौक्ष्म्यात् · आकाशं नोपलिप्यते ।",
+     "सर्वत्रावस्थितो देहे · तथाऽऽत्मा नोपलिप्यते ॥ ३३ ॥"
     ],
     "te": [
      "యథా సర్వగతం సౌక్ష్మ్యాద్ ఆకాశం నోపలిప్యతే ।",
@@ -329401,8 +329401,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यथा प्रकाशयत्येकः कृत्स्नं लोकमिमं रविः ।",
-    "क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत ॥ ३४॥"
+    "यथा प्रकाशयत्येकः · कृत्स्नं लोकमिमं रविः ।",
+    "क्षेत्रं क्षेत्री तथा कृत्स्नं · प्रकाशयति भारत ॥ ३४॥"
    ],
    "te": [
     "యథా ప్రకాశయత్యేకః కృత్స్నం లోకమిమం రవిః ।",
@@ -329415,13 +329415,13 @@
    "te_meaning": "భారతా, ఒక్క సూర్యుడే ఈ లోకమంతటినీ ప్రకాశింపజేసినట్లు, క్షేత్రజ్ఞుడు (ఆత్మ) క్షేత్రమంతటినీ ప్రకాశింపజేస్తాడు.",
    "en_meaning": "As the single sun illuminates this entire world, similarly, O descendant of the Bharata dynasty, the Knower of the field illuminates the entire field.",
    "words": "yathā (as), prakāśayati (illumines), ekaḥ (one), kṛtsnam (entire), lokam (solar system), imam (this), raviḥ (sun), kṣetram (the body), kṣetrī (the soul), tathā (so), kṛtsnam (entire), prakāśayati (illumine), bhārata (Arjun, the son of Bharat)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 33,
    "split": {
     "deva": [
-     "यथा प्रकाशयत्य् एकः कृत्स्नं लोकम् इमं रविः ।",
-     "क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत ॥ ३४ ॥"
+     "यथा प्रकाशयत्य् एकः · कृत्स्नं लोकम् इमं रविः ।",
+     "क्षेत्रं क्षेत्री तथा कृत्स्नं · प्रकाशयति भारत ॥ ३४ ॥"
     ],
     "te": [
      "యథా ప్రకాశయత్య్ ఏకః కృత్స్నం లోకమ్ ఇమం రవిః ।",
@@ -329444,8 +329444,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "क्षेत्रक्षेत्रज्ञयोरेवमन्तरं ज्ञानचक्षुषा ।",
-    "भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम् ॥ ३५॥"
+    "क्षेत्रक्षेत्रज्ञयोरेवम् · अन्तरं ज्ञानचक्षुषा ।",
+    "भूतप्रकृतिमोक्षं च · ये विदुर्यान्ति ते परम् ॥ ३५॥"
    ],
    "te": [
     "క్షేత్ర-క్షేత్ర-జ్ఞయోరేవమంతరం జ్ఞాన-చక్షుషా ।",
@@ -329458,13 +329458,13 @@
    "te_meaning": "జ్ఞాన నేత్రంతో క్షేత్ర క్షేత్రజ్ఞుల మధ్య తేడాను, జీవుల ప్రకృతి నుండి విముక్తిని తెలుసుకున్నవారు పరమాత్మను పొందుతారు.",
    "en_meaning": "Those who, through the eye of wisdom, know the distinction between the field and the Knower of the field, and the annihilation of the Matrix of beings, reach the Supreme.",
    "words": "kṣetra (the body), kṣetra-jñayoḥ (of the knower of the body), evam (thus), antaram (the difference), jñāna-chakṣuṣā (with the eyes of knowledge), bhūta (the living entity), prakṛti-mokṣam (release from material nature), cha (and), ye (who), viduḥ (know), yānti (approach), te (they), param (the Supreme)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_13_kshetra_kshetrajna_vibhaga_yoga.html",
    "block": 34,
    "split": {
     "deva": [
-     "क्षेत्र क्षेत्र ज्ञयोर् एवम् अन्तरं ज्ञानचक्षुषा ।",
-     "भूत प्रकृति मोक्षं च ये विदुर् यान्ति ते परम् ॥ ३५ ॥"
+     "क्षेत्र क्षेत्र ज्ञयोर् एवम् · अन्तरं ज्ञानचक्षुषा ।",
+     "भूत प्रकृति मोक्षं च · ये विदुर् यान्ति ते परम् ॥ ३५ ॥"
     ],
     "te": [
      "క్షేత్ర క్షేత్ర జ్ఞయోర్ ఏవమ్ అంతరం జ్ఞానచక్షుషా ।",
