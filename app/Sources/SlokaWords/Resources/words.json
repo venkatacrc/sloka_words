@@ -329487,8 +329487,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "परं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञानमुत्तमम् ।",
-    "यज्ज्ञात्वा मुनयः सर्वे परां सिद्धिमितो गताः ॥ १॥"
+    "परं भूयः प्रवक्ष्यामि · ज्ञानानां ज्ञानमुत्तमम् ।",
+    "यज्ज्ञात्वा मुनयः सर्वे · परां सिद्धिमितो गताः ॥ १॥"
    ],
    "te": [
     "పరం భూయః ప్రవక్ష్యామి జ్ఞానానాం జ్ఞానముత్తమమ్ ।",
@@ -329501,13 +329501,13 @@
    "te_meaning": "శ్రీ భగవానుడు అన్నారు: జ్ఞానాలన్నింటిలో ఉత్తమమైన ఆ పరమ జ్ఞానాన్ని మళ్ళీ చెబుతాను; దీనిని తెలుసుకుని మునులందరూ ఈ లోకం నుండి పరమ సిద్ధిని పొందారు.",
    "en_meaning": "I shall speak again of the supreme knowledge, the best of all knowledge, by realizing which all the contemplatives have reached the highest perfection from here.\"",
    "words": "param (supreme), bhūyaḥ (again), pravakṣyāmi (I shall explain), jñānānām (of all knowledge), jñānam uttamam (the supreme wisdom), yat (which), jñātvā (knowing), munayaḥ (saints), sarve (all), parām (highest), siddhim (perfection), itaḥ (through this), gatāḥ (attained)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 0,
    "split": {
     "deva": [
-     "परं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञानम् उत्तमम् ।",
-     "यज् ज्ञात्वा मुनयः सर्वे परां सिद्धिम् इतो गताः ॥ १ ॥"
+     "परं भूयः प्रवक्ष्यामि · ज्ञानानां ज्ञानम् उत्तमम् ।",
+     "यज् ज्ञात्वा मुनयः सर्वे · परां सिद्धिम् इतो गताः ॥ १ ॥"
     ],
     "te": [
      "పరం భూయః ప్రవక్ష్యామి జ్ఞానానాం జ్ఞానమ్ ఉత్తమమ్ ।",
@@ -329530,8 +329530,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः ।",
-    "सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥ २॥"
+    "इदं ज्ञानमुपाश्रित्य · मम साधर्म्यमागताः ।",
+    "सर्गेऽपि नोपजायन्ते · प्रलये न व्यथन्ति च ॥ २॥"
    ],
    "te": [
     "ఇదం జ్ఞానముపాశ్రిత్య మమ సాధర్మ్యమాగతాః ।",
@@ -329544,13 +329544,13 @@
    "te_meaning": "ఈ జ్ఞానాన్ని ఆశ్రయించి నా స్వరూపాన్ని పొందినవారు సృష్టి సమయంలో కూడా పుట్టరు, ప్రళయ సమయంలో బాధపడరు.",
    "en_meaning": "Those who attain identity with Me by resorting to this Knowledge are not born even during creation, nor do they suffer pain during dissolution.",
    "words": "idam (this), jñānam (wisdom), upāśritya (take refuge in), mama (mine), sādharmyam (of similar nature), āgatāḥ (having attained), sarge (at the time of creation), api (even), na (not), upajāyante (are born), pralaye (at the time of dissolution), na-vyathanti (they will not experience misery), cha (and)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 1,
    "split": {
     "deva": [
-     "इदं ज्ञानम् उपाश्रित्य मम साधर्म्यम् आगताः ।",
-     "सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥ २ ॥"
+     "इदं ज्ञानम् उपाश्रित्य · मम साधर्म्यम् आगताः ।",
+     "सर्गेऽपि नोपजायन्ते · प्रलये न व्यथन्ति च ॥ २ ॥"
     ],
     "te": [
      "ఇదం జ్ఞానమ్ ఉపాశ్రిత్య మమ సాధర్మ్యమ్ ఆగతాః ।",
@@ -329573,8 +329573,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मम योनिर्महद्ब्रह्म तस्मिन् गर्भं दधाम्यहम् ।",
-    "संभवः सर्वभूतानां ततो भवति भारत ॥ ३॥"
+    "मम योनिर्महद्ब्रह्म · तस्मिन् गर्भं दधाम्यहम् ।",
+    "संभवः सर्वभूतानां · ततो भवति भारत ॥ ३॥"
    ],
    "te": [
     "మమ యోనిర్-మహద్-బ్రహ్మ తస్మిన్ గర్భం దధామ్యహమ్ ।",
@@ -329587,13 +329587,13 @@
    "te_meaning": "భారతా, మహత్తైన ప్రకృతి (మూల ప్రకృతి) నాకు గర్భం; దానిలో నేను బీజాన్ని ఉంచుతాను. దాని నుండే అన్ని జీవులూ పుడతాయి.",
    "en_meaning": "My womb is the great sustainer. In it, I place the seed. From that, O scion of the Bharata dynasty, all things are born.",
    "words": "mama (my), yoniḥ (womb), mahat brahma (the total material substance, prakṛiti), tasmin (in that), garbham (womb), dadhāmi (impregnate), aham (I), sambhavaḥ (birth), sarva-bhūtānām (of all living beings), tataḥ (thereby), bhavati (becomes), bhārata (Arjun, the son of Bharat)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 2,
    "split": {
     "deva": [
-     "मम योनिर् महद् ब्रह्म तस्मिन् गर्भं दधाम्य् अहम् ।",
-     "संभवः सर्व भूतानां ततो भवति भारत ॥ ३ ॥"
+     "मम योनिर् महद् ब्रह्म · तस्मिन् गर्भं दधाम्य् अहम् ।",
+     "संभवः सर्व भूतानां · ततो भवति भारत ॥ ३ ॥"
     ],
     "te": [
      "మమ యోనిర్ మహద్ బ్రహ్మ తస్మిన్ గర్భం దధామ్య్ అహమ్ ।",
@@ -329616,8 +329616,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सर्वयोनिषु कौन्तेय मूर्तयः सम्भवन्ति याः ।",
-    "तासां ब्रह्म महद्योनिरहं बीजप्रदः पिता ॥ ४॥"
+    "सर्वयोनिषु कौन्तेय · मूर्तयः सम्भवन्ति याः ।",
+    "तासां ब्रह्म महद्योनिः · अहं बीजप्रदः पिता ॥ ४॥"
    ],
    "te": [
     "సర్వ-యోనిషు కౌంతేయ మూర్తయః సంభవంతి యాః ।",
@@ -329630,13 +329630,13 @@
    "te_meaning": "కౌంతేయా, అన్ని గర్భాలలో ఏ రూపాలు పుడతాయో, వాటన్నింటికీ మహత్తైన ప్రకృతి తల్లి; బీజాన్ని ఇచ్చే తండ్రిని నేనే.",
    "en_meaning": "O son of Kunti, whatever forms are born from all the wombs, of them the great sustainer is the womb; I am the father who deposits the seed.",
    "words": "sarva (all), yoniṣu (species of life), kaunteya (Arjun, the son of Kunti), mūrtayaḥ (forms), sambhavanti (are produced), yāḥ (which), tāsām (of all of them), brahma-mahat (great material nature), yoniḥ (womb), aham (I), bīja-pradaḥ (seed-giving), pitā (Father)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 3,
    "split": {
     "deva": [
-     "सर्वयोनिषु कौन्तेय मूर्तयः सम्भवन्ति याः ।",
-     "तासां ब्रह्म महद् योनिर् अहं बीजप्रदः पिता ॥ ४ ॥"
+     "सर्वयोनिषु कौन्तेय · मूर्तयः सम्भवन्ति याः ।",
+     "तासां ब्रह्म महद् योनिः · अहं बीजप्रदः पिता ॥ ४ ॥"
     ],
     "te": [
      "సర్వయోనిషు కౌంతేయ మూర్తయః సంభవంతి యాః ।",
@@ -329659,8 +329659,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सत्त्वं रजस्तम इति गुणाः प्रकृतिसंभवाः ।",
-    "निबध्नन्ति महाबाहो देहे देहिनमव्ययम् ॥ ५॥"
+    "सत्त्वं रजस्तम इति · गुणाः प्रकृतिसंभवाः ।",
+    "निबध्नन्ति महाबाहो · देहे देहिनमव्ययम् ॥ ५॥"
    ],
    "te": [
     "సత్త్వం రజస్-తమ ఇతి గుణాః ప్రకృతి-సంభవాః ।",
@@ -329673,13 +329673,13 @@
    "te_meaning": "మహాబాహూ, ప్రకృతి నుండి పుట్టిన సత్త్వం, రజస్సు, తమస్సు అనే గుణాలు నాశనం లేని జీవుడిని శరీరంలో బంధిస్తాయి.",
    "en_meaning": "O mighty-armed one, the qualities, viz. sattva, rajas, and tamas, born of Nature, are the immutable embodiments belonging to the body.",
    "words": "sattvam (mode of goodness), rajaḥ (mode of passion), tamaḥ (mode of ignorance), iti (thus), guṇāḥ (modes), prakṛti (material nature), sambhavāḥ (consists of), nibadhnanti (bind), mahā-bāho (mighty-armed one), dehe (in the body), dehinam (the embodied soul), avyayam (eternal)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 4,
    "split": {
     "deva": [
-     "सत्त्वं रजस् तम इति गुणाः प्रकृति संभवाः ।",
-     "निबध्नन्ति महाबाहो देहे देहिनम् अव्ययम् ॥ ५ ॥"
+     "सत्त्वं रजस् तम इति · गुणाः प्रकृति संभवाः ।",
+     "निबध्नन्ति महाबाहो · देहे देहिनम् अव्ययम् ॥ ५ ॥"
     ],
     "te": [
      "సత్త్వం రజస్ తమ ఇతి గుణాః ప్రకృతి సంభవాః ।",
@@ -329702,8 +329702,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तत्र सत्त्वं निर्मलत्वात्प्रकाशकमनामयम् ।",
-    "सुखसङ्गेन बध्नाति ज्ञानसङ्गेन चानघ ॥ ६॥"
+    "तत्र सत्त्वं निर्मलत्वात् · प्रकाशकमनामयम् ।",
+    "सुखसङ्गेन बध्नाति · ज्ञानसङ्गेन चानघ ॥ ६॥"
    ],
    "te": [
     "తత్ర సత్త్వం నిర్మలత్వాత్-ప్రకాశకమనామయమ్ ।",
@@ -329716,13 +329716,13 @@
    "te_meaning": "పాపం లేనివాడా, వీటిలో సత్త్వ గుణం నిర్మలమైనది కాబట్టి ప్రకాశం కలిగించేది, బాధ లేనిది. అది సుఖంపై ఆసక్తితో, జ్ఞానంపై ఆసక్తితో బంధిస్తుంది.",
    "en_meaning": "Among them, sattva, being pure and nirmala (pure-transparent, i.e., capable of resisting any form of ignorance, and hence an illuminator, i.e. a revealer of Consciousness), is harmless. O sinless one, it binds through attachment to happiness and attachment to knowledge.",
    "words": "tatra (amongst these), sattvam (mode of goodness), nirmalatvāt (being purest), prakāśakam (illuminating), anāmayam (healthy and full of well-being), sukha (happiness), saṅgena (attachment), badhnāti (binds), jñāna (knowledge), saṅgena (attachment), cha (also), anagha (Arjun, the sinless one)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 5,
    "split": {
     "deva": [
-     "तत्र सत्त्वं निर्मलत्वात् प्रकाशकम् अनामयम् ।",
-     "सुखसङ्गेन बध्नाति ज्ञान सङ्गेन चानघ ॥ ६ ॥"
+     "तत्र सत्त्वं निर्मलत्वात् · प्रकाशकम् अनामयम् ।",
+     "सुखसङ्गेन बध्नाति · ज्ञान सङ्गेन चानघ ॥ ६ ॥"
     ],
     "te": [
      "తత్ర సత్త్వం నిర్మలత్వాత్ ప్రకాశకమ్ అనామయమ్ ।",
@@ -329745,8 +329745,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "रजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम् ।",
-    "तन्निबध्नाति कौन्तेय कर्मसङ्गेन देहिनम् ॥ ७॥"
+    "रजो रागात्मकं विद्धि · तृष्णासङ्गसमुद्भवम् ।",
+    "तन्निबध्नाति कौन्तेय · कर्मसङ्गेन देहिनम् ॥ ७॥"
    ],
    "te": [
     "రజో రాగాత్మకం విద్ధి తృష్ణా-సంగ-సముద్భవమ్ ।",
@@ -329759,13 +329759,13 @@
    "te_meaning": "కౌంతేయా, రజో గుణం ఆవేశ స్వభావం గలది, కోరిక ఆసక్తుల నుండి పుట్టినది అని తెలుసుకో. అది జీవుడిని కర్మలపై ఆసక్తితో బంధిస్తుంది.",
    "en_meaning": "Know rajas to be of the nature of passion, born of hankering and attachment. O son of Kunti, it binds the embodied one through attachment to action.",
    "words": "rajaḥ (mode of passion), rāga-ātmakam (of the nature of passion), viddhi (know), tṛṣṇā (desires), saṅga (association), samudbhavam (arises from), tat (that), nibadhnāti (binds), kaunteya (Arjun, the son of Kunti), karma-saṅgena (through attachment to fruitive actions), dehinam (the embodied soul)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 6,
    "split": {
     "deva": [
-     "रजो रागात्मकं विद्धि तृष्णा सङ्ग समुद्भवम् ।",
-     "तन् निबध्नाति कौन्तेय कर्म सङ्गेन देहिनम् ॥ ७ ॥"
+     "रजो रागात्मकं विद्धि · तृष्णा सङ्ग समुद्भवम् ।",
+     "तन् निबध्नाति कौन्तेय · कर्म सङ्गेन देहिनम् ॥ ७ ॥"
     ],
     "te": [
      "రజో రాగాత్మకం విద్ధి తృష్ణా సంగ సముద్భవమ్ ।",
@@ -329788,8 +329788,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तमस्त्वज्ञानजं विद्धि मोहनं सर्वदेहिनाम् ।",
-    "प्रमादालस्यनिद्राभिस्तन्निबध्नाति भारत ॥ ८॥"
+    "तमस्त्वज्ञानजं विद्धि · मोहनं सर्वदेहिनाम् ।",
+    "प्रमादालस्यनिद्राभिः · तन्निबध्नाति भारत ॥ ८॥"
    ],
    "te": [
     "తమస్-త్వజ్ఞాన-జం విద్ధి మోహనం సర్వ-దేహినామ్ ।",
@@ -329802,13 +329802,13 @@
    "te_meaning": "భారతా, తమో గుణం అజ్ఞానం నుండి పుట్టినది, దేహధారులందరినీ మోహంలో పడవేస్తుంది అని తెలుసుకో. అది అజాగ్రత్త, సోమరితనం, నిద్రతో బంధిస్తుంది.",
    "en_meaning": "On the other hand, know tamas, which deludes all embodied beings, to be born of ignorance. O scion of the Bharata dynasty, it binds through inadvertence, laziness, and sleep.",
    "words": "tamaḥ (mode of ignorance), tu (but), ajñāna-jam (born of ignorance), viddhi (know), mohanam (illusion), sarva-dehinām (for all the embodied souls), pramāda (negligence), ālasya (laziness), nidrābhiḥ (and sleep), tat (that), nibadhnāti (binds), bhārata (Arjun, the son of Bharat)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 7,
    "split": {
     "deva": [
-     "तमस् त्व् अज्ञानजं विद्धि मोहनं सर्व देहिनाम् ।",
-     "प्रमादालस्य निद्राभिस् तन् निबध्नाति भारत ॥ ८ ॥"
+     "तमस् त्व् अज्ञानजं विद्धि · मोहनं सर्व देहिनाम् ।",
+     "प्रमादालस्य निद्राभिः · तन् निबध्नाति भारत ॥ ८ ॥"
     ],
     "te": [
      "తమస్ త్వ్ అజ్ఞానజం విద్ధి మోహనం సర్వ దేహినామ్ ।",
@@ -329831,8 +329831,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सत्त्वं सुखे सञ्जयति रजः कर्मणि भारत ।",
-    "ज्ञानमावृत्य तु तमः प्रमादे सञ्जयत्युत ॥ ९॥"
+    "सत्त्वं सुखे सञ्जयति · रजः कर्मणि भारत ।",
+    "ज्ञानमावृत्य तु तमः · प्रमादे सञ्जयत्युत ॥ ९॥"
    ],
    "te": [
     "సత్త్వం సుఖే సంజయతి రజః కర్మణి భారత ।",
@@ -329845,13 +329845,13 @@
    "te_meaning": "భారతా, సత్త్వం సుఖంలో, రజస్సు కర్మలో ఆసక్తి కలిగిస్తాయి. తమస్సు జ్ఞానాన్ని కప్పి అజాగ్రత్తలో ఆసక్తి కలిగిస్తుంది.",
    "en_meaning": "O scion of the Bharata dynasty, sattva attaches one to happiness, rajas to action, while tamas, obscuring knowledge, leads to inadvertence as well.",
    "words": "sattvam (mode of goodness), sukhe (to happiness), sañjayati (binds), rajaḥ (mode of passion), karmaṇi (toward actions), bhārata (Arjun, the son of Bharat), jñānam (wisdom), āvṛtya (clouds), tu (but), tamaḥ (mode of ignorance), pramāde (to delusion), sañjayati (binds), uta (indeed)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 8,
    "split": {
     "deva": [
-     "सत्त्वं सुखे सञ्जयति रजः कर्मणि भारत ।",
-     "ज्ञानम् आवृत्य तु तमः प्रमादे सञ्जयत्य् उत ॥ ९ ॥"
+     "सत्त्वं सुखे सञ्जयति · रजः कर्मणि भारत ।",
+     "ज्ञानम् आवृत्य तु तमः · प्रमादे सञ्जयत्य् उत ॥ ९ ॥"
     ],
     "te": [
      "సత్త్వం సుఖే సంజయతి రజః కర్మణి భారత ।",
@@ -329874,8 +329874,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "रजस्तमश्चाभिभूय सत्त्वं भवति भारत ।",
-    "रजः सत्त्वं तमश्चैव तमः सत्त्वं रजस्तथा ॥ १०॥"
+    "रजस्तमश्चाभिभूय · सत्त्वं भवति भारत ।",
+    "रजः सत्त्वं तमश्चैव · तमः सत्त्वं रजस्तथा ॥ १०॥"
    ],
    "te": [
     "రజస్-తమశ్-చాభిభూయ సత్త్వం భవతి భారత ।",
@@ -329888,13 +329888,13 @@
    "te_meaning": "భారతా, రజస్సును, తమస్సును అణచి సత్త్వం పెరుగుతుంది; సత్త్వాన్ని, తమస్సును అణచి రజస్సు పెరుగుతుంది; సత్త్వాన్ని, రజస్సును అణచి తమస్సు పెరుగుతుంది.",
    "en_meaning": "O scion of the Bharata dynasty, sattva increases by subduing rajas and tamas; rajas increases by overpowering sattva and tamas; and tamas increases by dominating over sattva and rajas.",
    "words": "rajaḥ (mode of passion), tamaḥ (mode of ignorance), cha (and), abhibhūya (prevails), sattvam (mode of goodness), bhavati (becomes), bhārata (Arjun, the son of Bharat), rajaḥ (mode of passion), sattvam (mode of goodness), tamaḥ (mode of ignorance), cha (and), eva (indeed), tamaḥ (mode of ignorance), sattvam (mode of goodness), rajaḥ (mode of passion), tathā (also)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 9,
    "split": {
     "deva": [
-     "रजस् तमश् चाभिभूय सत्त्वं भवति भारत ।",
-     "रजः सत्त्वं तमश् चैव तमः सत्त्वं रजस् तथा ॥ १० ॥"
+     "रजस् तमश् चाभिभूय · सत्त्वं भवति भारत ।",
+     "रजः सत्त्वं तमश् चैव · तमः सत्त्वं रजस् तथा ॥ १० ॥"
     ],
     "te": [
      "రజస్ తమశ్ చాభిభూయ సత్త్వం భవతి భారత ।",
@@ -329917,8 +329917,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सर्वद्वारेषु देहेऽस्मिन्प्रकाश उपजायते ।",
-    "ज्ञानं यदा तदा विद्याद्विवृद्धं सत्त्वमित्युत ॥ ११॥"
+    "सर्वद्वारेषु देहेऽस्मिन् · प्रकाश उपजायते ।",
+    "ज्ञानं यदा तदा विद्या · विवृद्धं सत्त्वमित्युत ॥ ११॥"
    ],
    "te": [
     "సర్వ-ద్వారేషు దేహేఽస్మిన్-ప్రకాశ ఉపజాయతే ।",
@@ -329931,13 +329931,13 @@
    "te_meaning": "ఈ శరీరంలోని అన్ని ఇంద్రియ ద్వారాల ద్వారా జ్ఞాన ప్రకాశం వెలువడినప్పుడు సత్త్వం బాగా పెరిగిందని తెలుసుకోవాలి.",
    "en_meaning": "When the illumination of knowledge radiates through all the doors of the senses in this body, then one should know that sattva has greatly increased.",
    "words": "sarva (all), dvāreṣu (through the gates), dehe (body), asmin (in this), prakāśaḥ (illumination), upajāyate (manifest), jñānam (knowledge), yadā (when), tadā (then), vidyāt (know), vivṛddham (predominates), sattvam (mode of goodness), iti (thus), uta (certainly)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 10,
    "split": {
     "deva": [
-     "सर्व द्वारेषु देहेऽस्मिन् प्रकाश उपजायते ।",
-     "ज्ञानं यदा तदा विद्याद् विवृद्धं सत्त्वम् इत्य् उत ॥ ११ ॥"
+     "सर्व द्वारेषु देहेऽस्मिन् · प्रकाश उपजायते ।",
+     "ज्ञानं यदा तदा विद्या · विवृद्धं सत्त्वम् इत्य् उत ॥ ११ ॥"
     ],
     "te": [
      "సర్వ ద్వారేషు దేహేఽస్మిన్ ప్రకాశ ఉపజాయతే ।",
@@ -329960,8 +329960,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "लोभः प्रवृत्तिरारम्भः कर्मणामशमः स्पृहा ।",
-    "रजस्येतानि जायन्ते विवृद्धे भरतर्षभ ॥ १२॥"
+    "लोभः प्रवृत्तिरारम्भः · कर्मणामशमः स्पृहा ।",
+    "रजस्येतानि जायन्ते · विवृद्धे भरतर्षभ ॥ १२॥"
    ],
    "te": [
     "లోభః ప్రవృత్తిరారంభః కర్మణామశమః స్పృహా ।",
@@ -329974,13 +329974,13 @@
    "te_meaning": "భరతశ్రేష్ఠా, రజస్సు పెరిగినప్పుడు లోభం, చురుకుదనం, కర్మలు మొదలుపెట్టడం, అశాంతి, కోరిక పుడతాయి.",
    "en_meaning": "O best of the Bharata dynasty, when rajas becomes predominant, these come into being: avarice, restlessness, undertaking of actions, agitation, and craving.",
    "words": "lobhaḥ (greed), pravṛttiḥ (activity), ārambhaḥ (exertion), karmaṇām (for fruitive actions), aśamaḥ (restlessness), spṛhā (craving), rajasi (of the mode of passion), etāni (these), jāyante (develop), vivṛddhe (when predominates), bharata-ṛṣabha (the best of the Bharatas, Arjun)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 11,
    "split": {
     "deva": [
-     "लोभः प्रवृत्तिर् आरम्भः कर्मणाम् अशमः स्पृहा ।",
-     "रजस्य् एतानि जायन्ते विवृद्धे भरतर्षभ ॥ १२ ॥"
+     "लोभः प्रवृत्तिर् आरम्भः · कर्मणाम् अशमः स्पृहा ।",
+     "रजस्य् एतानि जायन्ते · विवृद्धे भरतर्षभ ॥ १२ ॥"
     ],
     "te": [
      "లోభః ప్రవృత్తిర్ ఆరంభః కర్మణామ్ అశమః స్పృహా ।",
@@ -330003,8 +330003,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अप्रकाशोऽप्रवृत्तिश्च प्रमादो मोह एव च ।",
-    "तमस्येतानि जायन्ते विवृद्धे कुरुनन्दन ॥ १३॥"
+    "अप्रकाशोऽप्रवृत्तिश्च · प्रमादो मोह एव च ।",
+    "तमस्येतानि जायन्ते · विवृद्धे कुरुनन्दन ॥ १३॥"
    ],
    "te": [
     "అప్రకాశోఽప్రవృత్తిశ్-చ ప్రమాదో మోహ ఏవ చ ।",
@@ -330017,13 +330017,13 @@
    "te_meaning": "కురునందనా, తమస్సు పెరిగినప్పుడు వివేకం లేకపోవడం, నిష్క్రియత్వం, అజాగ్రత్త, మోహం పుడతాయి.",
    "en_meaning": "O descendant of the Kuru dynasty, when tamas predominates, these come into being without exception: non-discrimination, inactivity, inadvertence, and delusion.",
    "words": "aprakāśaḥ (nescience), apravṛttiḥ (inertia), cha (and), pramādaḥ (negligence), mohaḥ (delusion), eva (indeed), cha (also), tamasi (mode of ignorance), etāni (these), jāyante (manifest), vivṛddhe (when dominates), kuru-nandana (the joy of the Kurus, Arjun)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 12,
    "split": {
     "deva": [
-     "अप्रकाशोऽप्रवृत्तिश् च प्रमादो मोह एव च ।",
-     "तमस्य् एतानि जायन्ते विवृद्धे कुरुनन्दन ॥ १३ ॥"
+     "अप्रकाशोऽप्रवृत्तिश् च · प्रमादो मोह एव च ।",
+     "तमस्य् एतानि जायन्ते · विवृद्धे कुरुनन्दन ॥ १३ ॥"
     ],
     "te": [
      "అప్రకాశోఽప్రవృత్తిశ్ చ ప్రమాదో మోహ ఏవ చ ।",
@@ -330046,8 +330046,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यदा सत्त्वे प्रवृद्धे तु प्रलयं याति देहभृत् ।",
-    "तदोत्तमविदां लोकानमलान्प्रतिपद्यते ॥ १४॥"
+    "यदा सत्त्वे प्रवृद्धे तु · प्रलयं याति देहभृत् ।",
+    "तदोत्तमविदां लोकान् · अमलान्प्रतिपद्यते ॥ १४॥"
    ],
    "te": [
     "యదా సత్త్వే ప్రవృద్ధే తు ప్రలయం యాతి దేహ-భృత్ ।",
@@ -330060,13 +330060,13 @@
    "te_meaning": "సత్త్వం పెరిగి ఉన్నప్పుడు దేహధారి మరణిస్తే, ఉత్తమమైనవాటిని తెలిసినవారు పొందే నిర్మలమైన లోకాలను పొందుతాడు.",
    "en_meaning": "When an embodied one undergoes death while sattva is exclusively predominant, then he attains the untainted worlds of those who know the highest (entities).",
    "words": "yadā (when), sattve (in the mode of goodness), pravṛddhe (when premodinates), tu (indeed), pralayam (death), yāti (reach), deha-bhṛt (the embodied), tadā (then), uttama-vidām (of the learned), lokān (abodes), amalān (pure), pratipadyate (attains)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 13,
    "split": {
     "deva": [
-     "यदा सत्त्वे प्रवृद्धे तु प्रलयं याति देहभृत् ।",
-     "तदोत्तम विदां लोकान् अमलान् प्रतिपद्यते ॥ १४ ॥"
+     "यदा सत्त्वे प्रवृद्धे तु · प्रलयं याति देहभृत् ।",
+     "तदोत्तम विदां लोकान् · अमलान् प्रतिपद्यते ॥ १४ ॥"
     ],
     "te": [
      "యదా సత్త్వే ప్రవృద్ధే తు ప్రలయం యాతి దేహభృత్ ।",
@@ -330089,8 +330089,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते ।",
-    "तथा प्रलीनस्तमसि मूढयोनिषु जायते ॥ १५॥"
+    "रजसि प्रलयं गत्वा · कर्मसङ्गिषु जायते ।",
+    "तथा प्रलीनस्तमसि · मूढयोनिषु जायते ॥ १५॥"
    ],
    "te": [
     "రజసి ప్రలయం గత్వా కర్మ-సంగిషు జాయతే ।",
@@ -330103,13 +330103,13 @@
    "te_meaning": "రజస్సు పెరిగి ఉన్నప్పుడు మరణిస్తే కర్మలపై ఆసక్తి గలవారిలో జన్మిస్తాడు. తమస్సు పెరిగి ఉన్నప్పుడు మరణిస్తే మూఢ జాతులలో జన్మిస్తాడు.",
    "en_meaning": "When one dies while rajas predominates, they are born among people attached to activity. Similarly, when one dies while tamas predominates, they take birth among the stupid species.",
    "words": "rajasi (in the mode of passion), pralayam (death), gatvā (attaining), karma-saṅgiṣu (among people driven by work), jāyate (are born), tathā (likewise), pralīnaḥ (dying), tamasi (in the mode of ignorance), mūḍha-yoniṣu (in the animal kingdom), jāyate (takes birth)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 14,
    "split": {
     "deva": [
-     "रजसि प्रलयं गत्वा कर्म सङ्गिषु जायते ।",
-     "तथा प्रलीनस् तमसि मूढयोनिषु जायते ॥ १५ ॥"
+     "रजसि प्रलयं गत्वा · कर्म सङ्गिषु जायते ।",
+     "तथा प्रलीनस् तमसि · मूढयोनिषु जायते ॥ १५ ॥"
     ],
     "te": [
      "రజసి ప్రలయం గత్వా కర్మ సంగిషు జాయతే ।",
@@ -330132,8 +330132,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "कर्मणः सुकृतस्याहुः सात्त्विकं निर्मलं फलम् ।",
-    "रजसस्तु फलं दुःखमज्ञानं तमसः फलम् ॥ १६॥"
+    "कर्मणः सुकृतस्याहुः · सात्त्विकं निर्मलं फलम् ।",
+    "रजसस्तु फलं दुःखम् · अज्ञानं तमसः फलम् ॥ १६॥"
    ],
    "te": [
     "కర్మణః సుకృతస్యాహుః సాత్త్వికం నిర్మలం ఫలమ్ ।",
@@ -330146,13 +330146,13 @@
    "te_meaning": "మంచి కర్మ ఫలం సాత్త్వికమైనది, నిర్మలమైనది అని చెబుతారు. రజస్సు ఫలం దుఃఖం; తమస్సు ఫలం అజ్ఞానం.",
    "en_meaning": "They say that the result of good work is pure and is born of Sattva. But the result of Rajas is sorrow; the result of Tamas is ignorance.",
    "words": "karmaṇaḥ (of action), su-kṛtasya (pure), āhuḥ (is said), sāttvikam (mode of goodness), nirmalam (pure), phalam (result), rajasaḥ (mode of passion), tu (indeed), phalam (result), duḥkham (pain), ajñānam (ignorance), tamasaḥ (mode of ignorance), phalam (result)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 15,
    "split": {
     "deva": [
-     "कर्मणः सु कृतस्याहुः सात्त्विकं निर्मलं फलम् ।",
-     "रजसस् तु फलं दुःखम् अज्ञानं तमसः फलम् ॥ १६ ॥"
+     "कर्मणः सु कृतस्याहुः · सात्त्विकं निर्मलं फलम् ।",
+     "रजसस् तु फलं दुःखम् · अज्ञानं तमसः फलम् ॥ १६ ॥"
     ],
     "te": [
      "కర్మణః సు కృతస్యాహుః సాత్త్వికం నిర్మలం ఫలమ్ ।",
@@ -330175,8 +330175,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च ।",
-    "प्रमादमोहौ तमसो भवतोऽज्ञानमेव च ॥ १७॥"
+    "सत्त्वात्सञ्जायते ज्ञानं · रजसो लोभ एव च ।",
+    "प्रमादमोहौ तमसः · भवतोऽज्ञानमेव च ॥ १७॥"
    ],
    "te": [
     "సత్త్వాత్-సంజాయతే జ్ఞానం రజసో లోభ ఏవ చ ।",
@@ -330189,13 +330189,13 @@
    "te_meaning": "సత్త్వం నుండి జ్ఞానం పుడుతుంది; రజస్సు నుండి లోభం పుడుతుంది; తమస్సు నుండి అజాగ్రత్త, మోహం, అజ్ఞానం పుడతాయి.",
    "en_meaning": "From sattva is born knowledge, and from rajas, avarice indeed. From tamas are born inadvertence, delusion, and ignorance, to be sure.",
    "words": "sattvāt (from the mode of goodness), sañjāyate (arises), jñānam (knowledge), rajasaḥ (from the mode of passion), lobhaḥ (greed), eva (indeed), cha (and), pramāda (negligence), mohau (delusion), tamasaḥ (from the mode of ignorance), bhavataḥ (arise), ajñānam (ignorance), eva (indeed), cha (and)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 16,
    "split": {
     "deva": [
-     "सत्त्वात् सञ्जायते ज्ञानं रजसो लोभ एव च ।",
-     "प्रमादमोहौ तमसो भवतोऽज्ञानम् एव च ॥ १७ ॥"
+     "सत्त्वात् सञ्जायते ज्ञानं · रजसो लोभ एव च ।",
+     "प्रमादमोहौ तमसः · भवतोऽज्ञानम् एव च ॥ १७ ॥"
     ],
     "te": [
      "సత్త్వాత్ సంజాయతే జ్ఞానం రజసో లోభ ఏవ చ ।",
@@ -330218,8 +330218,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः ।",
-    "जघन्यगुणवृत्तिस्था अधो गच्छन्ति तामसाः ॥ १८॥"
+    "ऊर्ध्वं गच्छन्ति सत्त्वस्थाः · मध्ये तिष्ठन्ति राजसाः ।",
+    "जघन्यगुणवृत्तिस्थाः · अधो गच्छन्ति तामसाः ॥ १८॥"
    ],
    "te": [
     "ఊర్ధ్వం గచ్ఛంతి సత్త్వ-స్థా మధ్యే తిష్ఠంతి రాజసాః ।",
@@ -330232,13 +330232,13 @@
    "te_meaning": "సత్త్వంలో నిలిచినవారు పైకి (ఉన్నత లోకాలకు) వెళ్తారు; రజస్సులో నిలిచినవారు మధ్యలో ఉంటారు; నీచ గుణమైన తమస్సులో నిలిచినవారు కిందకు వెళ్తారు.",
    "en_meaning": "People who conform to sattva go higher up; those who conform to rajas stay in the middle; those who conform to tamas, who conform to the actions of the lowest quality, go down.",
    "words": "ūrdhvam (upward), gachchhanti (rise), sattva-sthāḥ (those situated in the mode of goodness), madhye (in the middle), tiṣṭhanti (stay), rājasāḥ (those in the mode of passion), jaghanya (abominable), guṇa (quality), vṛtti-sthāḥ (engaged in activities), adhaḥ (down), gachchhanti (go), tāmasāḥ (those in the mode of ignorance)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 17,
    "split": {
     "deva": [
-     "ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः ।",
-     "जघन्य गुण वृत्ति स्था अधो गच्छन्ति तामसाः ॥ १८ ॥"
+     "ऊर्ध्वं गच्छन्ति सत्त्वस्थाः · मध्ये तिष्ठन्ति राजसाः ।",
+     "जघन्य गुण वृत्ति स्थाः · अधो गच्छन्ति तामसाः ॥ १८ ॥"
     ],
     "te": [
      "ఊర్ధ్వం గచ్ఛంతి సత్త్వస్థా మధ్యే తిష్ఠంతి రాజసాః ।",
@@ -330261,8 +330261,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति ।",
-    "गुणेभ्यश्च परं वेत्ति मद्भावं सोऽधिगच्छति ॥ १९॥"
+    "नान्यं गुणेभ्यः कर्तारं · यदा द्रष्टानुपश्यति ।",
+    "गुणेभ्यश्च परं वेत्ति · मद्भावं सोऽधिगच्छति ॥ १९॥"
    ],
    "te": [
     "నాన్యం గుణేభ్యః కర్తారం యదా ద్రష్టానుపశ్యతి ।",
@@ -330275,13 +330275,13 @@
    "te_meaning": "సాక్షిగా చూసేవాడు గుణాలు తప్ప వేరే కర్త లేడని చూసి, గుణాలకు అతీతమైన దానిని తెలుసుకున్నప్పుడు, అతను నా స్వరూపాన్ని పొందుతాడు.",
    "en_meaning": "When the witness sees none other than the qualities as the agent, and knows that which is superior to the qualities, he attains My nature.",
    "words": "na (no), anyam (other), guṇebhyaḥ (of the guṇas), kartāram (agents of action), yadā (when), draṣṭā (the seer), anupaśyati (see), guṇebhyaḥ (to the modes of nature), cha (and), param (transcendental), vetti (know), mat-bhāvam (my divine nature), saḥ (they), adhigachchhati (attain)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 18,
    "split": {
     "deva": [
-     "नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति ।",
-     "गुणेभ्यश् च परं वेत्ति मद् भावं सोऽधिगच्छति ॥ १९ ॥"
+     "नान्यं गुणेभ्यः कर्तारं · यदा द्रष्टानुपश्यति ।",
+     "गुणेभ्यश् च परं वेत्ति · मद् भावं सोऽधिगच्छति ॥ १९ ॥"
     ],
     "te": [
      "నాన్యం గుణేభ్యః కర్తారం యదా ద్రష్టానుపశ్యతి ।",
@@ -330304,8 +330304,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "गुणानेतानतीत्य त्रीन्देही देहसमुद्भवान् ।",
-    "जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते ॥ २०॥"
+    "गुणानेतानतीत्य त्रीन् · देही देहसमुद्भवान् ।",
+    "जन्ममृत्युजरादुःखैः · विमुक्तोऽमृतमश्नुते ॥ २०॥"
    ],
    "te": [
     "గుణానేతానతీత్య త్రీం-దేహీ దేహ-సముద్భవాన్ ।",
@@ -330318,13 +330318,13 @@
    "te_meaning": "శరీరానికి మూలమైన ఈ మూడు గుణాలను దాటిన దేహధారి పుట్టుక, మరణం, ముసలితనం, దుఃఖాల నుండి విముక్తుడై అమృతత్వాన్ని అనుభవిస్తాడు.",
    "en_meaning": "Having transcended these three qualities, which are the origin of the body, the embodied one becomes free from birth, death, old age, and sorrows, and experiences Immortality.",
    "words": "guṇān (the three modes of material nature), etān (these), atītya (transcending), trīn (three), dehī (the embodied), deha (body), samudbhavān (produced of), janma (birth), mṛtyu (death), jarā (old age), duḥkhaiḥ (misery), vimuktaḥ (freed from), amṛtam (immortality), aśnute (attains)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 19,
    "split": {
     "deva": [
-     "गुणान् एतान् अतीत्य त्रीन् देही देह समुद्भवान् ।",
-     "जन्म मृत्यु जरा दुःखैर् विमुक्तोऽमृतम् अश्नुते ॥ २० ॥"
+     "गुणान् एतान् अतीत्य त्रीन् · देही देह समुद्भवान् ।",
+     "जन्म मृत्यु जरा दुःखैः · विमुक्तोऽमृतम् अश्नुते ॥ २० ॥"
     ],
     "te": [
      "గుణాన్ ఏతాన్ అతీత్య త్రీందేహీ దేహ సముద్భవాన్ ।",
@@ -330347,8 +330347,8 @@
     "iast": "arjuna uvāca"
    },
    "deva": [
-    "कैर्लिंगैस्त्रीन्गुणानेतानतीतो भवति प्रभो ।",
-    "किमाचारः कथं चैतांस्त्रीन्गुणानतिवर्तते ॥ २१॥"
+    "कैर्लिंगैस्त्रीन्गुणानेतान् · अतीतो भवति प्रभो ।",
+    "किमाचारः कथं चैतान् · त्रीन्गुणानतिवर्तते ॥ २१॥"
    ],
    "te": [
     "కైర్-లింగైస్-త్రీన్-గుణానేతానతీతో భవతి ప్రభో ।",
@@ -330361,13 +330361,13 @@
    "te_meaning": "అర్జునుడు అడిగాడు: ప్రభూ, ఈ మూడు గుణాలను దాటినవాడు ఏ లక్షణాలతో తెలియబడతాడు? అతని నడవడి ఎలా ఉంటుంది? ఈ మూడు గుణాలను అతను ఎలా దాటుతాడు?",
    "en_meaning": "O Lord, by what signs is one known who has gone beyond these three qualities? What is their behavior, and how do they transcend these three qualities?\"",
    "words": "kaiḥ (by what), liṅgaiḥ (symptoms), trīn (three), guṇān (modes of material nature), etān (these), atītaḥ (having transcended), bhavati (is), prabho (Lord), kim (what), āchāraḥ (conduct), katham (how), cha (and), etān (these), trīn (three), guṇān (modes of material nature), ativartate (transcend)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 20,
    "split": {
     "deva": [
-     "कैर् लिंगैस् त्रीन् गुणान् एतान् अतीतो भवति प्रभो ।",
-     "किम् आचारः कथं चैतांस् त्रीन् गुणान् अतिवर्तते ॥ २१ ॥"
+     "कैर् लिंगैस् त्रीन् गुणान् एतान् · अतीतो भवति प्रभो ।",
+     "किम् आचारः कथं चैतान् · त्रीन् गुणान् अतिवर्तते ॥ २१ ॥"
     ],
     "te": [
      "కైర్ లింగైస్ త్రీన్ గుణాన్ ఏతాన్ అతీతో భవతి ప్రభో ।",
@@ -330390,8 +330390,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "प्रकाशं च प्रवृत्तिं च मोहमेव च पाण्डव ।",
-    "न द्वेष्टि सम्प्रवृत्तानि न निवृत्तानि काङ्क्षति ॥ २२॥"
+    "प्रकाशं च प्रवृत्तिं च · मोहमेव च पाण्डव ।",
+    "न द्वेष्टि सम्प्रवृत्तानि · न निवृत्तानि काङ्क्षति ॥ २२॥"
    ],
    "te": [
     "ప్రకాశం చ ప్రవృత్తిం చ మోహమేవ చ పాండవ ।",
@@ -330404,13 +330404,13 @@
    "te_meaning": "శ్రీ భగవానుడు అన్నారు: పాండవా, ప్రకాశం (జ్ఞానం), కర్మ ప్రవృత్తి, మోహం వచ్చినప్పుడు అతను వాటిని ద్వేషించడు; అవి పోయినప్పుడు వాటిని కోరుకోడు.",
    "en_meaning": "O son of Pandu, he neither dislikes illumination (knowledge), activity, nor delusion when they appear, nor does he long for them when they disappear.\"",
    "words": "prakāśam (illumination), cha (and), pravṛttim (activity), cha (and), moham (delusion), eva (even), cha (and), pāṇḍava (Arjun, the son of Pandu), na dveṣṭi (do not hate), sampravṛttāni (when present), na (nor), nivṛttāni (when absent), kāṅkṣati (longs)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 21,
    "split": {
     "deva": [
-     "प्रकाशं च प्रवृत्तिं च मोहम् एव च पाण्डव ।",
-     "न द्वेष्टि सम्प्रवृत्तानि न निवृत्तानि काङ्क्षति ॥ २२ ॥"
+     "प्रकाशं च प्रवृत्तिं च · मोहम् एव च पाण्डव ।",
+     "न द्वेष्टि सम्प्रवृत्तानि · न निवृत्तानि काङ्क्षति ॥ २२ ॥"
     ],
     "te": [
      "ప్రకాశం చ ప్రవృత్తిం చ మోహమ్ ఏవ చ పాండవ ।",
@@ -330433,8 +330433,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "उदासीनवदासीनो गुणैर्यो न विचाल्यते ।",
-    "गुणा वर्तन्त इत्येव योऽवतिष्ठति नेङ्गते ॥ २३॥"
+    "उदासीनवदासीनः · गुणैर्यो न विचाल्यते ।",
+    "गुणा वर्तन्त इत्येव · योऽवतिष्ठति नेङ्गते ॥ २३॥"
    ],
    "te": [
     "ఉదాసీనవదాసీనో గుణైర్యో న విచాల్యతే ।",
@@ -330447,13 +330447,13 @@
    "te_meaning": "తటస్థుడిలా కూర్చుని, గుణాలతో చలించనివాడు, “గుణాలే తమ పని చేస్తున్నాయి” అని గ్రహించి, స్థిరంగా నిలిచి కదలనివాడు,",
    "en_meaning": "He who, sitting like one indifferent, is not distracted by the three qualities; he who, thinking that the qualities alone act, remains firm and does not move surely;",
    "words": "udāsīna-vat (neutral), āsīnaḥ (situated), guṇaiḥ (to the modes of material nature), yaḥ (who), na (not), vichālyate (are disturbed), guṇāḥ (modes of material nature), vartante (act), iti-evam (knowing it in this way), yaḥ (who), avatiṣṭhati (established in the self), na (not), iṅgate (wavering)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 22,
    "split": {
     "deva": [
-     "उदासीनवद् आसीनो गुणैर् यो न विचाल्यते ।",
-     "गुणा वर्तन्त इत्य् एव योऽवतिष्ठति नेङ्गते ॥ २३ ॥"
+     "उदासीनवद् आसीनः · गुणैर् यो न विचाल्यते ।",
+     "गुणा वर्तन्त इत्य् एव · योऽवतिष्ठति नेङ्गते ॥ २३ ॥"
     ],
     "te": [
      "ఉదాసీనవద్ ఆసీనో గుణైర్ యో న విచాల్యతే ।",
@@ -330476,8 +330476,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "समदुःखसुखः स्वस्थः समलोष्टाश्मकाञ्चनः ।",
-    "तुल्यप्रियाप्रियो धीरस्तुल्यनिन्दात्मसंस्तुतिः ॥ २४॥"
+    "समदुःखसुखः स्वस्थः · समलोष्टाश्मकाञ्चनः ।",
+    "तुल्यप्रियाप्रियो धीरः · तुल्यनिन्दात्मसंस्तुतिः ॥ २४॥"
    ],
    "te": [
     "సమ-దుఃఖ-సుఖః స్వ-స్థః సమ-లోష్టాశ్మ-కాంచనః ।",
@@ -330490,13 +330490,13 @@
    "te_meaning": "సుఖ దుఃఖాలను సమంగా చూసేవాడు, ఆత్మలో నిలిచినవాడు, మట్టిముద్ద, రాయి, బంగారం సమానమైనవాడు, ఇష్టమైనది ఇష్టం లేనిది సమానమైనవాడు, ధీరుడు, నింద స్తుతి సమానమైనవాడు,",
    "en_meaning": "He to whom sorrow and happiness are alike, who is established in his own Self, to whom a lump of earth, iron, and gold are the same, to whom the agreeable and the disagreeable are the same, who is wise, to whom censure and his own praise are the same;",
    "words": "sama (alike), duḥkha (distress), sukhaḥ (happiness), sva-sthaḥ (established in the self), sama (equally), loṣṭa (a clod), aśma (stone), kāñchanaḥ (gold), tulya (of equal value), priya (pleasant), apriyaḥ (unpleasant), dhīraḥ (steady), tulya (the same), nindā (blame), ātma-sanstutiḥ (praise)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 23,
    "split": {
     "deva": [
-     "सम दुःख सुखः स्वस्थः सम लोष्टाश्म काञ्चनः ।",
-     "तुल्य प्रियाप्रियो धीरस् तुल्य निन्दात्म संस्तुतिः ॥ २४ ॥"
+     "सम दुःख सुखः स्वस्थः · सम लोष्टाश्म काञ्चनः ।",
+     "तुल्य प्रियाप्रियो धीरः · तुल्य निन्दात्म संस्तुतिः ॥ २४ ॥"
     ],
     "te": [
      "సమ దుఃఖ సుఖః స్వస్థః సమ లోష్టాశ్మ కాంచనః ।",
@@ -330519,8 +330519,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मानापमानयोस्तुल्यस्तुल्यो मित्रारिपक्षयोः ।",
-    "सर्वारम्भपरित्यागी गुणातीतः स उच्यते ॥ २५॥"
+    "मानापमानयोस्तुल्यः · तुल्यो मित्रारिपक्षयोः ।",
+    "सर्वारम्भपरित्यागी · गुणातीतः स उच्यते ॥ २५॥"
    ],
    "te": [
     "మానాపమానయోస్-తుల్యస్-తుల్యో మిత్రారి-పక్షయోః ।",
@@ -330533,13 +330533,13 @@
    "te_meaning": "మాన అవమానాలలో సమంగా ఉండేవాడు, మిత్రులు శత్రువుల పట్ల సమంగా ఉండేవాడు, అన్ని ప్రయత్నాలను (స్వార్థ కార్యాలను) వదిలినవాడు — అతనే గుణాలను దాటినవాడని చెప్పబడతాడు.",
    "en_meaning": "He who is the same under honor and dishonor, who is equitably disposed towards both friends and foes, who has renounced all undertakings—he is said to have gone beyond dualities.",
    "words": "māna (honor), apamānayoḥ (dishonor), tulyaḥ (equal), tulyaḥ (equal), mitra (friend), ari (foe), pakṣayoḥ (to the parties), sarva (all), ārambha (enterprises), parityāgī (renouncer), guṇa-atītaḥ (risen above the three modes of material nature), saḥ (they), uchyate (are said to have)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 24,
    "split": {
     "deva": [
-     "मानापमानयोस् तुल्यस् तुल्यो मित्रारि पक्षयोः ।",
-     "सर्वारम्भ परित्यागी गुणातीतः स उच्यते ॥ २५ ॥"
+     "मानापमानयोस् तुल्यः · तुल्यो मित्रारि पक्षयोः ।",
+     "सर्वारम्भ परित्यागी · गुणातीतः स उच्यते ॥ २५ ॥"
     ],
     "te": [
      "మానాపమానయోస్ తుల్యస్ తుల్యో మిత్రారి పక్షయోః ।",
@@ -330562,8 +330562,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "मां च योऽव्यभिचारेण भक्तियोगेन सेवते ।",
-    "स गुणान्समतीत्यैतान् ब्रह्मभूयाय कल्पते ॥ २६॥"
+    "मां च योऽव्यभिचारेण · भक्तियोगेन सेवते ।",
+    "स गुणान्समतीत्यैतान् · ब्रह्मभूयाय कल्पते ॥ २६॥"
    ],
    "te": [
     "మాం చ యోఽవ్యభిచారేణ భక్తి-యోగేన సేవతే ।",
@@ -330576,13 +330576,13 @@
    "te_meaning": "చలించని భక్తి యోగంతో నన్ను సేవించేవాడు ఈ గుణాలను దాటి బ్రహ్మంగా మారడానికి అర్హుడవుతాడు.",
    "en_meaning": "And he who serves Me through the unswerving Yoga of Devotion, he, having gone beyond these qualities, qualifies for becoming Brahman.",
    "words": "mām (me), cha (only), yaḥ (who), avyabhichāreṇa (unalloyed), bhakti-yogena (through devotion), sevate (serve), saḥ (they), guṇān (the three modes of material nature), samatītya (rise above), etān (these), brahma-bhūyāya (level of Brahman), kalpate (comes to)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 25,
    "split": {
     "deva": [
-     "मां च योऽव्यभिचारेण भक्तियोगेन सेवते ।",
-     "स गुणान् समतीत्यैतान् ब्रह्म भूयाय कल्पते ॥ २६ ॥"
+     "मां च योऽव्यभिचारेण · भक्तियोगेन सेवते ।",
+     "स गुणान् समतीत्यैतान् · ब्रह्म भूयाय कल्पते ॥ २६ ॥"
     ],
     "te": [
      "మాం చ యోఽవ్యభిచారేణ భక్తియోగేన సేవతే ।",
@@ -330605,8 +330605,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "ब्रह्मणो हि प्रतिष्ठाऽहममृतस्याव्ययस्य च ।",
-    "शाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च ॥ २७॥"
+    "ब्रह्मणो हि प्रतिष्ठाऽहम् · अमृतस्याव्ययस्य च ।",
+    "शाश्वतस्य च धर्मस्य · सुखस्यैकान्तिकस्य च ॥ २७॥"
    ],
    "te": [
     "బ్రహ్మణో హి ప్రతిష్ఠాఽహమమృతస్యావ్యయస్య చ ।",
@@ -330619,13 +330619,13 @@
    "te_meaning": "ఎందుకంటే నాశనం లేని, మార్పు లేని బ్రహ్మానికి, శాశ్వత ధర్మానికి, సంపూర్ణ ఆనందానికి నేనే ఆధారం.",
    "en_meaning": "For I am the Abode of Brahman—the indestructible, immutable, eternal, Dharma, and absolute Bliss.",
    "words": "brahmaṇaḥ (of Brahman), hi (only), pratiṣṭhā (the basis), aham (I), amṛtasya (of the immortal), avyayasya (of the imperishable), cha (and), śāśvatasya (of the eternal), cha (and), dharmasya (of the dharma), sukhasya (of bliss), aikāntikasya (unending), cha (and)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_14_gunatraya_vibhaga_yoga.html",
    "block": 26,
    "split": {
     "deva": [
-     "ब्रह्मणो हि प्रतिष्ठाऽहम् अमृतस्याव्ययस्य च ।",
-     "शाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च ॥ २७ ॥"
+     "ब्रह्मणो हि प्रतिष्ठाऽहम् · अमृतस्याव्ययस्य च ।",
+     "शाश्वतस्य च धर्मस्य · सुखस्यैकान्तिकस्य च ॥ २७ ॥"
     ],
     "te": [
      "బ్రహ్మణో హి ప్రతిష్ఠాఽహమ్ అమృతస్యావ్యయస్య చ ।",
