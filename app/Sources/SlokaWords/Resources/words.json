@@ -331508,8 +331508,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अभयं सत्त्वसंशुद्धिः ज्ञानयोगव्यवस्थितिः ।",
-    "दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥ १॥"
+    "अभयं सत्त्वसंशुद्धिः · ज्ञानयोगव्यवस्थितिः ।",
+    "दानं दमश्च यज्ञश्च · स्वाध्यायस्तप आर्जवम् ॥ १॥"
    ],
    "te": [
     "అభయం సత్త్వసంశుద్ధిః జ్ఞానయోగవ్యవస్థితిః ।",
@@ -331522,13 +331522,13 @@
    "te_meaning": "శ్రీ భగవానుడు అన్నారు: నిర్భయం, మనసు శుద్ధి, జ్ఞాన యోగంలో నిలకడ, దానం, ఇంద్రియ నిగ్రహం, యజ్ఞం, స్వాధ్యాయం (శాస్త్ర పఠనం), తపస్సు, నిజాయితీ,",
    "en_meaning": "Fearlessness, purity of mind, persistence in knowledge and yoga, charity, control of the external organs, sacrifice, scriptural study, austerity, and rectitude.",
    "words": "abhayam (fearlessness), sattva-sanśuddhiḥ (purity of mind), jñāna (knowledge), yoga (spiritual), vyavasthitiḥ (steadfastness), dānam (charity), damaḥ (control of the senses), cha (and), yajñaḥ (performance of sacrifice), cha (and), svādhyāyaḥ (study of sacred books), tapaḥ (austerity), ārjavam (straightforwardness)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 0,
    "split": {
     "deva": [
-     "अभयं सत्त्व संशुद्धिः ज्ञान योग व्यवस्थितिः ।",
-     "दानं दमश्च यज्ञश्च स्वाध्यायस् तप आर्जवम् ॥ १ ॥"
+     "अभयं सत्त्व संशुद्धिः · ज्ञान योग व्यवस्थितिः ।",
+     "दानं दमश्च यज्ञश्च · स्वाध्यायस् तप आर्जवम् ॥ १ ॥"
     ],
     "te": [
      "అభయం సత్త్వ సంశుద్ధిః జ్ఞాన యోగ వ్యవస్థితిః ।",
@@ -331551,8 +331551,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम् ।",
-    "दया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम् ॥ २॥"
+    "अहिंसा सत्यमक्रोधः · त्यागः शान्तिरपैशुनम् ।",
+    "दया भूतेष्वलोलुप्त्वं · मार्दवं ह्रीरचापलम् ॥ २॥"
    ],
    "te": [
     "అహింసా సత్యమక్రోధస్-త్యాగః శాంతిరపైశునమ్ ।",
@@ -331565,13 +331565,13 @@
    "te_meaning": "అహింస, సత్యం, కోపం లేకపోవడం, త్యాగం, శాంతి, చాడీలు చెప్పకపోవడం, జీవుల పట్ల దయ, ఆశ లేకపోవడం, మృదుత్వం, సిగ్గు (తప్పు చేయడానికి), చంచలత్వం లేకపోవడం,",
    "en_meaning": "Non-injury, truthfulness, absence of anger, renunciation, control of the inner self, absence of vilification, kindness to creatures, non-covetousness, gentleness, modesty, and freedom from restlessness;",
    "words": "ahinsā (non-violence), satyam (truthfulness), akrodhaḥ (absence of anger), tyāgaḥ (renunciation), śāntiḥ (peacefulness), apaiśunam (restraint from fault-finding), dayā (compassion), bhūteṣu (toward all living beings), aloluptvam (absence of covetousness), mārdavam (gentleness), hrīḥ (modesty), achāpalam (lack of fickleness)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 1,
    "split": {
     "deva": [
-     "अहिंसा सत्यम् अक्रोधस् त्यागः शान्तिर् अपैशुनम् ।",
-     "दया भूतेष्व् अलोलुप्त्वं मार्दवं ह्रीर् अचापलम् ॥ २ ॥"
+     "अहिंसा सत्यम् अक्रोधः · त्यागः शान्तिर् अपैशुनम् ।",
+     "दया भूतेष्व् अलोलुप्त्वं · मार्दवं ह्रीर् अचापलम् ॥ २ ॥"
     ],
     "te": [
      "అహింసా సత్యమ్ అక్రోధస్ త్యాగః శాంతిర్ అపైశునమ్ ।",
@@ -331594,8 +331594,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता ।",
-    "भवन्ति सम्पदं दैवीमभिजातस्य भारत ॥ ३॥"
+    "तेजः क्षमा धृतिः शौचम् · अद्रोहो नातिमानिता ।",
+    "भवन्ति सम्पदं दैवीम् · अभिजातस्य भारत ॥ ३॥"
    ],
    "te": [
     "తేజః క్షమా ధృతిః శౌచమద్రోహో నాతి-మానితా ।",
@@ -331608,13 +331608,13 @@
    "te_meaning": "తేజస్సు, క్షమ, ధైర్యం, శుచిత్వం, ద్రోహం లేకపోవడం, గర్వం లేకపోవడం — భారతా, ఇవి దైవీ సంపదతో పుట్టినవారి లక్షణాలు.",
    "en_meaning": "Vigour, forgiveness, fortitude, purity, freedom from malice, absence of haughtiness—these, O scion of the Bharata dynasty, are the qualities of one born destined to have the divine nature.",
    "words": "tejaḥ (vigor), kṣamā (forgiveness), dhṛtiḥ (fortitude), śaucham (cleanliness), adrohaḥ (bearing enmity toward none), na (not), ati-mānitā (absence of vanity), bhavanti (are), sampadam (qualities), daivīm (godly), abhijātasya (of those endowed with), bhārata (scion of Bharat)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 2,
    "split": {
     "deva": [
-     "तेजः क्षमा धृतिः शौचम् अद्रोहो नातिमानिता ।",
-     "भवन्ति सम्पदं दैवीम् अभिजातस्य भारत ॥ ३ ॥"
+     "तेजः क्षमा धृतिः शौचम् · अद्रोहो नातिमानिता ।",
+     "भवन्ति सम्पदं दैवीम् · अभिजातस्य भारत ॥ ३ ॥"
     ],
     "te": [
      "తేజః క్షమా ధృతిః శౌచమ్ అద్రోహో నాతిమానితా ।",
@@ -331637,8 +331637,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "दम्भो दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च ।",
-    "अज्ञानं चाभिजातस्य पार्थ सम्पदमासुरीम् ॥ ४॥"
+    "दम्भो दर्पोऽभिमानश्च · क्रोधः पारुष्यमेव च ।",
+    "अज्ञानं चाभिजातस्य · पार्थ सम्पदमासुरीम् ॥ ४॥"
    ],
    "te": [
     "దంభో దర్పోఽభిమానశ్-చ క్రోధః పారుష్యమేవ చ ।",
@@ -331651,13 +331651,13 @@
    "te_meaning": "పార్థా, డంబం, దర్పం, అహంకారం, కోపం, కఠినత్వం, అజ్ఞానం — ఇవి అసుర సంపదతో పుట్టినవారి లక్షణాలు.",
    "en_meaning": "O son of Prtha, the attributes of one destined to have the demoniacal nature are religious ostentation, pride, haughtiness, self-conceit, anger, rudeness, and ignorance.",
    "words": "dambhaḥ (hypocrisy), darpaḥ (arrogance), abhimānaḥ (conceit), cha (and), krodhaḥ (anger), pāruṣyam (harshness), eva (certainly), cha (and), ajñānam (ignorance), cha (and), abhijātasya (of those who possess), pārtha (Arjun, the son of Pritha), sampadam (qualities), āsurīm (demoniac)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 3,
    "split": {
     "deva": [
-     "दम्भो दर्पोऽभिमानश् च क्रोधः पारुष्यम् एव च ।",
-     "अज्ञानं चाभिजातस्य पार्थ सम्पदम् आसुरीम् ॥ ४ ॥"
+     "दम्भो दर्पोऽभिमानश् च · क्रोधः पारुष्यम् एव च ।",
+     "अज्ञानं चाभिजातस्य · पार्थ सम्पदम् आसुरीम् ॥ ४ ॥"
     ],
     "te": [
      "దంభో దర్పోఽభిమానశ్ చ క్రోధః పారుష్యమ్ ఏవ చ ।",
@@ -331680,8 +331680,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "दैवी सम्पद्विमोक्षाय निबन्धायासुरी मता ।",
-    "मा शुचः सम्पदं दैवीमभिजातोऽसि पाण्डव ॥ ५॥"
+    "दैवी सम्पद्विमोक्षाय · निबन्धायासुरी मता ।",
+    "मा शुचः सम्पदं दैवीम् · अभिजातोऽसि पाण्डव ॥ ५॥"
    ],
    "te": [
     "దైవీ సంపద్-విమోక్షాయ నిబంధాయాసురీ మతా ।",
@@ -331694,13 +331694,13 @@
    "te_meaning": "దైవీ సంపద మోక్షానికి, అసుర సంపద బంధానికి కారణమని భావించబడతాయి. పాండవా, బాధపడకు; నువ్వు దైవీ సంపదతో పుట్టినవాడివి.",
    "en_meaning": "The divine nature is Liberation, while the demoniacal is considered to be an inevitable bondage. Do not grieve, O son of Pandu! You are destined to possess the divine nature.",
    "words": "daivī (divine), sampat (qualities), vimokṣāya (toward liberation), nibandhāya (to bondage), āsurī (demoniac qualities), matā (are considered), mā (do not), śuchaḥ (grieve), sampadam (virtues), daivīm (saintly), abhijātaḥ (born), asi (you are), pāṇḍava (Arjun, the son of Pandu)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 4,
    "split": {
     "deva": [
-     "दैवी सम्पद् विमोक्षाय निबन्धायासुरी मता ।",
-     "मा शुचः सम्पदं दैवीम् अभिजातोऽसि पाण्डव ॥ ५ ॥"
+     "दैवी सम्पद् विमोक्षाय · निबन्धायासुरी मता ।",
+     "मा शुचः सम्पदं दैवीम् · अभिजातोऽसि पाण्डव ॥ ५ ॥"
     ],
     "te": [
      "దైవీ సంపద్ విమోక్షాయ నిబంధాయాసురీ మతా ।",
@@ -331723,8 +331723,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "द्वौ भूतसर्गौ लोकेऽस्मिन् दैव आसुर एव च ।",
-    "दैवो विस्तरशः प्रोक्त आसुरं पार्थ मे शृणु ॥ ६॥"
+    "द्वौ भूतसर्गौ लोकेऽस्मिन् · दैव आसुर एव च ।",
+    "दैवो विस्तरशः प्रोक्तः · आसुरं पार्थ मे शृणु ॥ ६॥"
    ],
    "te": [
     "ద్వౌ భూత-సర్గౌ లోకేఽస్మిన్ దైవ ఆసుర ఏవ చ ।",
@@ -331737,13 +331737,13 @@
    "te_meaning": "పార్థా, ఈ లోకంలో జీవుల సృష్టి రెండు రకాలు — దైవీ, అసురీ. దైవీ స్వభావం గురించి వివరంగా చెప్పాను; ఇప్పుడు అసుర స్వభావం గురించి నా నుండి విను.",
    "en_meaning": "In this world, there are two kinds of creation of beings: the divine and the demoniacal. The divine has been spoken of elaborately. Hear about the demoniacal from Me, O son of Prtha.",
    "words": "dvau (two), bhūta-sargau (of created living beings), loke (in the world), asmin (this), daivaḥ (divine), āsuraḥ (demoniac), eva (certainly), cha (and), daivaḥ (the divine), vistaraśaḥ (at great length), proktaḥ (said), āsuram (the demoniac), pārtha (Arjun, the son of Pritha), me (from me), śṛṇu (hear)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 5,
    "split": {
     "deva": [
-     "द्वौ भूतसर्गौ लोकेऽस्मिन् दैव आसुर एव च ।",
-     "दैवो विस्तरशः प्रोक्त आसुरं पार्थ मे शृणु ॥ ६ ॥"
+     "द्वौ भूतसर्गौ लोकेऽस्मिन् · दैव आसुर एव च ।",
+     "दैवो विस्तरशः प्रोक्तः · आसुरं पार्थ मे शृणु ॥ ६ ॥"
     ],
     "te": [
      "ద్వౌ భూతసర్గౌ లోకేఽస్మిన్ దైవ ఆసుర ఏవ చ ।",
@@ -331766,8 +331766,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "प्रवृत्तिं च निवृत्तिं च जना न विदुरासुराः ।",
-    "न शौचं नापि चाचारो न सत्यं तेषु विद्यते ॥ ७॥"
+    "प्रवृत्तिं च निवृत्तिं च · जना न विदुरासुराः ।",
+    "न शौचं नापि चाचारः · न सत्यं तेषु विद्यते ॥ ७॥"
    ],
    "te": [
     "ప్రవృత్తిం చ నివృత్తిం చ జనా న విదురాసురాః ।",
@@ -331780,13 +331780,13 @@
    "te_meaning": "అసుర స్వభావం గలవారికి ఏది చేయాలో, ఏది చేయకూడదో తెలియదు. వారిలో శుచిత్వం గానీ, మంచి నడవడి గానీ, సత్యం గానీ ఉండవు.",
    "en_meaning": "Neither do the demoniacal persons understand what should be done and what should not be done; nor do they possess purity, good conduct, or truthfulness.",
    "words": "pravṛttim (proper actions), cha (and), nivṛttim (improper actions), cha (and), janāḥ (persons), na (not), viduḥ (comprehend), āsurāḥ (those possessing demoniac nature), na (neither), śaucham (purity), na (nor), api (even), cha (and), āchāraḥ (conduct), na (nor), satyam (truthfulness), teṣu (in them), vidyate (exist)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 6,
    "split": {
     "deva": [
-     "प्रवृत्तिं च निवृत्तिं च जना न विदुर् आसुराः ।",
-     "न शौचं नापि चाचारो न सत्यं तेषु विद्यते ॥ ७ ॥"
+     "प्रवृत्तिं च निवृत्तिं च · जना न विदुर् आसुराः ।",
+     "न शौचं नापि चाचारः · न सत्यं तेषु विद्यते ॥ ७ ॥"
     ],
     "te": [
      "ప్రవృత్తిం చ నివృత్తిం చ జనా న విదుర్ ఆసురాః ।",
@@ -331809,8 +331809,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम् ।",
-    "अपरस्परसम्भूतं किमन्यत्कामहैतुकम् ॥ ८॥"
+    "असत्यमप्रतिष्ठं ते · जगदाहुरनीश्वरम् ।",
+    "अपरस्परसम्भूतं · किमन्यत्कामहैतुकम् ॥ ८॥"
    ],
    "te": [
     "అసత్యమప్రతిష్ఠం తే జగదాహురనీశ్వరమ్ ।",
@@ -331823,13 +331823,13 @@
    "te_meaning": "“ఈ లోకం అసత్యం, దీనికి ఆధారం లేదు, ఈశ్వరుడు లేడు. ఇది కేవలం కామం వల్ల పరస్పర కలయికతో పుట్టింది; వేరే కారణం ఏముంది?” అని వారు అంటారు.",
    "en_meaning": "They say that the world is unreal, having no basis, and without a God. It is born of mutual union brought about by passion! What other cause could there be?",
    "words": "asatyam (without absolute truth), apratiṣṭham (without any basis), te (they), jagat (the world), āhuḥ (say), anīśvaram (without a God), aparaspara (without cause), sambhūtam (created), kim (what), anyat (other), kāma-haitukam (for sexual gratification only)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 7,
    "split": {
     "deva": [
-     "असत्यम् अप्रतिष्ठं ते जगद् आहुर् अनीश्वरम् ।",
-     "अपरस्पर सम्भूतं किम् अन्यत् कामहैतुकम् ॥ ८ ॥"
+     "असत्यम् अप्रतिष्ठं ते · जगद् आहुर् अनीश्वरम् ।",
+     "अपरस्पर सम्भूतं · किम् अन्यत् कामहैतुकम् ॥ ८ ॥"
     ],
     "te": [
      "అసత్యమ్ అప్రతిష్ఠం తే జగద్ ఆహుర్ అనీశ్వరమ్ ।",
@@ -331852,8 +331852,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "एतां दृष्टिमवष्टभ्य नष्टात्मानोऽल्पबुद्धयः ।",
-    "प्रभवन्त्युग्रकर्माणः क्षयाय जगतोऽहिताः ॥ ९॥"
+    "एतां दृष्टिमवष्टभ्य · नष्टात्मानोऽल्पबुद्धयः ।",
+    "प्रभवन्त्युग्रकर्माणः · क्षयाय जगतोऽहिताः ॥ ९॥"
    ],
    "te": [
     "ఏతాం దృష్టిమవష్టభ్య నష్టాత్మానోఽల్ప-బుద్ధయః ।",
@@ -331866,13 +331866,13 @@
    "te_meaning": "ఈ అభిప్రాయాన్ని పట్టుకుని, ఆత్మను కోల్పోయిన, అల్పబుద్ధులైన, క్రూరమైన పనులు చేసేవారు లోకానికి శత్రువులై, దాని నాశనం కోసం పుడతారు.",
    "en_meaning": "Holding onto this view, those of depraved character, poor intellect, and given to fearful and harmful actions, wax strong and bring ruin to the world.",
    "words": "etām (such), dṛṣṭim (views), avaṣṭabhya (holding), naṣṭa (misdirected), ātmānaḥ (souls), alpa-buddhayaḥ (of small intellect), prabhavanti (arise), ugra (cruel), karmāṇaḥ (actions), kṣayāya (destruction), jagataḥ (of the world), ahitāḥ (enemies)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 8,
    "split": {
     "deva": [
-     "एतां दृष्टिम् अवष्टभ्य नष्टात्मानोऽल्प बुद्धयः ।",
-     "प्रभवन्त्य् उग्र कर्माणः क्षयाय जगतोऽहिताः ॥ ९ ॥"
+     "एतां दृष्टिम् अवष्टभ्य · नष्टात्मानोऽल्प बुद्धयः ।",
+     "प्रभवन्त्य् उग्र कर्माणः · क्षयाय जगतोऽहिताः ॥ ९ ॥"
     ],
     "te": [
      "ఏతాం దృష్టిమ్ అవష్టభ్య నష్టాత్మానోఽల్ప బుద్ధయః ।",
@@ -331895,8 +331895,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः ।",
-    "मोहाद्गृहीत्वासद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः ॥ १०॥"
+    "काममाश्रित्य दुष्पूरं · दम्भमानमदान्विताः ।",
+    "मोहाद्गृहीत्वासद्ग्राहान् · प्र​वर्तन्तेऽशुचिव्रताः ॥ १०॥"
    ],
    "te": [
     "కామమాశ్రిత్య దుష్పూరం దంభ-మాన-మదాన్వితాః ।",
@@ -331909,13 +331909,13 @@
    "te_meaning": "తీరని కోరికలను ఆశ్రయించి, డంబం, గర్వం, మదంతో నిండి, మోహం వల్ల చెడు అభిప్రాయాలను పట్టుకుని, అపవిత్రమైన సంకల్పాలతో వారు కర్మలు చేస్తారు.",
    "en_meaning": "Giving themselves up to insatiable passion, filled with vanity, pride, and arrogance, adopting bad adjectives due to delusion, and having impure resolves, they engage in actions.",
    "words": "kāmam (lust), āśritya (harboring), duṣpūram (insatiable), dambha (hypocrisy), māna (arrogance), mada-anvitāḥ (clinging to false tenets), mohāt (the illusioned), gṛhītvā (being attracted to), asat (impermanent), grāhān (things), pravartante (they flourish), aśuchi-vratāḥ (with impure resolve)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 9,
    "split": {
     "deva": [
-     "कामम् आश्रित्य दुष्पूरं दम्भ मान मदान्विताः ।",
-     "मोहाद् गृहीत्वासद् ग्राहान् प्रवर्तन्तेऽशुचिव्रताः ॥ १० ॥"
+     "कामम् आश्रित्य दुष्पूरं · दम्भ मान मदान्विताः ।",
+     "मोहाद् गृहीत्वासद् ग्राहान् · प्र​वर्तन्तेऽशुचिव्रताः ॥ १० ॥"
     ],
     "te": [
      "కామమ్ ఆశ్రిత్య దుష్పూరం దంభ మాన మదాన్వితాః ।",
@@ -331938,8 +331938,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः ।",
-    "कामोपभोगपरमा एतावदिति निश्चिताः ॥ ११॥"
+    "चिन्तामपरिमेयां च · प्रलयान्तामुपाश्रिताः ।",
+    "कामोपभोगपरमाः · एतावदिति निश्चिताः ॥ ११॥"
    ],
    "te": [
     "చింతామపరిమేయాం చ ప్రలయాంతాముపాశ్రితాః ।",
@@ -331952,13 +331952,13 @@
    "te_meaning": "మరణంతో మాత్రమే ముగిసే అంతులేని చింతలతో నిండి, కోరికలను అనుభవించడమే పరమ లక్ష్యంగా భావించి, “ఇంతే ఉంది” అని నిశ్చయించుకుంటారు.",
    "en_meaning": "Beset with innumerable cares that end only with death, holding that the enjoyment of desirable objects is the highest goal, they feel sure that this is all.",
    "words": "chintām (anxieties), aparimeyām (endless), cha (and), pralaya-antām (until death), upāśritāḥ (taking refuge), kāma-upabhoga (gratification of desires), paramāḥ (the purpose of life), etāvat (still), iti (thus), niśchitāḥ (with complete assurance)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 10,
    "split": {
     "deva": [
-     "चिन्ताम् अपरिमेयां च प्रलयान्ताम् उपाश्रिताः ।",
-     "कामोपभोग परमा एतावद् इति निश्चिताः ॥ ११ ॥"
+     "चिन्ताम् अपरिमेयां च · प्रलयान्ताम् उपाश्रिताः ।",
+     "कामोपभोग परमाः · एतावद् इति निश्चिताः ॥ ११ ॥"
     ],
     "te": [
      "చింతామ్ అపరిమేయాం చ ప్రలయాంతామ్ ఉపాశ్రితాః ।",
@@ -331981,8 +331981,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "आशापाशशतैर्बद्धाः कामक्रोधपरायणाः ।",
-    "ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान् ॥ १२॥"
+    "आशापाशशतैर्बद्धाः · कामक्रोधपरायणाः ।",
+    "ईहन्ते कामभोगार्थम् · अन्यायेनार्थसञ्चयान् ॥ १२॥"
    ],
    "te": [
     "ఆశా-పాశ-శతైర్-బద్ధాః కామ-క్రోధ-పరాయణాః ।",
@@ -331995,13 +331995,13 @@
    "te_meaning": "వందలాది ఆశా పాశాలతో బంధించబడి, కామానికి, కోపానికి పూర్తిగా లొంగిపోయి, భోగాల కోసం అన్యాయ మార్గాలలో సంపద కూడబెట్టాలని ప్రయత్నిస్తారు.",
    "en_meaning": "Bound by hundreds of shackles in the form of hope, giving themselves wholly to passion and anger, they endeavor to amass wealth through foul means for the enjoyment of desirable objects.",
    "words": "āśā-pāśa (bondage of desires), śataiḥ (by hundreds), baddhāḥ (bound), kāma (lust), krodha (anger), parāyaṇāḥ (dedicated to), īhante (strive), kāma (lust), bhoga (gratification of the senses), artham (for), anyāyena (by unjust means), artha (wealth), sañchayān (to accumulate)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 11,
    "split": {
     "deva": [
-     "आशा पाश शतैर् बद्धाः काम क्रोध परायणाः ।",
-     "ईहन्ते काम भोगार्थम् अन्यायेनार्थ सञ्चयान् ॥ १२ ॥"
+     "आशा पाश शतैर् बद्धाः · काम क्रोध परायणाः ।",
+     "ईहन्ते काम भोगार्थम् · अन्यायेनार्थ सञ्चयान् ॥ १२ ॥"
     ],
     "te": [
      "ఆశా పాశ శతైర్ బద్ధాః కామ క్రోధ పరాయణాః ।",
@@ -332024,8 +332024,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "इदमद्य मया लब्धमिमं प्राप्स्ये मनोरथम् ।",
-    "इदमस्तीदमपि मे भविष्यति पुनर्धनम् ॥ १३॥"
+    "इदमद्य मया लब्धम् · इमं प्राप्स्ये मनोरथम् ।",
+    "इदमस्तीदमपि मे · भविष्यति पुनर्धनम् ॥ १३॥"
    ],
    "te": [
     "ఇదమద్య మయా లబ్ధమిమం ప్రాప్స్యే మనోరథమ్ ।",
@@ -332038,13 +332038,13 @@
    "te_meaning": "“ఈ రోజు ఇది పొందాను; ఈ కోరికను కూడా తీర్చుకుంటాను. ఇది నా దగ్గర ఉంది; ఈ సంపద కూడా నాకు వస్తుంది.”",
    "en_meaning": "'I have gained this today; I will acquire this desired object. This is in hand; and this wealth will also come to me.'",
    "words": "idam (this), adya (today), mayā (by me), labdham (gained), imam (this), prāpsye (I shall acquire), manaḥ-ratham (desire), idam (this), asti (is), idam (this), api (also), me (mine), bhaviṣyati (in future), punaḥ (again), dhanam (wealth)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 12,
    "split": {
     "deva": [
-     "इदम् अद्य मया लब्धम् इमं प्राप्स्ये मनोरथम् ।",
-     "इदम् अस्तीदम् अपि मे भविष्यति पुनर् धनम् ॥ १३ ॥"
+     "इदम् अद्य मया लब्धम् · इमं प्राप्स्ये मनोरथम् ।",
+     "इदम् अस्तीदम् अपि मे · भविष्यति पुनर् धनम् ॥ १३ ॥"
     ],
     "te": [
      "ఇదమ్ అద్య మయా లబ్ధమ్ ఇమం ప్రాప్స్యే మనోరథమ్ ।",
@@ -332067,8 +332067,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "असौ मया हतः शत्रुर्हनिष्ये चापरानपि ।",
-    "ईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी ॥ १४॥"
+    "असौ मया हतः शत्रुः · हनिष्ये चापरानपि ।",
+    "ईश्वरोऽहमहं भोगी · सिद्धोऽहं बलवान्सुखी ॥ १४॥"
    ],
    "te": [
     "అసౌ మయా హతః శత్రుర్-హనిష్యే చాపరానపి ।",
@@ -332081,13 +332081,13 @@
    "te_meaning": "“ఆ శత్రువును చంపాను; మిగిలినవారిని కూడా చంపుతాను. నేనే ప్రభువును, నేనే అనుభవించేవాడిని, నేనే సిద్ధుడిని, బలవంతుడిని, సుఖవంతుడిని.”",
    "en_meaning": "'I have slain that enemy, and I shall slay others too. I am the Lord, the Enjoyer, firmly established, powerful and joyous.'",
    "words": "asau (that), mayā (by me), hataḥ (has been destroyed), śatruḥ (enemy), haniṣye (I shall destroy), cha (and), aparān (others), api (also), īśvaraḥ (God), aham (I), aham (I), bhogī (the enjoyer), siddhaḥ (powerful), aham (I), bala-vān (powerful), sukhī (happy)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 13,
    "split": {
     "deva": [
-     "असौ मया हतः शत्रुर् हनिष्ये चापरान् अपि ।",
-     "ईश्वरोऽहम् अहं भोगी सिद्धोऽहं बलवान् सुखी ॥ १४ ॥"
+     "असौ मया हतः शत्रुः · हनिष्ये चापरान् अपि ।",
+     "ईश्वरोऽहम् अहं भोगी · सिद्धोऽहं बलवान् सुखी ॥ १४ ॥"
     ],
     "te": [
      "అసౌ మయా హతః శత్రుర్ హనిష్యే చాపరాన్ అపి ।",
@@ -332110,8 +332110,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "आढ्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया ।",
-    "यक्ष्ये दास्यामि मोदिष्य इत्यज्ञानविमोहिताः ॥ १५॥"
+    "आढ्योऽभिजनवानस्मि · कोऽन्योऽस्ति सदृशो मया ।",
+    "यक्ष्ये दास्यामि मोदिष्ये · इत्यज्ञानविमोहिताः ॥ १५॥"
    ],
    "te": [
     "ఆఢ్యోఽభిజనవానస్మి కోఽన్యోఽస్తి సదృశో మయా ।",
@@ -332124,13 +332124,13 @@
    "te_meaning": "“నేను ధనవంతుడిని, గొప్ప వంశంలో పుట్టినవాడిని; నాతో సమానమైనవాడు ఎవరున్నారు? యజ్ఞాలు చేస్తాను, దానాలు ఇస్తాను, ఆనందిస్తాను” — ఇలా అజ్ఞానంతో మోహపడతారు.",
    "en_meaning": "'I am wealthy and of noble birth; who else is like me? I shall perform sacrifices; I shall give, I shall rejoice'- thus, they are deluded by a lack of discernment in diverse ways.",
    "words": "āḍhyaḥ (wealthy), abhijana-vān (having highly placed relatives), asmi (me), kaḥ (who), anyaḥ (else), asti (is), sadṛśaḥ (like), mayā (to me), yakṣye (I shall perform sacrifices), dāsyāmi (I shall give alms), modiṣye (I shall rejoice), iti (thus), ajñāna (ignorance), vimohitāḥ (deluded), aneka (many), chitta (imaginings), vibhrāntāḥ (led astray), moha (delusion), jāla (mesh), samāvṛtāḥ (enveloped), prasaktāḥ (addicted), kāma-bhogeṣu (gratification of sensuous pleasures), patanti (descend), narake (to hell), aśuchau (murky)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 14,
    "split": {
     "deva": [
-     "आढ्योऽभिजनवान् अस्मि कोऽन्योऽस्ति सदृशो मया ।",
-     "यक्ष्ये दास्यामि मोदिष्य इत्य् अज्ञान विमोहिताः ॥ १५ ॥"
+     "आढ्योऽभिजनवान् अस्मि · कोऽन्योऽस्ति सदृशो मया ।",
+     "यक्ष्ये दास्यामि मोदिष्ये · इत्य् अज्ञान विमोहिताः ॥ १५ ॥"
     ],
     "te": [
      "ఆఢ్యోఽభిజనవాన్ అస్మి కోఽన్యోఽస్తి సదృశో మయా ।",
@@ -332153,8 +332153,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अनेकचित्तविभ्रान्ता मोहजालसमावृताः ।",
-    "प्रसक्ताः कामभोगेषु पतन्ति नरकेऽशुचौ ॥ १६॥"
+    "अनेकचित्तविभ्रान्ताः · मोहजालसमावृताः ।",
+    "प्रसक्ताः कामभोगेषु · पतन्ति नरकेऽशुचौ ॥ १६॥"
    ],
    "te": [
     "అనేక-చిత్త-విభ్రాంతా మోహ-జాల-సమావృతాః ।",
@@ -332167,13 +332167,13 @@
    "te_meaning": "అనేక ఆలోచనలతో తికమకపడి, మోహజాలంలో చిక్కుకుని, కోరికల భోగంలో మునిగిపోయి, వారు అపవిత్రమైన నరకంలో పడతారు.",
    "en_meaning": "Bewildered by numerous thoughts, ensnared in the net of delusion, and engrossed in the enjoyment of desirable objects, they fall into a foul hell.",
    "words": "aneka (numerous), citta-vibhrāntāḥ (perplexed  by  anxieties), moha (of illusions), jāla (by a   network), samāvṛtāḥ (surrounded), prasaktāḥ (attached), kāma (lust), bhogeṣu (sense  gratification), patanti (glides  down), narake (into hell), aśucau (unclean.)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 15,
    "split": {
     "deva": [
-     "अनेक चित्त विभ्रान्ता मोह जाल समावृताः ।",
-     "प्रसक्ताः कामभोगेषु पतन्ति नरकेऽशुचौ ॥ १६ ॥"
+     "अनेक चित्त विभ्रान्ताः · मोह जाल समावृताः ।",
+     "प्रसक्ताः कामभोगेषु · पतन्ति नरकेऽशुचौ ॥ १६ ॥"
     ],
     "te": [
      "అనేక చిత్త విభ్రాంతా మోహ జాల సమావృతాః ।",
@@ -332196,8 +332196,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "आत्मसम्भाविताः स्तब्धा धनमानमदान्विताः ।",
-    "यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् ॥ १७॥"
+    "आत्मसम्भाविताः स्तब्धाः · धनमानमदान्विताः ।",
+    "यजन्ते नामयज्ञैस्ते · दम्भेनाविधिपूर्वकम् ॥ १७॥"
    ],
    "te": [
     "ఆత్మ-సంభావితాః స్తబ్ధా ధన-మాన-మదాన్వితాః ।",
@@ -332210,13 +332210,13 @@
    "te_meaning": "తమను తామే గొప్పగా భావించుకునే, గర్విష్ఠులైన, ధన మదంతో నిండినవారు శాస్త్ర నియమాలను పట్టించుకోకుండా, డంబంతో పేరుకు మాత్రమే యజ్ఞాలు చేస్తారు.",
    "en_meaning": "Self-conceited, haughty, filled with pride and intoxicated by wealth, they perform sacrifices that are only in name, ostentatiously and without regard for the injunctions.",
    "words": "ātma-sambhāvitāḥ (self-conceited), stabdhāḥ (stubborn), dhana (wealth), māna (pride), mada (arrogance), anvitāḥ (full of), yajante (perform sacrifice), nāma (in name only), yajñaiḥ (sacrifices), te (they), dambhena (ostentatiously), avidhi-pūrvakam (with no regards to the rules of the scriptures)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 16,
    "split": {
     "deva": [
-     "आत्म सम्भाविताः स्तब्धा धन मान मदान्विताः ।",
-     "यजन्ते नामयज्ञैस् ते दम्भेनाविधि पूर्वकम् ॥ १७ ॥"
+     "आत्म सम्भाविताः स्तब्धाः · धन मान मदान्विताः ।",
+     "यजन्ते नामयज्ञैस् ते · दम्भेनाविधि पूर्वकम् ॥ १७ ॥"
     ],
     "te": [
      "ఆత్మ సంభావితాః స్తబ్ధా ధన మాన మదాన్వితాః ।",
@@ -332239,8 +332239,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिताः ।",
-    "मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः ॥ १८॥"
+    "अहङ्कारं बलं दर्पं · कामं क्रोधं च संश्रिताः ।",
+    "मामात्मपरदेहेषु · प्रद्विषन्तोऽभ्यसूयकाः ॥ १८॥"
    ],
    "te": [
     "అహంకారం బలం దర్పం కామం క్రోధం చ సంశ్రితాః ।",
@@ -332253,13 +332253,13 @@
    "te_meaning": "అహంకారం, బలం, దర్పం, కామం, కోపాలను ఆశ్రయించి, తమ శరీరాలలోనూ ఇతరుల శరీరాలలోనూ ఉన్న నన్ను ద్వేషిస్తూ, వారు అసూయ స్వభావం గలవారవుతారు.",
    "en_meaning": "Resorting to egotism, power, arrogance, passion, and anger, hating Me in their own and others' bodies, they become envious by nature.",
    "words": "ahankāram (egotism), balam (strength), darpam (arrogance), kāmam (desire), krodham (anger), cha (and), sanśritāḥ (covered by), mām (me), ātma-para-deheṣu (within one’s own and bodies of others), pradviṣantaḥ (abuse), abhyasūyakāḥ (the demoniac)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 17,
    "split": {
     "deva": [
-     "अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिताः ।",
-     "माम् आत्म पर देहेषु प्रद्विषन्तोऽभ्यसूयकाः ॥ १८ ॥"
+     "अहङ्कारं बलं दर्पं · कामं क्रोधं च संश्रिताः ।",
+     "माम् आत्म पर देहेषु · प्रद्विषन्तोऽभ्यसूयकाः ॥ १८ ॥"
     ],
     "te": [
      "అహంకారం బలం దర్పం కామం క్రోధం చ సంశ్రితాః ।",
@@ -332282,8 +332282,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तानहं द्विषतः क्रूरान्संसारेषु नराधमान् ।",
-    "क्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु ॥ १९॥"
+    "तानहं द्विषतः क्रूरान् · संसारेषु नराधमान् ।",
+    "क्षिपाम्यजस्रमशुभान् · आसुरीष्वेव योनिषु ॥ १९॥"
    ],
    "te": [
     "తానహం ద్విషతః క్రూరాన్-సంసారేషు నరాధమాన్ ।",
@@ -332296,13 +332296,13 @@
    "te_meaning": "ద్వేషించే, క్రూరులైన, మనుషులలో అధములైన ఆ అశుభ కర్ములను నేను సంసారంలో మళ్ళీ మళ్ళీ అసుర జన్మలలోనే పడవేస్తాను.",
    "en_meaning": "I cast forever those hateful, cruel, evil-doers in the worlds, the vilest of human beings, verily into the demonic classes.",
    "words": "tān (these), aham (I), dviṣataḥ (hateful), krūrān (cruel), sansāreṣu (in the material world), nara-adhamān (the vile and vicious of humankind), kṣipāmi (I hurl), ajasram (again and again), aśubhān (inauspicious), āsurīṣu (demoniac), eva (indeed), yoniṣu (in to the wombs)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 18,
    "split": {
     "deva": [
-     "तान् अहं द्विषतः क्रूरान् संसारेषु नराधमान् ।",
-     "क्षिपाम्य् अजस्रम् अशुभान् आसुरीष्व् एव योनिषु ॥ १९ ॥"
+     "तान् अहं द्विषतः क्रूरान् · संसारेषु नराधमान् ।",
+     "क्षिपाम्य् अजस्रम् अशुभान् · आसुरीष्व् एव योनिषु ॥ १९ ॥"
     ],
     "te": [
      "తాన్ అహం ద్విషతః క్రూరాన్ సంసారేషు నరాధమాన్ ।",
@@ -332325,8 +332325,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "असुरीं योनिमापन्ना मूढा जन्मनि जन्मनि ।",
-    "मामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम् ॥ २०॥"
+    "असुरीं योनिमापन्नाः · मूढा जन्मनि जन्मनि ।",
+    "मामप्राप्यैव कौन्तेय · ततो यान्त्यधमां गतिम् ॥ २०॥"
    ],
    "te": [
     "అసురీం యోనిమాపన్నా మూఢా జన్మని జన్మని ।",
@@ -332339,13 +332339,13 @@
    "te_meaning": "కౌంతేయా, ఆ మూఢులు జన్మ జన్మలలో అసుర జన్మలను పొంది, నన్ను ఎన్నటికీ పొందకుండా, దానికంటే కూడా అధమ గతిని పొందుతారు.",
    "en_meaning": "Being born among the demoniacal species in birth after birth, the souls, without ever reaching Me, O son of Kunti, attain conditions lower than that.",
    "words": "āsurīm (demoniac), yonim (wombs), āpannāḥ (gaining), mūḍhāḥ (the ignorant), janmani janmani (in birth after birth), mām (me), aprāpya (failing to reach), eva (even), kaunteya (Arjun, the son of Kunti), tataḥ (thereafter), yānti (go), adhamām (abominable), gatim (destination)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 19,
    "split": {
     "deva": [
-     "असुरीं योनिम् आपन्ना मूढा जन्मनि जन्मनि ।",
-     "माम् अप्राप्यैव कौन्तेय ततो यान्त्य् अधमां गतिम् ॥ २० ॥"
+     "असुरीं योनिम् आपन्नाः · मूढा जन्मनि जन्मनि ।",
+     "माम् अप्राप्यैव कौन्तेय · ततो यान्त्य् अधमां गतिम् ॥ २० ॥"
     ],
     "te": [
      "అసురీం యోనిమ్ ఆపన్నా మూఢా జన్మని జన్మని ।",
@@ -332368,8 +332368,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः ।",
-    "कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ॥ २१॥"
+    "त्रिविधं नरकस्येदं · द्वारं नाशनमात्मनः ।",
+    "कामः क्रोधस्तथा लोभः · तस्मादेतत्त्रयं त्यजेत् ॥ २१॥"
    ],
    "te": [
     "త్రి-విధం నరకస్యేదం ద్వారం నాశనమాత్మనః ।",
@@ -332382,13 +332382,13 @@
    "te_meaning": "కామం, కోపం, లోభం — ఈ మూడూ ఆత్మను నాశనం చేసే నరక ద్వారాలు. కాబట్టి ఈ మూడింటినీ వదిలిపెట్టాలి.",
    "en_meaning": "This door to hell, which destroys the soul, is of three kinds—passion, anger, and greed. Therefore, one should forsake these three.",
    "words": "tri-vidham (three types of), narakasya (to the hell), idam (this), dvāram (gates), nāśanam (destruction), ātmanaḥ (self), kāmaḥ (lust), krodhaḥ (anger), tathā (and), lobhaḥ (greed), tasmāt (therefore), etat (these), trayam (three), tyajet (should abandon)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 20,
    "split": {
     "deva": [
-     "त्रिविधं नरकस्येदं द्वारं नाशनम् आत्मनः ।",
-     "कामः क्रोधस् तथा लोभस् तस्माद् एतत् त्रयं त्यजेत् ॥ २१ ॥"
+     "त्रिविधं नरकस्येदं · द्वारं नाशनम् आत्मनः ।",
+     "कामः क्रोधस् तथा लोभः · तस्माद् एतत् त्रयं त्यजेत् ॥ २१ ॥"
     ],
     "te": [
      "త్రివిధం నరకస్యేదం ద్వారం నాశనమ్ ఆత్మనః ।",
@@ -332411,8 +332411,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "एतैर्विमुक्तः कौन्तेय तमोद्वारैस्त्रिभिर्नरः ।",
-    "आचरत्यात्मनः श्रेयस्ततो याति परां गतिम् ॥ २२॥"
+    "एतैर्विमुक्तः कौन्तेय · तमोद्वारैस्त्रिभिर्नरः ।",
+    "आचरत्यात्मनः श्रेयः · ततो याति परां गतिम् ॥ २२॥"
    ],
    "te": [
     "ఏతైర్-విముక్తః కౌంతేయ తమో-ద్వారైస్-త్రిభిర్-నరః ।",
@@ -332425,13 +332425,13 @@
    "te_meaning": "కౌంతేయా, చీకటికి (నరకానికి) దారితీసే ఈ మూడు ద్వారాల నుండి విముక్తుడైన మనిషి తన శ్రేయస్సు కోసం ప్రయత్నిస్తాడు; అందువల్ల పరమ గతిని పొందుతాడు.",
    "en_meaning": "O son of Kunti, a person who is free from these three doors to darkness strives for the good of the soul; thereby, they attain the highest Goal.",
    "words": "etaiḥ (from this), vimuktaḥ (freed), kaunteya (Arjun, the son of Kunti), tamaḥ-dvāraiḥ (gates to darkness), tribhiḥ (three), naraḥ (a person), ācharati (endeavor), ātmanaḥ (soul), śreyaḥ (welfare), tataḥ (thereby), yāti (attain), parām (supreme), gatim (goal)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 21,
    "split": {
     "deva": [
-     "एतैर् विमुक्तः कौन्तेय तमोद्वारैस् त्रिभिर् नरः ।",
-     "आचरत्य् आत्मनः श्रेयस् ततो याति परां गतिम् ॥ २२ ॥"
+     "एतैर् विमुक्तः कौन्तेय · तमोद्वारैस् त्रिभिर् नरः ।",
+     "आचरत्य् आत्मनः श्रेयः · ततो याति परां गतिम् ॥ २२ ॥"
     ],
     "te": [
      "ఏతైర్ విముక్తః కౌంతేయ తమోద్వారైస్ త్రిభిర్ నరః ।",
@@ -332454,8 +332454,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः ।",
-    "न स सिद्धिमवाप्नोति न सुखं न परां गतिम् ॥ २३॥"
+    "यः शास्त्रविधिमुत्सृज्य · वर्तते कामकारतः ।",
+    "न स सिद्धिमवाप्नोति · न सुखं न परां गतिम् ॥ २३॥"
    ],
    "te": [
     "యః శాస్త్ర-విధిముత్సృజ్య వర్తతే కామ-కారతః ।",
@@ -332468,13 +332468,13 @@
    "te_meaning": "శాస్త్ర నియమాలను వదిలి, కోరికల ప్రేరణతో నడుచుకునేవాడు సిద్ధిని గానీ, సుఖాన్ని గానీ, పరమ గతిని గానీ పొందడు.",
    "en_meaning": "Ignoring the precepts of the scriptures, he who acts under the impulse of passion does not attain perfection, nor happiness, nor the supreme goal.",
    "words": "yaḥ (who), śāstra-vidhim (scriptural injunctions), utsṛjya (discarding), vartate (act), kāma-kārataḥ (under the impulse of desire), na (neither), saḥ (they), siddhim (perfection), avāpnoti (attain), na (nor), sukham (happiness), na (nor), parām (the supreme), gatim (goal)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 22,
    "split": {
     "deva": [
-     "यः शास्त्रविधिम् उत्सृज्य वर्तते कामकारतः ।",
-     "न स सिद्धिम् अवाप्नोति न सुखं न परां गतिम् ॥ २३ ॥"
+     "यः शास्त्रविधिम् उत्सृज्य · वर्तते कामकारतः ।",
+     "न स सिद्धिम् अवाप्नोति · न सुखं न परां गतिम् ॥ २३ ॥"
     ],
     "te": [
      "యః శాస్త్రవిధిమ్ ఉత్సృజ్య వర్తతే కామకారతః ।",
@@ -332497,8 +332497,8 @@
     "iast": "śrī-bhagavān uvāca"
    },
    "deva": [
-    "तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ ।",
-    "ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि ॥ २४॥"
+    "तस्माच्छास्त्रं प्रमाणं ते · कार्याकार्यव्यवस्थितौ ।",
+    "ज्ञात्वा शास्त्रविधानोक्तं · कर्म कर्तुमिहार्हसि ॥ २४॥"
    ],
    "te": [
     "తస్మాచ్-ఛాస్త్రం ప్రమాణం తే కార్యాకార్య-వ్యవస్థితౌ ।",
@@ -332511,13 +332511,13 @@
    "te_meaning": "కాబట్టి ఏది చేయాలో, ఏది చేయకూడదో నిర్ణయించడానికి శాస్త్రమే నీకు ప్రమాణం. శాస్త్ర నియమాలలో చెప్పబడిన కర్తవ్యాన్ని తెలుసుకుని, దానిని ఇక్కడ ఆచరించు.",
    "en_meaning": "Therefore, the scripture is your authority as regards determining what should be done and what should not be done. After understanding your duty as presented by scriptural injunction, you ought to perform it here.",
    "words": "tasmāt (therefore), śāstram (scriptures), pramāṇam (authority), te (your), kārya (duty), akārya (forbidden action), vyavasthitau (in determining), jñātvā (having understood), śāstra (scriptures), vidhāna (injunctions), uktam (as revealed), karma (actions), kartum (perform), iha (in this world), arhasi (you should)",
-   "edited": false,
+   "edited": true,
    "file": "BhagavadGita/chapter_16_daivasura_sampad_vibhaga_yoga.html",
    "block": 23,
    "split": {
     "deva": [
-     "तस्माच् छास्त्रं प्रमाणं ते कार्याकार्य व्यवस्थितौ ।",
-     "ज्ञात्वा शास्त्र विधानोक्तं कर्म कर्तुम् इहार्हसि ॥ २४ ॥"
+     "तस्माच् छास्त्रं प्रमाणं ते · कार्याकार्य व्यवस्थितौ ।",
+     "ज्ञात्वा शास्त्र विधानोक्तं · कर्म कर्तुम् इहार्हसि ॥ २४ ॥"
     ],
     "te": [
      "తస్మాచ్ ఛాస్త్రం ప్రమాణం తే కార్యాకార్య వ్యవస్థితౌ ।",
